@@ -21,8 +21,12 @@
 
 #include <assert.h>
 
+// Keep Arduino-ESP32 from releasing BLE controller memory before MIDI BLE
+// initializes. Core 4.0 renamed this marker header.
 // https://github.com/espressif/arduino-esp32/issues/12371
-#if __has_include("esp32-hal-bt-mem.h")
+#if __has_include("esp32-hal-alloc-ble-mem.h")
+#include "esp32-hal-alloc-ble-mem.h"
+#elif __has_include("esp32-hal-bt-mem.h")
 #include "esp32-hal-bt-mem.h"
 #endif
 

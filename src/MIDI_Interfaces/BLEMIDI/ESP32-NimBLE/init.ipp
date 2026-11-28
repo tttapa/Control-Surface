@@ -20,7 +20,9 @@
 #if defined(CONFIG_ESP_HOSTED_ENABLE_BT_NIMBLE)
 #include <esp32-hal-hosted.h>
 #endif
-#if __has_include(<esp32-hal-bt-mem.h>)
+#if __has_include(<esp32-hal-alloc-ble-mem.h>)
+#include <esp32-hal-alloc-ble-mem.h>
+#elif __has_include(<esp32-hal-bt-mem.h>)
 #include <esp32-hal-bt-mem.h>
 #endif
 
