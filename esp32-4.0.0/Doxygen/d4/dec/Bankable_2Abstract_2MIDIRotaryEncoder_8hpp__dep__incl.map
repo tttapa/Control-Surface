@@ -1,0 +1,10 @@
+<map id="MIDIRotaryEncoder.hpp" name="MIDIRotaryEncoder.hpp">
+<area shape="rect" id="Node000001" title=" " alt="" coords="91,5,265,33"/>
+<area shape="rect" id="Node000002" href="$dc/d8b/Bankable_2CCRotaryEncoder_8hpp.html" title=" " alt="" coords="5,81,167,109"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="148,45,104,83,101,79,152,41"/>
+<area shape="rect" id="Node000004" href="$d1/d6f/ManyAddresses_2CCRotaryEncoder_8hpp.html" title=" " alt="" coords="191,81,352,109"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="207,40,257,80,252,81,206,45"/>
+<area shape="rect" id="Node000003" href="$db/dbf/Control__Surface_8h.html" title="The main header file that includes all Control&#45;Surface header files." alt="" coords="110,157,246,184"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="115,116,164,156,159,157,113,121"/>
+<area shape="poly" id="edge4_Node000004_Node000003" title=" " alt="" coords="245,118,196,159,193,154,240,119"/>
+</map>

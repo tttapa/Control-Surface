@@ -1,0 +1,16 @@
+<map id="BulkRX.hpp" name="BulkRX.hpp">
+<area shape="rect" id="Node000001" title=" " alt="" coords="203,5,300,33"/>
+<area shape="rect" id="Node000002" title=" " alt="" coords="5,90,71,117"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="211,36,84,83,81,85,77,81,82,79,213,31"/>
+<area shape="rect" id="Node000003" href="$df/d81/Atomic_8hpp.html" title=" " alt="" coords="95,81,280,126"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="243,32,216,70,212,67,239,36"/>
+<area shape="rect" id="Node000005" href="$d0/da7/Settings_2NamespaceSettings_8hpp.html" title=" " alt="" coords="198,174,435,201"/>
+<area shape="poly" id="edge6_Node000001_Node000005" title=" " alt="" coords="262,31,279,54,294,80,307,120,315,159,310,157,302,122,289,82,275,57,262,36"/>
+<area shape="rect" id="Node000007" title=" " alt="" coords="354,90,447,117"/>
+<area shape="poly" id="edge7_Node000001_Node000007" title=" " alt="" coords="276,31,366,81,361,82,275,36"/>
+<area shape="rect" id="Node000004" title=" " alt="" coords="108,174,174,201"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="177,124,158,162,154,158,173,128"/>
+<area shape="poly" id="edge4_Node000003_Node000005" title=" " alt="" coords="222,124,286,165,281,165,221,129"/>
+<area shape="rect" id="Node000006" href="$d1/d65/Warnings_8hpp.html" title=" " alt="" coords="222,249,411,277"/>
+<area shape="poly" id="edge5_Node000005_Node000006" title=" " alt="" coords="319,200,319,235,314,232,315,204"/>
+</map>

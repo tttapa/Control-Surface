@@ -1,0 +1,29 @@
+<map id="CCIncrementDecrementButtons&lt; NumBanks &gt;" name="CCIncrementDecrementButtons&lt; NumBanks &gt;">
+<area shape="rect" id="Node000001" title="A class of MIDIOutputElements that read the input of two momentary push buttons to increment or decre..." alt="" coords="346,1624,589,1714"/>
+<area shape="rect" id="Node000002" href="$d1/d2f/classBankable_1_1MIDIIncrementDecrementButtons.html" title=" " alt="" coords="321,1111,614,1575"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="469,1588,470,1626,465,1623,466,1592"/>
+<area shape="rect" id="Node000003" href="$d1/d55/classAH_1_1Updatable.html" title="A super class for object that have to be updated regularly." alt="" coords="669,810,808,949"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="706,960,678,1026,645,1089,616,1136,612,1133,640,1086,673,1023,703,965"/>
+<area shape="rect" id="Node000004" href="$d8/d1a/classAH_1_1UpdatableCRTP.html" title=" " alt="" coords="823,354,1016,600"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="855,611,829,672,769,811,764,808,824,670,852,616"/>
+<area shape="rect" id="Node000006" href="$d1/d55/classAH_1_1Updatable.html" title=" " alt="" coords="883,743,1106,1016"/>
+<area shape="poly" id="edge6_Node000006_Node000004" title=" " alt="" coords="946,612,972,743,966,742,944,618"/>
+<area shape="rect" id="Node000005" href="$d4/d23/classDoublyLinkable.html" title=" " alt="" coords="755,1276,948,1410"/>
+<area shape="poly" id="edge4_Node000004_Node000005" title=" " alt="" coords="848,1260,851,1028,857,885,869,742,893,602,895,597,874,743,863,886,856,1028,853,1262"/>
+<area shape="poly" id="edge5_Node000005_Node000006" title=" " alt="" coords="954,1014,879,1261,875,1259,951,1018"/>
+<area shape="rect" id="Node000007" href="$dd/d16/classDoublyLinkedList.html" title=" " alt="" coords="986,1176,1190,1511"/>
+<area shape="poly" id="edge8_Node000007_Node000006" title=" " alt="" coords="1023,1014,1053,1160,1048,1158,1020,1018"/>
+<area shape="poly" id="edge7_Node000004_Node000007" title=" " alt="" coords="1126,1175,1140,1076,1147,966,1145,909,1140,853,1131,797,1116,744,1099,702,1077,662,1026,590,1027,585,1081,659,1104,700,1121,742,1136,796,1145,852,1151,909,1152,966,1145,1077,1130,1177"/>
+<area shape="rect" id="Node000008" href="$df/dc6/classAH_1_1IncrementDecrementButtons.html" title="A class for buttons that increment and decrement some counter or setting." alt="" coords="24,765,250,994"/>
+<area shape="poly" id="edge9_Node000002_Node000008" title=" " alt="" coords="218,991,314,1123,309,1125,218,996"/>
+<area shape="rect" id="Node000009" href="$de/d0d/classAH_1_1Button.html" title="A class for reading and debouncing buttons and switches." alt="" coords="50,307,224,647"/>
+<area shape="poly" id="edge10_Node000008_Node000009" title=" " alt="" coords="137,644,140,749,134,748,137,649"/>
+<area shape="rect" id="Node000010" href="$d7/de2/structAH_1_1ExtIO_1_1pin__t.html" title="Type for storing pin numbers of Extended Input/Output elements." alt="" coords="5,5,119,234"/>
+<area shape="poly" id="edge11_Node000009_Node000010" title=" " alt="" coords="86,231,101,290,95,290,86,236"/>
+<area shape="rect" id="Node000011" href="$dc/db4/structAH_1_1Button_1_1InternalState.html" title=" " alt="" coords="143,39,280,200"/>
+<area shape="poly" id="edge12_Node000009_Node000011" title=" " alt="" coords="195,203,179,291,173,290,195,198"/>
+<area shape="rect" id="Node000012" href="$d3/dd0/classRelativeCCSender.html" title="Class that sends relative/incremental MIDI control change messages." alt="" coords="274,787,464,971"/>
+<area shape="poly" id="edge13_Node000002_Node000012" title=" " alt="" coords="389,969,417,1095,412,1094,388,974"/>
+<area shape="rect" id="Node000013" href="$dc/dd4/classDigitalNoteSender.html" title="Class that sends MIDI note on and off messages." alt="" coords="488,798,644,960"/>
+<area shape="poly" id="edge14_Node000002_Node000013" title=" " alt="" coords="556,958,534,1088,533,1096,528,1093,529,1087,553,962"/>
+</map>

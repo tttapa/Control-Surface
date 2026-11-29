@@ -1,0 +1,15 @@
+<map id="GenericManyButtonsSelector&lt; N, Callback &gt;" name="GenericManyButtonsSelector&lt; N, Callback &gt;">
+<area shape="rect" id="Node000001" title=" " alt="" coords="24,1252,250,1409"/>
+<area shape="rect" id="Node000007" href="$d3/d69/classManyButtonsSelector.html" title="Selector that reads from &#160;buttons." alt="" coords="42,1457,232,1529"/>
+<area shape="poly" id="edge6_Node000001_Node000007" title=" " alt="" coords="139,1421,139,1458,135,1456,135,1426"/>
+<area shape="rect" id="Node000002" href="$d0/d04/classGenericSelector.html" title=" " alt="" coords="47,713,227,1204"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="138,1217,140,1253,134,1252,136,1222"/>
+<area shape="rect" id="Node000003" href="$dc/d77/classSelectorBase.html" title="Base class for all Selectors exposing the get method, so it can be used by display elements etc,..." alt="" coords="5,548,127,643"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="78,654,92,713,87,713,78,660"/>
+<area shape="rect" id="Node000004" href="$d1/d55/classAH_1_1Updatable.html" title="A super class for object that have to be updated regularly." alt="" coords="151,526,267,665"/>
+<area shape="poly" id="edge3_Node000002_Node000004" title=" " alt="" coords="193,677,188,714,183,713,192,683"/>
+<area shape="rect" id="Node000005" href="$d8/d1a/classAH_1_1UpdatableCRTP.html" title=" " alt="" coords="113,210,305,478"/>
+<area shape="poly" id="edge4_Node000004_Node000005" title=" " alt="" coords="209,490,212,526,206,526,209,495"/>
+<area shape="rect" id="Node000006" href="$d4/d23/classDoublyLinkable.html" title=" " alt="" coords="113,5,305,162"/>
+<area shape="poly" id="edge5_Node000005_Node000006" title=" " alt="" coords="209,174,212,210,206,210,209,179"/>
+</map>

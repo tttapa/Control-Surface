@@ -1,0 +1,8 @@
+<map id="EncoderSelector.hpp" name="EncoderSelector.hpp">
+<area shape="rect" id="Node000001" title=" " alt="" coords="5,5,159,33"/>
+<area shape="rect" id="Node000002" href="$db/dbf/Control__Surface_8h.html" title="The main header file that includes all Control&#45;Surface header files." alt="" coords="14,157,150,184"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="69,45,58,81,58,108,66,133,77,156,72,156,61,135,53,109,53,81,66,49"/>
+<area shape="rect" id="Node000003" href="$d3/dce/SelectorLEDs_8hpp.html" title=" " alt="" coords="67,81,201,109"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="101,43,127,80,122,81,99,48"/>
+<area shape="poly" id="edge3_Node000003_Node000002" title=" " alt="" coords="118,120,93,158,89,154,114,123"/>
+</map>

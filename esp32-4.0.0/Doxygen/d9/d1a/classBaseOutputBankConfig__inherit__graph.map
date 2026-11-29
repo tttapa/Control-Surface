@@ -1,0 +1,5 @@
+<map id="BaseOutputBankConfig" name="BaseOutputBankConfig">
+<area shape="rect" id="Node000001" title="A struct for selecting the bank of BankableMIDIOutputs and the bank type." alt="" coords="8,5,195,122"/>
+<area shape="rect" id="Node000002" href="$d0/d24/structOutputBankConfig.html" title=" " alt="" coords="5,170,197,260"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="102,135,104,171,99,170,100,140"/>
+</map>

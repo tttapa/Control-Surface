@@ -1,0 +1,27 @@
+<map id="BLERingBuf.hpp" name="BLERingBuf.hpp">
+<area shape="rect" id="Node000001" title=" " alt="" coords="42,5,165,33"/>
+<area shape="rect" id="Node000002" title=" " alt="" coords="82,174,147,201"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="106,31,115,81,118,159,112,158,110,81,106,36"/>
+<area shape="rect" id="Node000003" title=" " alt="" coords="36,90,102,117"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="97,36,83,76,78,74,99,31"/>
+<area shape="rect" id="Node000004" href="$d0/da7/Settings_2NamespaceSettings_8hpp.html" title=" " alt="" coords="5,249,242,277"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="74,36,48,55,26,82,21,103,26,125,39,158,58,188,100,238,95,239,54,191,35,160,21,126,16,103,21,80,45,51,76,31"/>
+<area shape="rect" id="Node000006" href="$dd/d05/BLEAPI_8hpp.html" title="Type definitions and callback interfaces for communication between the low&#45;level BLE stacks and highe..." alt="" coords="177,81,358,126"/>
+<area shape="poly" id="edge5_Node000001_Node000006" title=" " alt="" coords="130,31,213,72,208,75,130,36"/>
+<area shape="rect" id="Node000005" href="$d1/d65/Warnings_8hpp.html" title=" " alt="" coords="29,325,218,353"/>
+<area shape="poly" id="edge4_Node000004_Node000005" title=" " alt="" coords="125,276,126,310,121,308,122,280"/>
+<area shape="poly" id="edge13_Node000006_Node000002" title=" " alt="" coords="225,128,153,168,150,164,229,124"/>
+<area shape="poly" id="edge6_Node000006_Node000004" title=" " alt="" coords="250,125,148,239,144,236,246,127"/>
+<area shape="rect" id="Node000007" href="$dc/da9/compat_8hpp.html" title=" " alt="" coords="337,174,462,201"/>
+<area shape="poly" id="edge7_Node000006_Node000007" title=" " alt="" coords="303,124,368,165,363,166,302,129"/>
+<area shape="rect" id="Node000008" title=" " alt="" coords="465,249,534,277"/>
+<area shape="poly" id="edge12_Node000006_Node000008" title=" " alt="" coords="359,113,421,134,451,150,476,172,494,202,500,235,496,233,489,204,472,175,448,155,419,139,359,118"/>
+<area shape="rect" id="Node000011" title=" " alt="" coords="222,174,313,201"/>
+<area shape="poly" id="edge14_Node000006_Node000011" title=" " alt="" coords="269,124,270,159,265,157,266,128"/>
+<area shape="poly" id="edge8_Node000007_Node000004" title=" " alt="" coords="348,204,188,247,187,242,352,200"/>
+<area shape="poly" id="edge9_Node000007_Node000008" title=" " alt="" coords="418,199,472,240,467,240,417,204"/>
+<area shape="rect" id="Node000009" title=" " alt="" coords="266,249,357,277"/>
+<area shape="poly" id="edge10_Node000007_Node000009" title=" " alt="" coords="386,201,340,242,337,237,381,203"/>
+<area shape="rect" id="Node000010" title=" " alt="" coords="382,249,441,277"/>
+<area shape="poly" id="edge11_Node000007_Node000010" title=" " alt="" coords="403,200,409,235,405,233,400,204"/>
+</map>

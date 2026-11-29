@@ -1,0 +1,19 @@
+<map id="PBValue" name="PBValue">
+<area shape="rect" id="Node000001" title="Class that listens for MIDI Pitch Bend events on a single address and saves their value." alt="" coords="341,1686,469,1825"/>
+<area shape="rect" id="Node000002" href="$d5/dae/classMatchingMIDIInputElement.html" title=" " alt="" coords="203,1195,423,1637"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="378,1649,389,1688,384,1686,375,1653"/>
+<area shape="rect" id="Node000003" href="$d9/db1/classMIDIInputElement.html" title="A class for objects that listen for incoming MIDI events." alt="" coords="115,849,303,1122"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="246,1134,262,1196,257,1195,245,1139"/>
+<area shape="rect" id="Node000004" href="$d8/d1a/classAH_1_1UpdatableCRTP.html" title=" " alt="" coords="115,483,303,729"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="209,741,212,850,206,849,209,746"/>
+<area shape="rect" id="Node000005" href="$d4/d23/classDoublyLinkable.html" title=" " alt="" coords="5,106,194,262"/>
+<area shape="poly" id="edge4_Node000004_Node000005" title=" " alt="" coords="123,274,180,483,175,484,123,279"/>
+<area shape="rect" id="Node000006" href="$dd/d16/classDoublyLinkedList.html" title=" " alt="" coords="218,5,418,363"/>
+<area shape="poly" id="edge5_Node000004_Node000006" title=" " alt="" coords="272,365,248,467,242,466,273,360"/>
+<area shape="rect" id="Node000007" href="$d7/d37/structPitchBendMIDIMatcher.html" title="Matcher for MIDI Pitch Bend messages. Matches a single address." alt="" coords="327,938,512,1033"/>
+<area shape="poly" id="edge6_Node000002_Node000007" title=" " alt="" coords="409,1030,374,1180,369,1178,407,1035"/>
+<area shape="rect" id="Node000008" href="$d7/d46/classMIDIChannelCable.html" title="A class for saving a MIDI channel and cable number." alt="" coords="332,436,507,776"/>
+<area shape="poly" id="edge7_Node000007_Node000008" title=" " alt="" coords="420,773,422,922,417,921,419,778"/>
+<area shape="rect" id="Node000009" href="$dd/d7f/classInterfaces_1_1IValue14.html" title="Abstract interface for MIDI input elements that receive and store a 14&#45;bit value." alt="" coords="448,1358,549,1474"/>
+<area shape="poly" id="edge8_Node000001_Node000009" title=" " alt="" coords="481,1487,426,1688,422,1685,476,1490"/>
+</map>

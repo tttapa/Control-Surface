@@ -1,0 +1,9 @@
+<map id="TeensyHostMIDI&lt; MaxPacketSize &gt;" name="TeensyHostMIDI&lt; MaxPacketSize &gt;">
+<area shape="rect" id="Node000001" title="Teensy USB Host MIDI driver." alt="" coords="96,701,296,1678"/>
+<area shape="rect" id="Node000002" title=" " alt="" coords="5,293,83,365"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="51,377,97,653,106,701,101,701,92,653,51,383"/>
+<area shape="rect" id="Node000003" href="$d5/d1c/structBulkRX.html" title=" " alt="" coords="107,150,285,508"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="196,520,199,701,194,701,196,525"/>
+<area shape="rect" id="Node000004" href="$dc/d2d/structBulkTX.html" title=" " alt="" coords="309,5,486,653"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="319,665,299,762,294,760,318,670"/>
+</map>

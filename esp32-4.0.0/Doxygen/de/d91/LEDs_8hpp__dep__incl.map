@@ -1,0 +1,17 @@
+<map id="LEDs.hpp" name="LEDs.hpp">
+<area shape="rect" id="Node000001" title=" " alt="" coords="328,5,409,33"/>
+<area shape="rect" id="Node000002" href="$d6/d3a/DotBarDisplayLEDs_8hpp.html" title=" " alt="" coords="190,81,366,109"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="343,42,296,83,292,78,338,45"/>
+<area shape="rect" id="Node000007" href="$dc/d48/VPotRingLEDs_8hpp.html" title=" " alt="" coords="404,81,544,109"/>
+<area shape="poly" id="edge7_Node000001_Node000007" title=" " alt="" coords="400,39,458,81,453,81,399,45"/>
+<area shape="rect" id="Node000003" href="$d4/dde/AudioVULEDs_8hpp.html" title=" " alt="" coords="5,157,143,184"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="226,117,112,159,109,154,229,112"/>
+<area shape="rect" id="Node000004" href="$db/db4/NoteCCKPLEDBar_8hpp.html" title=" " alt="" coords="167,157,328,184"/>
+<area shape="poly" id="edge3_Node000002_Node000004" title=" " alt="" coords="269,122,255,158,251,154,265,125"/>
+<area shape="rect" id="Node000006" href="$de/d3d/VULEDs_8hpp.html" title=" " alt="" coords="352,157,452,184"/>
+<area shape="poly" id="edge5_Node000002_Node000006" title=" " alt="" coords="314,114,383,156,377,156,313,120"/>
+<area shape="rect" id="Node000005" href="$db/dbf/Control__Surface_8h.html" title="The main header file that includes all Control&#45;Surface header files." alt="" coords="334,232,470,260"/>
+<area shape="poly" id="edge4_Node000004_Node000005" title=" " alt="" coords="289,189,377,232,372,232,288,194"/>
+<area shape="poly" id="edge6_Node000006_Node000005" title=" " alt="" coords="404,198,404,234,400,230,400,202"/>
+<area shape="poly" id="edge8_Node000007_Node000005" title=" " alt="" coords="478,122,476,154,467,186,447,213,423,234,420,229,443,210,462,183,471,154,474,126"/>
+</map>

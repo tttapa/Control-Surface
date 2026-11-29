@@ -1,0 +1,23 @@
+<map id="MIDIIncrementDecrementButtons&lt; BankAddress, RelativeSender, ResetSender &gt;" name="MIDIIncrementDecrementButtons&lt; BankAddress, RelativeSender, ResetSender &gt;">
+<area shape="rect" id="Node000001" title="An abstract class for two buttons that send incremental MIDI events." alt="" coords="526,1125,781,1432"/>
+<area shape="rect" id="Node000002" href="$d1/d55/classAH_1_1Updatable.html" title="A super class for object that have to be updated regularly." alt="" coords="482,810,620,949"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="574,961,617,1126,612,1125,571,966"/>
+<area shape="rect" id="Node000003" href="$d8/d1a/classAH_1_1UpdatableCRTP.html" title=" " alt="" coords="191,354,383,600"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="377,610,465,741,509,810,504,810,461,744,377,615"/>
+<area shape="rect" id="Node000005" href="$d1/d55/classAH_1_1Updatable.html" title=" " alt="" coords="96,743,318,1016"/>
+<area shape="poly" id="edge5_Node000005_Node000003" title=" " alt="" coords="260,612,237,743,231,742,259,618"/>
+<area shape="rect" id="Node000004" href="$d4/d23/classDoublyLinkable.html" title=" " alt="" coords="5,1212,198,1346"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="79,1198,62,1103,51,988,51,926,55,863,64,802,80,742,101,694,127,649,157,607,192,569,190,574,161,611,132,652,106,697,86,744,70,803,60,864,56,926,57,988,67,1103,84,1197"/>
+<area shape="poly" id="edge4_Node000004_Node000005" title=" " alt="" coords="173,1013,126,1196,121,1195,170,1018"/>
+<area shape="rect" id="Node000006" href="$dd/d16/classDoublyLinkedList.html" title=" " alt="" coords="229,1111,433,1446"/>
+<area shape="poly" id="edge7_Node000006_Node000005" title=" " alt="" coords="250,1013,277,1095,271,1095,248,1018"/>
+<area shape="poly" id="edge6_Node000003_Node000006" title=" " alt="" coords="335,1111,335,934,327,743,313,619,314,614,332,742,341,934,340,1112"/>
+<area shape="rect" id="Node000007" href="$df/dc6/classAH_1_1IncrementDecrementButtons.html" title="A class for buttons that increment and decrement some counter or setting." alt="" coords="644,765,869,994"/>
+<area shape="poly" id="edge8_Node000001_Node000007" title=" " alt="" coords="729,991,700,1110,695,1107,725,995"/>
+<area shape="rect" id="Node000008" href="$de/d0d/classAH_1_1Button.html" title="A class for reading and debouncing buttons and switches." alt="" coords="669,307,843,647"/>
+<area shape="poly" id="edge9_Node000007_Node000008" title=" " alt="" coords="757,644,759,749,754,747,755,649"/>
+<area shape="rect" id="Node000009" href="$d7/de2/structAH_1_1ExtIO_1_1pin__t.html" title="Type for storing pin numbers of Extended Input/Output elements." alt="" coords="625,5,739,234"/>
+<area shape="poly" id="edge10_Node000008_Node000009" title=" " alt="" coords="706,231,720,290,715,290,705,236"/>
+<area shape="rect" id="Node000010" href="$dc/db4/structAH_1_1Button_1_1InternalState.html" title=" " alt="" coords="762,39,900,200"/>
+<area shape="poly" id="edge11_Node000008_Node000010" title=" " alt="" coords="815,198,798,292,793,290,813,203"/>
+</map>

@@ -1,0 +1,9 @@
+<map id="events.h" name="events.h">
+<area shape="rect" id="Node000001" title="Handlers for Bluetooth and BLE events." alt="" coords="195,5,272,33"/>
+<area shape="rect" id="Node000002" title=" " alt="" coords="5,81,147,109"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="208,33,119,77,116,72,203,34"/>
+<area shape="rect" id="Node000003" title=" " alt="" coords="171,81,296,109"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="235,32,236,67,231,64,231,35"/>
+<area shape="rect" id="Node000004" title=" " alt="" coords="320,81,443,109"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="260,31,344,74,339,74,259,36"/>
+</map>

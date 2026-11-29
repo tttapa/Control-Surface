@@ -1,0 +1,19 @@
+<map id="AudioVULEDs&lt; N &gt;" name="AudioVULEDs&lt; N &gt;">
+<area shape="rect" id="Node000001" title="A VU meter that reads from an Audio stream using the AudioAnalyzePeak class, and displays it on an LE..." alt="" coords="308,1082,446,1289"/>
+<area shape="rect" id="Node000002" href="$d4/dce/classAudioVU.html" title="A VU meter that reads from an Audio stream using the Analyzer class." alt="" coords="229,804,356,988"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="325,1001,350,1083,344,1082,322,1005"/>
+<area shape="rect" id="Node000003" href="$dc/d25/classInterfaces_1_1MCU_1_1IVU.html" title="An abstract interface for VU meters." alt="" coords="5,436,132,687"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="140,677,147,685,232,808,227,809,143,688,141,682"/>
+<area shape="rect" id="Node000004" href="$d0/d49/classMovingCoilBallistics.html" title=" " alt="" coords="156,436,325,687"/>
+<area shape="poly" id="edge3_Node000002_Node000004" title=" " alt="" coords="261,684,279,788,273,787,260,689"/>
+<area shape="rect" id="Node000005" href="$d0/d18/classAudioVU_1_1Analyzer.html" title="The AudioAnalyzePeak and AudioAnalyzeRMS classes don&#39;t implement a common interface,..." alt="" coords="350,480,447,642"/>
+<area shape="poly" id="edge4_Node000002_Node000005" title=" " alt="" coords="374,639,346,736,329,789,324,787,341,735,372,644"/>
+<area shape="rect" id="Node000006" href="$d1/d55/classAH_1_1Updatable.html" title=" " alt="" coords="407,760,571,1033"/>
+<area shape="poly" id="edge5_Node000001_Node000006" title=" " alt="" coords="432,1045,419,1084,415,1081,429,1049"/>
+<area shape="rect" id="Node000007" href="$d8/d1a/classAH_1_1UpdatableCRTP.html" title=" " alt="" coords="471,438,664,684"/>
+<area shape="poly" id="edge6_Node000006_Node000007" title=" " alt="" coords="537,696,523,761,518,759,534,701"/>
+<area shape="rect" id="Node000008" href="$d4/d23/classDoublyLinkable.html" title=" " alt="" coords="359,106,552,262"/>
+<area shape="poly" id="edge7_Node000007_Node000008" title=" " alt="" coords="483,273,534,439,529,439,482,279"/>
+<area shape="rect" id="Node000009" href="$dd/d16/classDoublyLinkedList.html" title=" " alt="" coords="576,5,780,363"/>
+<area shape="poly" id="edge8_Node000007_Node000009" title=" " alt="" coords="627,360,611,424,606,421,625,365"/>
+</map>

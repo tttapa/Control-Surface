@@ -1,0 +1,9 @@
+<map id="ProgramChanger&lt; N &gt;" name="ProgramChanger&lt; N &gt;">
+<area shape="rect" id="Node000001" title=" " alt="" coords="174,419,333,513"/>
+<area shape="rect" id="Node000002" href="$de/de7/classSelectable.html" title=" " alt="" coords="5,95,160,256"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="130,267,174,344,223,419,218,419,170,347,129,272"/>
+<area shape="rect" id="Node000003" href="$d0/d32/structAH_1_1Array.html" title=" " alt="" coords="184,16,323,334"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="255,332,256,403,251,401,252,336"/>
+<area shape="rect" id="Node000004" href="$d7/d46/classMIDIChannelCable.html" title="A class for saving a MIDI channel and cable number." alt="" coords="347,5,522,346"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="368,344,336,396,326,408,322,404,331,393,363,347"/>
+</map>

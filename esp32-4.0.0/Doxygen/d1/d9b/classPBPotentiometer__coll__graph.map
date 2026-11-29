@@ -1,0 +1,31 @@
+<map id="PBPotentiometer" name="PBPotentiometer">
+<area shape="rect" id="Node000001" title="A class of MIDIOutputElements that read the analog input from a potentiometer or fader,..." alt="" coords="472,2378,618,2450"/>
+<area shape="rect" id="Node000002" href="$d5/d8e/classMIDIFilteredAnalog.html" title=" " alt="" coords="447,1837,643,2329"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="547,2342,547,2380,543,2376,543,2346"/>
+<area shape="rect" id="Node000003" href="$d1/d55/classAH_1_1Updatable.html" title="A super class for object that have to be updated regularly." alt="" coords="752,1226,890,1365"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="815,1378,808,1458,793,1550,771,1648,742,1743,698,1843,645,1937,641,1934,693,1841,737,1741,766,1646,788,1549,802,1458,813,1383"/>
+<area shape="rect" id="Node000004" href="$d8/d1a/classAH_1_1UpdatableCRTP.html" title=" " alt="" coords="878,458,1071,704"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="936,716,912,824,867,1044,834,1227,829,1225,861,1043,906,823,934,721"/>
+<area shape="rect" id="Node000006" href="$d1/d55/classAH_1_1Updatable.html" title=" " alt="" coords="966,1159,1188,1432"/>
+<area shape="poly" id="edge6_Node000006_Node000004" title=" " alt="" coords="995,717,1060,1159,1055,1159,993,722"/>
+<area shape="rect" id="Node000005" href="$d4/d23/classDoublyLinkable.html" title=" " alt="" coords="838,2016,1031,2150"/>
+<area shape="poly" id="edge4_Node000004_Node000005" title=" " alt="" coords="931,2000,934,1514,940,1184,952,849,963,706,965,701,957,849,945,1184,939,1514,937,2002"/>
+<area shape="poly" id="edge5_Node000005_Node000006" title=" " alt="" coords="1055,1430,952,2000,947,1998,1050,1433"/>
+<area shape="rect" id="Node000007" href="$dd/d16/classDoublyLinkedList.html" title=" " alt="" coords="1068,1916,1272,2250"/>
+<area shape="poly" id="edge8_Node000007_Node000006" title=" " alt="" coords="1095,1430,1151,1899,1146,1898,1091,1434"/>
+<area shape="poly" id="edge7_Node000004_Node000007" title=" " alt="" coords="1210,1914,1230,1815,1249,1697,1264,1567,1274,1427,1274,1281,1264,1134,1253,1061,1239,989,1221,918,1199,850,1176,802,1148,757,1115,715,1083,679,1082,673,1119,712,1152,754,1181,799,1203,848,1226,917,1244,988,1259,1060,1269,1134,1280,1281,1279,1427,1270,1567,1254,1698,1235,1816,1214,1917"/>
+<area shape="rect" id="Node000008" href="$d3/d6e/classAH_1_1FilteredAnalog.html" title=" " alt="" coords="144,849,333,1742"/>
+<area shape="poly" id="edge9_Node000002_Node000008" title=" " alt="" coords="333,1708,347,1741,391,1833,441,1922,435,1922,386,1836,343,1743,333,1714"/>
+<area shape="rect" id="Node000009" href="$da/d36/classAH_1_1GenericFilteredAnalog.html" title="FilteredAnalog base class with generic MappingFunction." alt="" coords="135,363,342,799"/>
+<area shape="poly" id="edge10_Node000008_Node000009" title=" " alt="" coords="239,811,241,849,236,849,238,817"/>
+<area shape="rect" id="Node000010" href="$d7/de2/structAH_1_1ExtIO_1_1pin__t.html" title="Type for storing pin numbers of Extended Input/Output elements." alt="" coords="5,34,119,262"/>
+<area shape="poly" id="edge11_Node000009_Node000010" title=" " alt="" coords="108,259,146,347,141,348,109,264"/>
+<area shape="rect" id="Node000011" href="$d9/d74/classAH_1_1EMA.html" title=" " alt="" coords="144,5,333,290"/>
+<area shape="poly" id="edge12_Node000009_Node000011" title=" " alt="" coords="238,288,241,347,236,347,238,293"/>
+<area shape="rect" id="Node000012" href="$da/df9/classAH_1_1Hysteresis.html" title=" " alt="" coords="357,11,610,285"/>
+<area shape="poly" id="edge13_Node000009_Node000012" title=" " alt="" coords="406,287,353,384,348,382,407,282"/>
+<area shape="rect" id="Node000013" href="$d7/d0f/classMIDIAddress.html" title="A type&#45;safe utility class for saving a MIDI address consisting of a 7&#45;bit address,..." alt="" coords="357,1014,536,1577"/>
+<area shape="poly" id="edge14_Node000002_Node000013" title=" " alt="" coords="483,1574,515,1821,510,1820,480,1579"/>
+<area shape="rect" id="Node000014" href="$de/d46/classPitchBendSender.html" title=" " alt="" coords="560,1248,727,1343"/>
+<area shape="poly" id="edge15_Node000002_Node000014" title=" " alt="" coords="640,1341,582,1814,581,1822,576,1819,577,1813,636,1345"/>
+</map>

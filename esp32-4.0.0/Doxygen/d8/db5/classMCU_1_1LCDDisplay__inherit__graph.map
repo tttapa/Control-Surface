@@ -1,0 +1,7 @@
+<map id="LCDDisplay" name="LCDDisplay">
+<area shape="rect" id="Node000001" title="Displays the text of the Mackie Control Universal LCD screen for a single track." alt="" coords="60,670,195,1100"/>
+<area shape="rect" id="Node000002" href="$d8/d43/classDisplayElement.html" title="An interface for elements that draw to a display." alt="" coords="52,193,203,622"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="128,635,130,671,125,670,127,640"/>
+<area shape="rect" id="Node000003" href="$d4/d23/classDoublyLinkable.html" title=" " alt="" coords="5,5,249,145"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="127,157,130,193,125,193,127,162"/>
+</map>

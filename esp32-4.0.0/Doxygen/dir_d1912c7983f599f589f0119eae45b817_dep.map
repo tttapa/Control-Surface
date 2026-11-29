@@ -1,0 +1,16 @@
+<map id="MIDI_Constants" name="MIDI_Constants">
+<area shape="rect" id="node1" href="dir_15b6432dff6a6d357bf70f8fbf2cdf14.html" title="AH" alt="" coords="29,141,70,168"/>
+<area shape="rect" id="node2" href="dir_87225e6cbcb4cf5309991212c88ac25b.html" title="Settings" alt="" coords="94,141,168,168"/>
+<area shape="rect" id="node3" href="dir_c90f87021e89d05236fc514cb49c4dcf.html" title="Def" alt="" coords="194,141,238,168"/>
+<area shape="poly" id="edge1" href="dir_000038_000002.html" alt="" coords="92,90,69,129,64,126,89,94"/>
+<area shape="rect" id="edge1-headlabel" href="dir_000038_000002.html" title="1" alt="" coords="71,122,79,139"/>
+<area shape="poly" id="edge2" href="dir_000038_000048.html" alt="" coords="105,90,122,127,116,126,103,95"/>
+<area shape="rect" id="edge2-headlabel" href="dir_000038_000048.html" title="4" alt="" coords="122,112,130,129"/>
+<area shape="poly" id="edge3" href="dir_000038_000014.html" alt="" coords="119,90,185,131,180,133,118,95"/>
+<area shape="rect" id="edge3-headlabel" href="dir_000038_000014.html" title="2" alt="" coords="180,115,188,132"/>
+<area shape="rect" id="node5" href="dir_8db022a4604974f4be10a50c117523a8.html" title="Chords" alt="" coords="184,65,250,93"/>
+<area shape="poly" id="edge4" href="dir_000010_000014.html" alt="" coords="219,91,219,126,214,124,215,95"/>
+<area shape="rect" id="edge4-headlabel" href="dir_000010_000014.html" title="1" alt="" coords="221,114,229,131"/>
+<area shape="rect" id="clust2" href="dir_d1912c7983f599f589f0119eae45b817.html" alt="" coords="27,54,261,103"/>
+<area shape="rect" id="clust1" href="dir_68267d1309a1af8e8297ef4c3efbcdba.html" title="src" alt="" coords="16,16,272,179"/>
+</map>

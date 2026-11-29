@@ -1,0 +1,11 @@
+<map id="CCButton&lt; NumBanks &gt;" name="CCButton&lt; NumBanks &gt;">
+<area shape="rect" id="Node000001" title="A class of MIDIOutputElements that read the input of a momentary push button or switch,..." alt="" coords="39,1185,212,1258"/>
+<area shape="rect" id="Node000002" href="$d9/df9/classBankable_1_1MIDIButton.html" title=" " alt="" coords="5,713,246,1137"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="127,1150,128,1187,123,1185,124,1154"/>
+<area shape="rect" id="Node000003" href="$d1/d55/classAH_1_1Updatable.html" title="A super class for object that have to be updated regularly." alt="" coords="56,526,195,665"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="126,677,128,713,123,713,125,683"/>
+<area shape="rect" id="Node000004" href="$d8/d1a/classAH_1_1UpdatableCRTP.html" title=" " alt="" coords="29,210,222,478"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="126,490,128,526,123,526,125,495"/>
+<area shape="rect" id="Node000005" href="$d4/d23/classDoublyLinkable.html" title=" " alt="" coords="29,5,222,162"/>
+<area shape="poly" id="edge4_Node000004_Node000005" title=" " alt="" coords="126,174,128,210,123,210,126,179"/>
+</map>

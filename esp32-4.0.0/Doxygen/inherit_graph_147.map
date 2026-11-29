@@ -1,0 +1,19 @@
+<map id="Graphical Class Hierarchy" name="Graphical Class Hierarchy">
+<area shape="rect" id="Node000000" href="$d2/d4e/classOutputBankableMIDIAddress__Base.html" title="Class for keeping track of the active bank, and allows locking of the bank setting." alt="" coords="5,207,252,235"/>
+<area shape="rect" id="Node000001" href="$dd/d3a/classManyAddresses__Base.html" title="A base class for all MIDIOutputElements that can have one of many addresses." alt="" coords="322,108,485,136"/>
+<area shape="poly" id="edge471_Node000000_Node000001" title=" " alt="" coords="182,199,364,135,361,139,185,204"/>
+<area shape="rect" id="Node000005" href="$d2/d97/classOutputBankableMIDIAddress.html" title="A base class for all MIDIOutputElements that can be banked." alt="" coords="300,242,507,270"/>
+<area shape="poly" id="edge475_Node000000_Node000005" title=" " alt="" coords="258,235,302,242,297,243,258,240"/>
+<area shape="rect" id="Node000002" href="$d1/da6/classBankable_1_1ManyAddresses_1_1DualManyAddresses.html" title=" " alt="" coords="585,5,750,50"/>
+<area shape="poly" id="edge472_Node000001_Node000002" title=" " alt="" coords="451,100,554,60,592,49,588,52,556,65,454,105"/>
+<area shape="rect" id="Node000003" href="$d8/d58/classBankable_1_1ManyAddresses_1_1ManyAddresses.html" title=" " alt="" coords="555,74,780,102"/>
+<area shape="poly" id="edge473_Node000001_Node000003" title=" " alt="" coords="500,107,560,101,555,103,501,112"/>
+<area shape="rect" id="Node000004" href="$d7/dc9/classBankable_1_1ManyAddresses_1_1ManyMatrixAddresses.html" title=" " alt="" coords="575,126,760,188"/>
+<area shape="poly" id="edge474_Node000001_Node000004" title=" " alt="" coords="500,132,577,144,572,145,501,138"/>
+<area shape="rect" id="Node000006" href="$dc/d06/classBankable_1_1DualAddresses.html" title=" " alt="" coords="608,212,727,240"/>
+<area shape="poly" id="edge476_Node000005_Node000006" title=" " alt="" coords="522,240,611,232,605,233,523,245"/>
+<area shape="rect" id="Node000007" href="$d7/db5/classBankable_1_1MatrixAddress.html" title=" " alt="" coords="568,264,768,309"/>
+<area shape="poly" id="edge477_Node000005_Node000007" title=" " alt="" coords="522,267,570,275,564,275,522,272"/>
+<area shape="rect" id="Node000008" href="$df/de5/classBankable_1_1SingleAddress.html" title=" " alt="" coords="611,332,724,360"/>
+<area shape="poly" id="edge478_Node000005_Node000008" title=" " alt="" coords="447,274,499,297,556,318,614,336,608,336,554,324,497,302,447,279"/>
+</map>

@@ -1,0 +1,16 @@
+<map id="Transposer&lt; MinTransposition, MaxTransposition &gt;" name="Transposer&lt; MinTransposition, MaxTransposition &gt;">
+<area shape="rect" id="Node000001" title="Class for transposing the address of NoteButton and other MIDI elements." alt="" coords="182,1055,395,1233"/>
+<area shape="rect" id="Node000002" href="$db/dbd/classBank.html" title=" " alt="" coords="202,581,375,1005"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="290,1018,291,1056,286,1054,287,1023"/>
+<area shape="rect" id="Node000003" href="$de/de7/classSelectable.html" title=" " alt="" coords="5,260,185,421"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="135,432,205,591,200,591,135,438"/>
+<area shape="rect" id="Node000004" href="$d9/d36/classOutputBank.html" title="A class for changing the address of BankableMIDIOutputs." alt="" coords="210,215,368,466"/>
+<area shape="poly" id="edge3_Node000002_Node000004" title=" " alt="" coords="289,479,291,582,286,581,288,484"/>
+<area shape="rect" id="Node000005" href="$dd/d16/classDoublyLinkedList.html" title=" " alt="" coords="391,173,607,508"/>
+<area shape="poly" id="edge4_Node000002_Node000005" title=" " alt="" coords="423,505,384,593,380,591,420,510"/>
+<area shape="rect" id="Node000006" href="$d2/dbf/classBankSettingChangeCallback.html" title="Callback class for Bankable objects that need to be notified when the active setting of their Bank ch..." alt="" coords="542,5,736,78"/>
+<area shape="poly" id="edge5_Node000005_Node000006" title=" " alt="" coords="604,80,590,103,561,159,557,156,586,100,607,75"/>
+<area shape="rect" id="Node000007" href="$d4/d23/classDoublyLinkable.html" title=" " alt="" coords="632,274,836,408"/>
+<area shape="poly" id="edge7_Node000007_Node000006" title=" " alt="" coords="634,75,633,112,637,148,657,205,684,259,678,259,652,207,632,150,628,112,632,80"/>
+<area shape="poly" id="edge6_Node000006_Node000007" title=" " alt="" coords="741,258,741,220,737,180,728,140,713,103,696,80,696,75,717,100,733,139,742,179,746,220,746,259"/>
+</map>

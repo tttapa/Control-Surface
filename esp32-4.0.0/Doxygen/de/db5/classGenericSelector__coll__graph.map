@@ -1,0 +1,19 @@
+<map id="GenericSelector&lt; N, Callback &gt;" name="GenericSelector&lt; N, Callback &gt;">
+<area shape="rect" id="Node000001" title=" " alt="" coords="138,725,280,948"/>
+<area shape="rect" id="Node000002" href="$dc/d77/classSelectorBase.html" title="Base class for all Selectors exposing the get method, so it can be used by display elements etc,..." alt="" coords="5,390,127,484"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="89,496,172,724,167,725,87,501"/>
+<area shape="rect" id="Node000003" href="$d1/d55/classAH_1_1Updatable.html" title="A super class for object that have to be updated regularly." alt="" coords="151,367,267,507"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="211,520,212,726,206,725,207,524"/>
+<area shape="rect" id="Node000004" href="$d8/d1a/classAH_1_1UpdatableCRTP.html" title=" " alt="" coords="518,5,711,251"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="502,167,449,192,390,222,332,259,280,302,255,334,236,369,231,366,251,331,276,298,329,254,387,217,447,187,506,163"/>
+<area shape="rect" id="Node000006" href="$d1/d55/classAH_1_1Updatable.html" title=" " alt="" coords="616,300,839,574"/>
+<area shape="poly" id="edge6_Node000006_Node000004" title=" " alt="" coords="665,263,680,301,675,300,664,268"/>
+<area shape="rect" id="Node000005" href="$d4/d23/classDoublyLinkable.html" title=" " alt="" coords="742,770,935,904"/>
+<area shape="poly" id="edge4_Node000004_Node000005" title=" " alt="" coords="861,753,882,658,890,601,895,541,894,479,887,418,873,358,849,302,822,262,787,227,748,198,711,174,710,169,751,194,791,223,826,258,854,299,878,356,893,417,899,479,900,541,895,602,887,659,865,757"/>
+<area shape="poly" id="edge5_Node000005_Node000006" title=" " alt="" coords="765,571,786,644,817,754,812,752,781,646,762,576"/>
+<area shape="rect" id="Node000007" href="$dd/d16/classDoublyLinkedList.html" title=" " alt="" coords="438,669,642,1004"/>
+<area shape="poly" id="edge8_Node000007_Node000006" title=" " alt="" coords="666,571,628,655,624,652,662,575"/>
+<area shape="poly" id="edge7_Node000004_Node000007" title=" " alt="" coords="503,668,493,583,489,490,494,393,511,300,525,269,527,264,517,301,499,394,494,490,498,583,508,670"/>
+<area shape="rect" id="Node000008" href="$d3/d8b/structEmptySelectorCallback.html" title="A callback for the GenericSelector class that does nothing." alt="" coords="291,378,452,496"/>
+<area shape="poly" id="edge9_Node000001_Node000008" title=" " alt="" coords="350,493,263,710,258,708,347,497"/>
+</map>

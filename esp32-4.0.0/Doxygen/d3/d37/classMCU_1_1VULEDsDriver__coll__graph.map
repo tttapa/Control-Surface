@@ -1,0 +1,9 @@
+<map id="VULEDsDriver&lt; NumLEDs &gt;" name="VULEDsDriver&lt; NumLEDs &gt;">
+<area shape="rect" id="Node000001" title="Small helper to display the VU meters on an LED bar display." alt="" coords="5,1081,200,1176"/>
+<area shape="rect" id="Node000002" href="$d9/d89/classAH_1_1DotBarDisplayLEDs.html" title=" " alt="" coords="21,652,184,1032"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="104,1044,105,1082,100,1081,101,1049"/>
+<area shape="rect" id="Node000003" href="$df/d06/classAH_1_1LEDs.html" title="A class for collections of LEDs that can display ranges." alt="" coords="40,396,165,603"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="103,615,105,653,100,652,102,620"/>
+<area shape="rect" id="Node000004" href="$d0/d32/structAH_1_1Array.html" title=" " alt="" coords="20,5,186,323"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="103,320,105,380,100,379,102,326"/>
+</map>

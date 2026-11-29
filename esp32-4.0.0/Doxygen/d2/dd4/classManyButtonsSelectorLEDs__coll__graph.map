@@ -1,0 +1,29 @@
+<map id="ManyButtonsSelectorLEDs&lt; N &gt;" name="ManyButtonsSelectorLEDs&lt; N &gt;">
+<area shape="rect" id="Node000001" title="Selector that reads from &#160;buttons. &#160;&#160;&#160;This version displays the setting using LEDs." alt="" coords="392,1904,614,1976"/>
+<area shape="rect" id="Node000002" href="$de/d1e/classGenericManyButtonsSelector.html" title=" " alt="" coords="383,1341,623,1855"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="505,1868,505,1906,501,1902,501,1871"/>
+<area shape="rect" id="Node000003" href="$d0/d04/classGenericSelector.html" title=" " alt="" coords="112,760,268,1268"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="274,1252,283,1267,332,1353,386,1437,381,1438,327,1356,278,1269,274,1257"/>
+<area shape="rect" id="Node000004" href="$dc/d77/classSelectorBase.html" title="Base class for all Selectors exposing the get method, so it can be used by display elements etc,..." alt="" coords="145,447,267,542"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="204,554,200,760,195,760,204,559"/>
+<area shape="rect" id="Node000005" href="$d1/d55/classAH_1_1Updatable.html" title="A super class for object that have to be updated regularly." alt="" coords="5,424,121,564"/>
+<area shape="poly" id="edge4_Node000003_Node000005" title=" " alt="" coords="83,576,131,759,125,760,84,581"/>
+<area shape="rect" id="Node000006" href="$d8/d1a/classAH_1_1UpdatableCRTP.html" title=" " alt="" coords="255,5,448,251"/>
+<area shape="poly" id="edge5_Node000005_Node000006" title=" " alt="" coords="242,211,187,264,135,326,106,375,86,425,81,424,102,372,130,322,183,260,245,206"/>
+<area shape="rect" id="Node000008" href="$d1/d55/classAH_1_1Updatable.html" title=" " alt="" coords="342,358,565,631"/>
+<area shape="poly" id="edge8_Node000008_Node000006" title=" " alt="" coords="390,263,418,358,413,358,390,268"/>
+<area shape="rect" id="Node000007" href="$d4/d23/classDoublyLinkable.html" title=" " alt="" coords="292,947,485,1081"/>
+<area shape="poly" id="edge6_Node000006_Node000007" title=" " alt="" coords="368,932,345,807,327,665,321,569,319,494,327,324,335,253,336,248,332,324,325,494,326,569,332,664,351,806,374,933"/>
+<area shape="poly" id="edge7_Node000007_Node000008" title=" " alt="" coords="430,628,423,689,397,930,392,929,418,688,428,633"/>
+<area shape="rect" id="Node000009" href="$dd/d16/classDoublyLinkedList.html" title=" " alt="" coords="509,846,713,1181"/>
+<area shape="poly" id="edge10_Node000009_Node000008" title=" " alt="" coords="495,628,558,830,553,830,495,633"/>
+<area shape="poly" id="edge9_Node000006_Node000009" title=" " alt="" coords="615,846,616,704,612,553,599,419,588,365,574,325,552,288,524,254,492,224,462,198,460,193,496,220,528,251,556,285,579,323,593,364,604,418,617,553,622,704,620,847"/>
+<area shape="rect" id="Node000010" href="$d0/d32/structAH_1_1Array.html" title=" " alt="" coords="737,866,901,1162"/>
+<area shape="poly" id="edge11_Node000002_Node000010" title=" " alt="" coords="773,1159,727,1269,683,1347,634,1423,630,1419,678,1344,722,1267,769,1164"/>
+<area shape="rect" id="Node000011" href="$de/d0d/classAH_1_1Button.html" title="A class for reading and debouncing buttons and switches." alt="" coords="732,324,906,664"/>
+<area shape="poly" id="edge12_Node000010_Node000011" title=" " alt="" coords="820,662,822,850,817,848,818,667"/>
+<area shape="rect" id="Node000012" href="$d7/de2/structAH_1_1ExtIO_1_1pin__t.html" title="Type for storing pin numbers of Extended Input/Output elements." alt="" coords="688,14,802,242"/>
+<area shape="poly" id="edge13_Node000011_Node000012" title=" " alt="" coords="768,240,784,308,778,307,767,245"/>
+<area shape="rect" id="Node000013" href="$dc/db4/structAH_1_1Button_1_1InternalState.html" title=" " alt="" coords="825,47,962,209"/>
+<area shape="poly" id="edge14_Node000011_Node000013" title=" " alt="" coords="878,206,860,308,855,306,877,211"/>
+</map>

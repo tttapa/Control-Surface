@@ -1,0 +1,15 @@
+<map id="StaticSizeExtendedIOElement&lt; N &gt;" name="StaticSizeExtendedIOElement&lt; N &gt;">
+<area shape="rect" id="Node000001" title="A class for ExtendedIOElements with a fixed size." alt="" coords="5,1209,249,1326"/>
+<area shape="rect" id="Node000002" href="$d2/dda/classAH_1_1ExtendedIOElement.html" title="An abstract base class for Extended Input/Output elements." alt="" coords="371,352,576,1005"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="363,868,163,1211,158,1208,364,863"/>
+<area shape="rect" id="Node000004" href="$d4/d23/classDoublyLinkable.html" title=" " alt="" coords="272,1200,459,1334"/>
+<area shape="poly" id="edge4_Node000004_Node000002" title=" " alt="" coords="415,1002,384,1185,378,1183,413,1007"/>
+<area shape="rect" id="Node000005" href="$dd/d16/classDoublyLinkedList.html" title=" " alt="" coords="483,1100,681,1435"/>
+<area shape="poly" id="edge6_Node000005_Node000002" title=" " alt="" coords="534,1002,551,1084,546,1083,533,1007"/>
+<area shape="rect" id="Node000003" href="$d8/d1a/classAH_1_1UpdatableCRTP.html" title=" " alt="" coords="447,1508,717,1737"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="670,1493,675,1483,699,1429,715,1382,723,1338,726,1297,723,1254,715,1209,690,1101,668,1030,640,961,608,895,576,835,576,830,613,892,645,959,673,1028,695,1099,720,1208,728,1254,731,1297,729,1339,720,1383,704,1431,680,1485,674,1497"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="415,1345,515,1508,510,1508,413,1350"/>
+<area shape="poly" id="edge5_Node000003_Node000005" title=" " alt="" coords="583,1432,584,1492,580,1490,580,1437"/>
+<area shape="rect" id="Node000006" href="$d7/de2/structAH_1_1ExtIO_1_1pin__t.html" title="Type for storing pin numbers of Extended Input/Output elements." alt="" coords="417,5,531,234"/>
+<area shape="poly" id="edge7_Node000002_Node000006" title=" " alt="" coords="474,231,476,335,471,334,473,236"/>
+</map>

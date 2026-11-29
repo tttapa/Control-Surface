@@ -1,0 +1,38 @@
+<map id="EncoderSelector&lt; N &gt;" name="EncoderSelector&lt; N &gt;">
+<area shape="rect" id="Node000001" title="Selector that reads from a rotary encoder." alt="" coords="1028,1692,1184,1764"/>
+<area shape="rect" id="Node000002" href="$da/dbf/classGenericEncoderSelector.html" title=" " alt="" coords="1010,1442,1202,1643"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="1108,1655,1108,1694,1104,1690,1104,1659"/>
+<area shape="rect" id="Node000003" href="$d0/d04/classGenericSelector.html" title=" " alt="" coords="726,900,907,1369"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="916,1271,1038,1442,1032,1442,914,1276"/>
+<area shape="rect" id="Node000004" href="$dc/d77/classSelectorBase.html" title="Base class for all Selectors exposing the get method, so it can be used by display elements etc,..." alt="" coords="811,598,933,693"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="867,705,846,901,841,899,864,710"/>
+<area shape="rect" id="Node000005" href="$d1/d55/classAH_1_1Updatable.html" title="A super class for object that have to be updated regularly." alt="" coords="486,576,602,715"/>
+<area shape="poly" id="edge4_Node000003_Node000005" title=" " alt="" coords="578,726,616,803,671,901,729,996,724,996,667,904,611,806,578,731"/>
+<area shape="rect" id="Node000006" href="$d8/d1a/classAH_1_1UpdatableCRTP.html" title=" " alt="" coords="195,168,387,413"/>
+<area shape="poly" id="edge5_Node000005_Node000006" title=" " alt="" coords="397,396,436,440,469,485,496,529,519,576,513,576,491,532,465,488,432,443,398,401"/>
+<area shape="rect" id="Node000008" href="$d1/d55/classAH_1_1Updatable.html" title=" " alt="" coords="100,509,322,782"/>
+<area shape="poly" id="edge8_Node000008_Node000006" title=" " alt="" coords="260,430,244,509,239,508,261,425"/>
+<area shape="rect" id="Node000007" href="$d4/d23/classDoublyLinkable.html" title=" " alt="" coords="5,1067,198,1201"/>
+<area shape="poly" id="edge6_Node000006_Node000007" title=" " alt="" coords="77,1053,54,938,44,868,39,793,38,716,45,637,60,559,85,485,105,447,132,412,162,381,196,354,194,358,165,385,136,416,110,450,89,487,65,561,50,637,43,716,44,793,50,868,59,937,82,1053"/>
+<area shape="poly" id="edge7_Node000007_Node000008" title=" " alt="" coords="180,784,123,1051,118,1050,181,779"/>
+<area shape="rect" id="Node000009" href="$dd/d16/classDoublyLinkedList.html" title=" " alt="" coords="236,967,440,1302"/>
+<area shape="poly" id="edge10_Node000009_Node000008" title=" " alt="" coords="246,779,293,950,287,950,246,784"/>
+<area shape="poly" id="edge9_Node000006_Node000009" title=" " alt="" coords="344,966,346,739,341,612,331,487,325,432,325,427,336,486,347,611,351,738,349,967"/>
+<area shape="rect" id="Node000010" href="$d3/d8b/structEmptySelectorCallback.html" title="A callback for the GenericSelector class that does nothing." alt="" coords="626,587,788,704"/>
+<area shape="poly" id="edge11_Node000003_Node000010" title=" " alt="" coords="721,701,763,884,758,883,719,706"/>
+<area shape="rect" id="Node000011" href="$dd/da9/classAHEncoder.html" title="Class for reading quadrature encoders, heavily influenced by http://www.pjrc.com/teensy/td_libs_Encod..." alt="" coords="1026,930,1185,1338"/>
+<area shape="poly" id="edge12_Node000002_Node000011" title=" " alt="" coords="1107,1335,1108,1426,1103,1423,1104,1340"/>
+<area shape="poly" id="edge18_Node000011_Node000011" title=" " alt="" coords="1185,1084,1197,1091,1205,1102,1210,1116,1212,1134,1209,1157,1200,1173,1197,1170,1204,1155,1207,1134,1205,1117,1200,1104,1193,1095,1185,1089"/>
+<area shape="rect" id="Node000012" href="$d0/d32/structAH_1_1Array.html" title=" " alt="" coords="1374,486,1547,804"/>
+<area shape="poly" id="edge13_Node000011_Node000012" title=" " alt="" coords="1376,785,1364,806,1280,920,1198,1025,1194,1021,1276,916,1359,803,1372,789"/>
+<area shape="rect" id="Node000013" href="$d0/d32/structAH_1_1Array.html" title=" " alt="" coords="958,498,1142,793"/>
+<area shape="poly" id="edge14_Node000011_Node000013" title=" " alt="" coords="1068,790,1083,915,1078,913,1065,795"/>
+<area shape="rect" id="Node000014" href="$dc/d9d/structDirectPinRead.html" title=" " alt="" coords="998,254,1101,327"/>
+<area shape="poly" id="edge15_Node000013_Node000014" title=" " alt="" coords="1051,324,1052,481,1047,480,1049,329"/>
+<area shape="rect" id="Node000015" href="$df/ddb/structAH_1_1function__traits.html" title=" " alt="" coords="962,5,1138,95"/>
+<area shape="poly" id="edge16_Node000014_Node000015" title=" " alt="" coords="1051,92,1052,238,1047,237,1049,97"/>
+<area shape="rect" id="Node000016" href="$de/d62/structAtomicPosition.html" title=" " alt="" coords="1166,542,1350,748"/>
+<area shape="poly" id="edge17_Node000011_Node000016" title=" " alt="" coords="1228,746,1176,916,1172,913,1224,750"/>
+<area shape="rect" id="Node000017" href="$d7/de2/structAH_1_1ExtIO_1_1pin__t.html" title="Type for storing pin numbers of Extended Input/Output elements." alt="" coords="1341,1020,1455,1248"/>
+<area shape="poly" id="edge19_Node000002_Node000017" title=" " alt="" coords="1382,1246,1363,1311,1332,1370,1307,1402,1279,1430,1217,1480,1214,1475,1275,1426,1303,1398,1327,1367,1358,1309,1378,1250"/>
+</map>

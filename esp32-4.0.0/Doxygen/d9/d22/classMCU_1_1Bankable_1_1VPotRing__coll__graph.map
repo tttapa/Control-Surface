@@ -1,0 +1,26 @@
+<map id="VPotRing&lt; BankSize &gt;" name="VPotRing&lt; BankSize &gt;">
+<area shape="rect" id="Node000001" title="A MIDI input element that represents a Mackie Control Universal VPot ring." alt="" coords="613,2312,794,2741"/>
+<area shape="rect" id="Node000002" href="$d9/dc0/classBankableMatchingMIDIInputElement.html" title=" " alt="" coords="124,1612,390,2239"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="398,2232,403,2237,452,2299,507,2356,616,2455,611,2456,503,2360,448,2302,399,2240,398,2237"/>
+<area shape="rect" id="Node000003" href="$d5/dae/classMatchingMIDIInputElement.html" title=" " alt="" coords="102,1053,316,1517"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="228,1529,236,1613,231,1613,227,1534"/>
+<area shape="rect" id="Node000004" href="$d9/db1/classMIDIInputElement.html" title="A class for objects that listen for incoming MIDI events." alt="" coords="115,731,303,1004"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="209,1016,212,1054,206,1054,209,1021"/>
+<area shape="rect" id="Node000005" href="$d8/d1a/classAH_1_1UpdatableCRTP.html" title=" " alt="" coords="115,436,303,681"/>
+<area shape="poly" id="edge4_Node000004_Node000005" title=" " alt="" coords="209,694,212,731,206,731,209,699"/>
+<area shape="rect" id="Node000006" href="$d4/d23/classDoublyLinkable.html" title=" " alt="" coords="5,106,194,262"/>
+<area shape="poly" id="edge5_Node000005_Node000006" title=" " alt="" coords="126,274,176,436,171,436,127,279"/>
+<area shape="rect" id="Node000007" href="$dd/d16/classDoublyLinkedList.html" title=" " alt="" coords="218,5,418,363"/>
+<area shape="poly" id="edge6_Node000005_Node000007" title=" " alt="" coords="266,365,252,420,247,419,267,360"/>
+<area shape="rect" id="Node000008" href="$d2/dbf/classBankSettingChangeCallback.html" title="Callback class for Bankable objects that need to be notified when the active setting of their Bank ch..." alt="" coords="340,1249,534,1321"/>
+<area shape="poly" id="edge7_Node000002_Node000008" title=" " alt="" coords="424,1333,348,1613,342,1612,422,1339"/>
+<area shape="rect" id="Node000009" href="$d4/d23/classDoublyLinkable.html" title=" " alt="" coords="413,1858,618,1992"/>
+<area shape="poly" id="edge9_Node000009_Node000008" title=" " alt="" coords="435,1318,427,1541,426,1565,427,1588,439,1655,455,1723,490,1843,484,1842,449,1724,434,1657,422,1589,421,1565,422,1541,434,1324"/>
+<area shape="poly" id="edge8_Node000008_Node000009" title=" " alt="" coords="516,1843,516,1702,511,1621,502,1541,491,1480,476,1420,449,1324,449,1318,481,1418,496,1479,508,1541,516,1621,521,1702,521,1844"/>
+<area shape="rect" id="Node000010" href="$d2/dde/classInterfaces_1_1MCU_1_1IVPot.html" title=" " alt="" coords="642,1845,766,2006"/>
+<area shape="poly" id="edge10_Node000001_Node000010" title=" " alt="" coords="705,2019,706,2313,701,2311,702,2023"/>
+<area shape="rect" id="Node000011" href="$d0/d32/structAH_1_1Array.html" title=" " alt="" coords="789,1769,957,2082"/>
+<area shape="poly" id="edge11_Node000001_Node000011" title=" " alt="" coords="831,2080,771,2297,766,2294,827,2084"/>
+<area shape="rect" id="Node000012" href="$d4/de4/structMCU_1_1VPotState.html" title="Struct that keeps track of the value and overload indicator of a Mackie Control Universal VPot LED ri..." alt="" coords="811,1171,935,1400"/>
+<area shape="poly" id="edge12_Node000011_Node000012" title=" " alt="" coords="874,1397,876,1753,870,1751,872,1402"/>
+</map>

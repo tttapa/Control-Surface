@@ -1,0 +1,11 @@
+<map id="NoteCCKPLED&lt; Type &gt;" name="NoteCCKPLED&lt; Type &gt;">
+<area shape="rect" id="Node000001" title="Generic base class for classes that listen for MIDI Note, Control Change and Key Pressure events on a..." alt="" coords="33,1342,194,1548"/>
+<area shape="rect" id="Node000002" href="$d5/dae/classMatchingMIDIInputElement.html" title=" " alt="" coords="5,847,222,1294"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="114,1306,116,1342,111,1341,113,1311"/>
+<area shape="rect" id="Node000003" href="$d9/db1/classMIDIInputElement.html" title="A class for objects that listen for incoming MIDI events." alt="" coords="20,526,208,799"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="114,811,116,847,111,847,113,817"/>
+<area shape="rect" id="Node000004" href="$d8/d1a/classAH_1_1UpdatableCRTP.html" title=" " alt="" coords="19,210,208,478"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="114,490,116,526,111,526,114,495"/>
+<area shape="rect" id="Node000005" href="$d4/d23/classDoublyLinkable.html" title=" " alt="" coords="19,5,208,162"/>
+<area shape="poly" id="edge4_Node000004_Node000005" title=" " alt="" coords="114,174,116,210,111,210,114,179"/>
+</map>

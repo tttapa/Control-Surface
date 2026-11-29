@@ -1,0 +1,17 @@
+<map id="LCD&lt; BufferSize &gt;" name="LCD&lt; BufferSize &gt;">
+<area shape="rect" id="Node000001" title="A class that represents the Mackie Control Universal LCD display and saves the text it receives." alt="" coords="382,1211,537,1507"/>
+<area shape="rect" id="Node000002" href="$d9/db1/classMIDIInputElement.html" title=" " alt="" coords="126,731,292,1138"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="300,1128,306,1137,385,1257,380,1257,301,1139,299,1133"/>
+<area shape="rect" id="Node000003" href="$d8/d1a/classAH_1_1UpdatableCRTP.html" title=" " alt="" coords="115,436,303,681"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="209,694,212,731,206,731,209,699"/>
+<area shape="rect" id="Node000004" href="$d4/d23/classDoublyLinkable.html" title=" " alt="" coords="5,106,194,262"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="126,274,176,436,171,436,127,279"/>
+<area shape="rect" id="Node000005" href="$dd/d16/classDoublyLinkedList.html" title=" " alt="" coords="218,5,418,363"/>
+<area shape="poly" id="edge4_Node000003_Node000005" title=" " alt="" coords="266,365,252,420,247,419,267,360"/>
+<area shape="rect" id="Node000006" href="$d5/d37/classMCU_1_1LCDCounter.html" title="Counts the number of instances of the LCD class." alt="" coords="316,876,441,993"/>
+<area shape="poly" id="edge5_Node000001_Node000006" title=" " alt="" coords="394,1005,434,1212,429,1211,391,1009"/>
+<area shape="rect" id="Node000007" href="$d0/d32/structAH_1_1Array.html" title=" " alt="" coords="465,775,620,1093"/>
+<area shape="poly" id="edge6_Node000001_Node000007" title=" " alt="" coords="513,1091,494,1196,489,1193,510,1095"/>
+<area shape="rect" id="Node000008" href="$d2/d75/classCable.html" title="A type&#45;safe class for MIDI USB Cable numbers." alt="" coords="644,798,776,1071"/>
+<area shape="poly" id="edge7_Node000001_Node000008" title=" " alt="" coords="666,1069,634,1139,594,1202,550,1260,546,1256,590,1198,629,1137,662,1072"/>
+</map>

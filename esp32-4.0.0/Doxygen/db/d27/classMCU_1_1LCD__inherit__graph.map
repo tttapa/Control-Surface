@@ -1,0 +1,11 @@
+<map id="LCD&lt; BufferSize &gt;" name="LCD&lt; BufferSize &gt;">
+<area shape="rect" id="Node000001" title="A class that represents the Mackie Control Universal LCD display and saves the text it receives." alt="" coords="106,981,261,1321"/>
+<area shape="rect" id="Node000002" href="$d9/db1/classMIDIInputElement.html" title=" " alt="" coords="16,526,183,933"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="143,945,153,981,147,981,143,950"/>
+<area shape="rect" id="Node000003" href="$d8/d1a/classAH_1_1UpdatableCRTP.html" title=" " alt="" coords="5,210,194,478"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="100,490,102,526,97,526,100,495"/>
+<area shape="rect" id="Node000004" href="$d4/d23/classDoublyLinkable.html" title=" " alt="" coords="5,5,194,162"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="100,174,102,210,97,210,100,179"/>
+<area shape="rect" id="Node000005" href="$d5/d37/classMCU_1_1LCDCounter.html" title="Counts the number of instances of the LCD class." alt="" coords="206,671,332,788"/>
+<area shape="poly" id="edge4_Node000001_Node000005" title=" " alt="" coords="256,800,221,982,215,980,253,805"/>
+</map>

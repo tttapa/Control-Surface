@@ -1,0 +1,21 @@
+<map id="VU&lt; BankSize &gt;" name="VU&lt; BankSize &gt;">
+<area shape="rect" id="Node000001" title="A MIDI input element that represents a Mackie Control Universal VU meter." alt="" coords="246,2033,427,2418"/>
+<area shape="rect" id="Node000010" href="$db/d17/classMCU_1_1Bankable_1_1VULEDs.html" title="A MIDI input element that represents a Mackie Control Universal VU meter and displays its value using..." alt="" coords="225,2466,448,2695"/>
+<area shape="poly" id="edge9_Node000001_Node000010" title=" " alt="" coords="338,2431,339,2467,334,2465,335,2435"/>
+<area shape="rect" id="Node000002" href="$d9/dc0/classBankableMatchingMIDIInputElement.html" title=" " alt="" coords="92,1359,360,1985"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="292,1997,301,2033,295,2033,291,2002"/>
+<area shape="rect" id="Node000003" href="$d5/dae/classMatchingMIDIInputElement.html" title=" " alt="" coords="5,847,219,1311"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="159,1323,168,1359,163,1359,160,1328"/>
+<area shape="rect" id="Node000004" href="$d9/db1/classMIDIInputElement.html" title="A class for objects that listen for incoming MIDI events." alt="" coords="18,526,206,799"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="112,811,115,847,110,847,112,817"/>
+<area shape="rect" id="Node000005" href="$d8/d1a/classAH_1_1UpdatableCRTP.html" title=" " alt="" coords="18,210,207,478"/>
+<area shape="poly" id="edge4_Node000004_Node000005" title=" " alt="" coords="112,490,115,526,110,526,112,495"/>
+<area shape="rect" id="Node000006" href="$d4/d23/classDoublyLinkable.html" title=" " alt="" coords="18,5,207,162"/>
+<area shape="poly" id="edge5_Node000005_Node000006" title=" " alt="" coords="112,174,115,210,110,210,112,179"/>
+<area shape="rect" id="Node000007" href="$d2/dbf/classBankSettingChangeCallback.html" title="Callback class for Bankable objects that need to be notified when the active setting of their Bank ch..." alt="" coords="243,1043,438,1115"/>
+<area shape="poly" id="edge6_Node000002_Node000007" title=" " alt="" coords="331,1127,289,1359,284,1358,330,1132"/>
+<area shape="rect" id="Node000008" href="$d4/d23/classDoublyLinkable.html" title=" " alt="" coords="238,584,443,740"/>
+<area shape="poly" id="edge7_Node000007_Node000008" title=" " alt="" coords="341,753,343,1043,338,1043,340,758"/>
+<area shape="rect" id="Node000009" href="$dc/d25/classInterfaces_1_1MCU_1_1IVU.html" title="An abstract interface for VU meters." alt="" coords="384,1546,510,1797"/>
+<area shape="poly" id="edge8_Node000001_Node000009" title=" " alt="" coords="420,1810,377,2034,372,2033,418,1815"/>
+</map>

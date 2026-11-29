@@ -1,0 +1,25 @@
+<map id="PitchBendSender.hpp" name="PitchBendSender.hpp">
+<area shape="rect" id="Node000001" title=" " alt="" coords="601,5,760,33"/>
+<area shape="rect" id="Node000002" href="$d0/d1c/Bankable_2PBAbsoluteEncoder_8hpp.html" title=" " alt="" coords="5,81,180,109"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="586,35,193,84,181,85,180,80,192,78,587,29"/>
+<area shape="rect" id="Node000004" href="$d7/d50/ManyAddresses_2PBAbsoluteEncoder_8hpp.html" title=" " alt="" coords="204,81,378,109"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="593,37,362,83,361,78,598,36"/>
+<area shape="rect" id="Node000005" href="$d9/d50/PBAbsoluteEncoder_8hpp.html" title=" " alt="" coords="403,81,577,109"/>
+<area shape="poly" id="edge5_Node000001_Node000005" title=" " alt="" coords="635,38,524,83,523,78,630,40"/>
+<area shape="rect" id="Node000006" href="$d9/d99/Bankable_2PBPotentiometer_8hpp.html" title=" " alt="" coords="601,81,760,109"/>
+<area shape="poly" id="edge7_Node000001_Node000006" title=" " alt="" coords="682,47,683,82,678,79,679,51"/>
+<area shape="rect" id="Node000007" href="$da/df2/ManyAddresses_2PBPotentiometer_8hpp.html" title=" " alt="" coords="784,81,942,109"/>
+<area shape="poly" id="edge9_Node000001_Node000007" title=" " alt="" coords="728,37,833,81,828,80,727,42"/>
+<area shape="rect" id="Node000008" href="$d3/d74/PBPotentiometer_8hpp.html" title=" " alt="" coords="967,81,1125,109"/>
+<area shape="poly" id="edge11_Node000001_Node000008" title=" " alt="" coords="761,34,983,80,977,81,761,39"/>
+<area shape="rect" id="Node000009" href="$da/d6e/PBSmartPotentiometer_8hpp.html" title=" " alt="" coords="1148,81,1346,109"/>
+<area shape="poly" id="edge13_Node000001_Node000009" title=" " alt="" coords="775,30,1151,80,1146,81,775,35"/>
+<area shape="rect" id="Node000003" href="$db/dbf/Control__Surface_8h.html" title="The main header file that includes all Control&#45;Surface header files." alt="" coords="612,157,749,184"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="196,106,613,158,611,163,195,112"/>
+<area shape="poly" id="edge4_Node000004_Node000003" title=" " alt="" coords="376,109,615,156,610,157,376,115"/>
+<area shape="poly" id="edge6_Node000005_Node000003" title=" " alt="" coords="539,112,649,156,644,156,538,117"/>
+<area shape="poly" id="edge8_Node000006_Node000003" title=" " alt="" coords="682,123,683,158,678,154,679,126"/>
+<area shape="poly" id="edge10_Node000007_Node000003" title=" " alt="" coords="819,114,714,159,712,154,814,115"/>
+<area shape="poly" id="edge12_Node000008_Node000003" title=" " alt="" coords="968,112,747,159,746,153,963,112"/>
+<area shape="poly" id="edge14_Node000009_Node000003" title=" " alt="" coords="1136,111,749,163,749,158,1131,111"/>
+</map>

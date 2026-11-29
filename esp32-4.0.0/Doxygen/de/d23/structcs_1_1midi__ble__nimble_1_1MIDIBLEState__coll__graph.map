@@ -1,0 +1,7 @@
+<map id="MIDIBLEState" name="MIDIBLEState">
+<area shape="rect" id="Node000001" title=" " alt="" coords="98,262,249,396"/>
+<area shape="rect" id="Node000002" href="$dd/da4/classMIDIBLEInstance.html" title="Defines the interface for callback functions registered by the low&#45;level BLE code." alt="" coords="5,5,162,189"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="120,187,144,246,139,247,118,192"/>
+<area shape="rect" id="Node000003" href="$d2/d62/structBLESettings.html" title="Configuration options for the low&#45;level BLE code." alt="" coords="186,5,341,189"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="236,187,218,239,214,249,210,245,213,237,233,191"/>
+</map>

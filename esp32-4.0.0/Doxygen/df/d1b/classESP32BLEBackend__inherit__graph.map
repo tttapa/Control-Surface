@@ -1,0 +1,7 @@
+<map id="ESP32BLEBackend&lt; Impl &gt;" name="ESP32BLEBackend&lt; Impl &gt;">
+<area shape="rect" id="Node000001" title="ESP32 backend intended to be plugged into GenericBLEMIDI_Interface." alt="" coords="124,612,316,1108"/>
+<area shape="rect" id="Node000002" href="$dd/da0/classThreadedBLEMIDISender.html" title=" " alt="" coords="5,5,224,564"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="169,576,177,612,172,612,168,581"/>
+<area shape="rect" id="Node000003" href="$dd/da4/classMIDIBLEInstance.html" title="Defines the interface for callback functions registered by the low&#45;level BLE code." alt="" coords="248,192,405,376"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="308,389,268,613,263,611,306,393"/>
+</map>

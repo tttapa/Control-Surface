@@ -1,0 +1,16 @@
+<map id="Graphical Class Hierarchy" name="Graphical Class Hierarchy">
+<area shape="rect" id="Node000000" href="$da/d36/classAH_1_1GenericFilteredAnalog.html" title="FilteredAnalog base class with generic MappingFunction." alt="" coords="5,54,224,132"/>
+<area shape="rect" id="Node000001" href="$d3/d6e/classAH_1_1FilteredAnalog.html" title=" " alt="" coords="286,160,461,205"/>
+<area shape="poly" id="edge439_Node000000_Node000001" title=" " alt="" coords="238,133,273,145,308,159,303,160,271,150,238,139"/>
+<area shape="rect" id="Node000003" href="$d3/d6e/classAH_1_1FilteredAnalog.html" title=" " alt="" coords="272,229,475,274"/>
+<area shape="poly" id="edge440_Node000000_Node000003" title=" " alt="" coords="222,139,226,142,242,161,250,180,258,198,273,215,293,229,288,228,270,219,253,200,245,182,237,164,222,146,221,145"/>
+<area shape="rect" id="Node000004" href="$d3/d6e/classAH_1_1FilteredAnalog.html" title=" " alt="" coords="273,5,474,50"/>
+<area shape="poly" id="edge441_Node000000_Node000004" title=" " alt="" coords="237,59,284,49,280,52,240,64"/>
+<area shape="rect" id="Node000005" href="$d3/d6e/classAH_1_1FilteredAnalog.html" title="A class that reads and filters an analog input." alt="" coords="273,74,474,136"/>
+<area shape="poly" id="edge442_Node000000_Node000005" title=" " alt="" coords="239,96,275,99,270,101,240,101"/>
+<area shape="rect" id="Node000002" href="$da/d36/classAH_1_1GenericFilteredAnalog.html" title="FilteredAnalog base class with generic MappingFunction." alt="" coords="5,156,224,235"/>
+<area shape="poly" id="edge443_Node000002_Node000001" title=" " alt="" coords="239,187,288,186,282,187,239,192"/>
+<area shape="poly" id="edge444_Node000002_Node000003" title=" " alt="" coords="239,220,274,230,268,230,239,225"/>
+<area shape="poly" id="edge445_Node000002_Node000004" title=" " alt="" coords="218,145,222,142,237,121,245,101,253,81,270,60,292,49,287,52,273,64,257,84,250,103,242,124,226,145,222,149"/>
+<area shape="poly" id="edge446_Node000002_Node000005" title=" " alt="" coords="237,150,286,135,281,138,239,155"/>
+</map>

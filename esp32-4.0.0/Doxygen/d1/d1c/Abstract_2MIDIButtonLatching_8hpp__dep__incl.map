@@ -1,0 +1,10 @@
+<map id="MIDIButtonLatching.hpp" name="MIDIButtonLatching.hpp">
+<area shape="rect" id="Node000001" title=" " alt="" coords="97,5,274,33"/>
+<area shape="rect" id="Node000002" href="$d0/d04/CCButtonLatching_8hpp.html" title=" " alt="" coords="5,81,171,109"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="154,44,107,83,104,78,158,41"/>
+<area shape="rect" id="Node000004" href="$d6/d09/NoteButtonLatching_8hpp.html" title=" " alt="" coords="195,81,373,109"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="216,40,269,80,264,81,214,45"/>
+<area shape="rect" id="Node000003" href="$db/dbf/Control__Surface_8h.html" title="The main header file that includes all Control&#45;Surface header files." alt="" coords="117,157,254,184"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="118,116,171,156,165,157,116,121"/>
+<area shape="poly" id="edge4_Node000004_Node000003" title=" " alt="" coords="257,117,204,159,202,154,252,119"/>
+</map>

@@ -1,0 +1,17 @@
+<map id="SelectorDisplay" name="SelectorDisplay">
+<area shape="rect" id="Node000001" title="A class for displaying the setting of a Selector object." alt="" coords="483,1219,622,1470"/>
+<area shape="rect" id="Node000002" href="$d8/d43/classDisplayElement.html" title="An interface for elements that draw to a display." alt="" coords="221,674,372,1082"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="380,1013,474,1176,496,1220,491,1219,469,1178,378,1018"/>
+<area shape="rect" id="Node000003" href="$d4/d23/classDoublyLinkable.html" title=" " alt="" coords="5,1286,249,1403"/>
+<area shape="poly" id="edge3_Node000003_Node000002" title=" " alt="" coords="220,962,175,1029,154,1067,137,1107,127,1147,122,1190,121,1270,116,1269,116,1189,122,1146,132,1105,149,1065,170,1026,222,957"/>
+<area shape="rect" id="Node000006" href="$dd/d16/classDoublyLinkedList.html" title=" " alt="" coords="273,1177,459,1512"/>
+<area shape="poly" id="edge7_Node000006_Node000002" title=" " alt="" coords="286,1079,296,1153,297,1161,292,1160,291,1153,284,1084"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="160,1271,213,1152,239,1084,241,1079,218,1154,165,1274"/>
+<area shape="rect" id="Node000004" href="$df/d42/classDisplayInterface.html" title="An interface for displays." alt="" coords="194,127,399,601"/>
+<area shape="poly" id="edge4_Node000002_Node000004" title=" " alt="" coords="297,599,299,658,294,657,296,604"/>
+<area shape="rect" id="Node000005" title=" " alt="" coords="276,5,317,78"/>
+<area shape="poly" id="edge5_Node000004_Node000005" title=" " alt="" coords="297,90,299,127,294,127,296,95"/>
+<area shape="poly" id="edge6_Node000002_Node000006" title=" " alt="" coords="344,1177,334,1106,335,1101,336,1096,339,1105,349,1178"/>
+<area shape="rect" id="Node000007" href="$dc/d77/classSelectorBase.html" title="Base class for all Selectors exposing the get method, so it can be used by display elements etc,..." alt="" coords="492,831,614,925"/>
+<area shape="poly" id="edge8_Node000001_Node000007" title=" " alt="" coords="554,923,555,1203,550,1201,551,927"/>
+</map>

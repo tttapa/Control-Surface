@@ -1,0 +1,5 @@
+<map id="MIDI Output Elements" name="MIDI Output Elements">
+<area shape="rect" id="Node000002" href="$d2/d00/group__BankableMIDIOutputElements.html" title="All Elements that send out MIDI events, and that can be banked." alt="" coords="218,5,381,50"/>
+<area shape="rect" id="Node000001" title="All Elements that send out MIDI events." alt="" coords="5,48,170,76"/>
+<area shape="rect" id="Node000003" href="$d3/dc0/group__ManyAddressesMIDIOutputElements.html" title="All Elements that send out MIDI events, and that can banked, with a list of arbitrary addresses." alt="" coords="218,75,380,119"/>
+</map>

@@ -1,0 +1,13 @@
+<map id="Updatable&lt; T &gt;" name="Updatable&lt; T &gt;">
+<area shape="rect" id="Node000001" title="A super class for object that have to be updated regularly." alt="" coords="5,367,121,507"/>
+<area shape="rect" id="Node000002" href="$d8/d1a/classAH_1_1UpdatableCRTP.html" title=" " alt="" coords="107,5,300,251"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="141,267,97,369,92,367,142,262"/>
+<area shape="rect" id="Node000004" href="$d1/d55/classAH_1_1Updatable.html" title=" " alt="" coords="196,300,418,574"/>
+<area shape="poly" id="edge4_Node000004_Node000002" title=" " alt="" coords="249,263,264,301,259,301,249,268"/>
+<area shape="rect" id="Node000003" href="$d4/d23/classDoublyLinkable.html" title=" " alt="" coords="116,770,309,904"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="199,755,181,574,175,437,181,300,187,253,188,248,186,300,181,437,186,573,204,755"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="243,571,237,598,223,677,216,753,211,752,217,676,232,597,241,576"/>
+<area shape="rect" id="Node000005" href="$dd/d16/classDoublyLinkedList.html" title=" " alt="" coords="349,669,553,1004"/>
+<area shape="poly" id="edge6_Node000005_Node000004" title=" " alt="" coords="357,571,388,653,382,653,355,576"/>
+<area shape="poly" id="edge5_Node000002_Node000005" title=" " alt="" coords="478,668,483,581,480,486,473,438,463,391,448,345,429,302,406,267,378,236,346,209,314,187,313,181,349,205,381,232,410,264,434,299,453,343,468,389,478,437,485,485,489,581,483,670"/>
+</map>

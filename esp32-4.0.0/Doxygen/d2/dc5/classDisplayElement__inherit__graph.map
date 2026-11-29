@@ -1,0 +1,23 @@
+<map id="DisplayElement" name="DisplayElement">
+<area shape="rect" id="Node000001" title="An interface for elements that draw to a display." alt="" coords="768,193,918,622"/>
+<area shape="rect" id="Node000003" href="$da/dce/classBitmapDisplay.html" title=" " alt="" coords="5,670,190,1234"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="751,424,631,452,559,472,484,499,408,531,334,571,265,617,204,672,192,685,187,682,200,668,262,613,332,566,406,527,482,494,558,467,630,447,755,421"/>
+<area shape="rect" id="Node000004" href="$d6/dc4/classBankDisplay.html" title="A class for displaying the setting of a Bank object." alt="" coords="214,827,333,1078"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="751,433,658,467,548,516,492,548,439,584,390,625,348,672,325,707,307,746,295,787,286,828,281,826,289,786,302,744,320,705,344,669,387,622,436,580,489,543,545,512,656,462,755,430"/>
+<area shape="rect" id="Node000005" href="$da/dce/classBitmapDisplay.html" title="A class that displays a bitmap depending on the state of a MIDINote or any other object that has a ge..." alt="" coords="357,849,542,1055"/>
+<area shape="poly" id="edge4_Node000001_Node000005" title=" " alt="" coords="754,472,707,513,654,560,602,614,557,672,532,715,510,760,477,851,473,848,505,758,527,712,553,669,598,610,650,557,704,509,758,468"/>
+<area shape="rect" id="Node000006" href="$dc/d95/classMCU_1_1AnalogVUDisplay.html" title=" " alt="" coords="567,816,751,1089"/>
+<area shape="poly" id="edge5_Node000001_Node000006" title=" " alt="" coords="768,635,707,817,703,814,764,638"/>
+<area shape="rect" id="Node000007" href="$d7/dae/classMCU_1_1LCDDisplay.html" title="Displays the text of the Mackie Control Universal LCD screen for a single track." alt="" coords="776,737,910,1167"/>
+<area shape="poly" id="edge6_Node000001_Node000007" title=" " alt="" coords="844,635,845,739,841,736,842,640"/>
+<area shape="rect" id="Node000008" href="$d1/dc8/classMCU_1_1TimeDisplayDisplay.html" title="Displays the MCU time code display." alt="" coords="935,760,1103,1145"/>
+<area shape="poly" id="edge7_Node000001_Node000008" title=" " alt="" coords="918,634,960,761,954,759,916,639"/>
+<area shape="rect" id="Node000009" href="$d3/d98/classMCU_1_1VPotDisplay.html" title="Displays the position of a MCU V&#45;Pot." alt="" coords="1128,793,1289,1111"/>
+<area shape="poly" id="edge8_Node000001_Node000009" title=" " alt="" coords="930,471,979,512,1028,559,1076,612,1117,669,1149,729,1173,794,1168,792,1144,731,1113,672,1072,615,1024,563,975,516,929,476"/>
+<area shape="rect" id="Node000010" href="$d4/d42/classMCU_1_1VUDisplay.html" title="Displays a MCU level meter." alt="" coords="1313,726,1485,1178"/>
+<area shape="poly" id="edge9_Node000001_Node000010" title=" " alt="" coords="932,435,1021,471,1120,521,1170,552,1218,587,1264,626,1304,669,1341,727,1336,726,1300,672,1260,630,1215,591,1167,557,1117,526,1019,476,933,441"/>
+<area shape="rect" id="Node000011" href="$d3/d51/classSelectorDisplay.html" title="A class for displaying the setting of a Selector object." alt="" coords="1510,816,1648,1089"/>
+<area shape="poly" id="edge10_Node000001_Node000011" title=" " alt="" coords="933,417,1060,442,1135,462,1213,488,1291,521,1367,562,1437,610,1500,669,1524,701,1543,738,1557,776,1567,817,1563,815,1552,778,1538,740,1520,704,1496,672,1434,615,1364,566,1289,526,1211,493,1133,467,1059,447,934,422"/>
+<area shape="rect" id="Node000002" href="$d4/d23/classDoublyLinkable.html" title=" " alt="" coords="721,5,965,145"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="844,157,846,194,840,192,842,162"/>
+</map>

@@ -1,0 +1,17 @@
+<map id="GenericMIDIRotaryEncoder&lt; Enc, BankAddress, Sender &gt;" name="GenericMIDIRotaryEncoder&lt; Enc, BankAddress, Sender &gt;">
+<area shape="rect" id="Node000001" title="An abstract class for rotary encoders that send MIDI events and that can be added to a Bank." alt="" coords="66,714,278,959"/>
+<area shape="rect" id="Node000002" href="$d1/d55/classAH_1_1Updatable.html" title="A super class for object that have to be updated regularly." alt="" coords="5,367,144,507"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="96,519,145,714,140,714,94,524"/>
+<area shape="rect" id="Node000003" href="$d8/d1a/classAH_1_1UpdatableCRTP.html" title=" " alt="" coords="352,5,544,251"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="337,179,246,233,200,266,158,302,131,334,109,369,104,367,127,331,154,298,197,261,243,228,340,175"/>
+<area shape="rect" id="Node000005" href="$d1/d55/classAH_1_1Updatable.html" title=" " alt="" coords="411,300,634,574"/>
+<area shape="poly" id="edge5_Node000005_Node000003" title=" " alt="" coords="482,263,492,301,487,300,481,268"/>
+<area shape="rect" id="Node000004" href="$d4/d23/classDoublyLinkable.html" title=" " alt="" coords="320,770,512,904"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="403,754,394,662,387,548,387,424,397,300,409,253,410,248,403,301,392,424,393,548,399,662,408,756"/>
+<area shape="poly" id="edge4_Node000004_Node000005" title=" " alt="" coords="477,571,472,598,435,754,430,751,466,597,475,576"/>
+<area shape="rect" id="Node000006" href="$dd/d16/classDoublyLinkedList.html" title=" " alt="" coords="560,669,763,1004"/>
+<area shape="poly" id="edge7_Node000006_Node000005" title=" " alt="" coords="571,571,600,653,595,652,569,576"/>
+<area shape="poly" id="edge6_Node000003_Node000006" title=" " alt="" coords="688,668,693,581,691,487,675,391,662,345,644,302,627,272,606,245,558,200,558,194,610,242,632,269,649,299,667,344,681,390,696,486,699,581,693,670"/>
+<area shape="rect" id="Node000007" href="$db/dd2/classEncoderState.html" title=" " alt="" coords="168,325,336,549"/>
+<area shape="poly" id="edge8_Node000001_Node000007" title=" " alt="" coords="231,546,202,698,197,696,229,551"/>
+</map>

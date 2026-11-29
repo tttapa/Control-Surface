@@ -1,0 +1,9 @@
+<map id="Graphical Class Hierarchy" name="Graphical Class Hierarchy">
+<area shape="rect" id="Node000000" title=" " alt="" coords="5,57,254,85"/>
+<area shape="rect" id="Node000001" href="$d2/d94/classAH_1_1AnalogMultiplex.html" title=" " alt="" coords="303,5,468,33"/>
+<area shape="poly" id="edge483_Node000000_Node000001" title=" " alt="" coords="215,51,316,33,311,35,217,56"/>
+<area shape="rect" id="Node000002" href="$d2/d94/classAH_1_1AnalogMultiplex.html" title=" " alt="" coords="303,57,468,85"/>
+<area shape="poly" id="edge484_Node000000_Node000002" title=" " alt="" coords="269,69,305,71,300,72,270,74"/>
+<area shape="rect" id="Node000003" href="$d2/d94/classAH_1_1AnalogMultiplex.html" title="A class for reading multiplexed analog inputs." alt="" coords="302,109,469,137"/>
+<area shape="poly" id="edge485_Node000000_Node000003" title=" " alt="" coords="216,86,316,108,311,109,216,91"/>
+</map>

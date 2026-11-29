@@ -1,0 +1,13 @@
+<map id="SingleAddressMultipleBanks&lt; N &gt;" name="SingleAddressMultipleBanks&lt; N &gt;">
+<area shape="rect" id="Node000001" title=" " alt="" coords="217,1429,452,1590"/>
+<area shape="rect" id="Node000002" href="$d0/d32/structAH_1_1Array.html" title=" " alt="" coords="5,926,285,1222"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="211,1219,296,1413,290,1413,207,1223"/>
+<area shape="rect" id="Node000003" href="$d2/d97/classOutputBankableMIDIAddress.html" title="A base class for all MIDIOutputElements that can be banked." alt="" coords="34,580,257,719"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="146,716,148,909,143,909,145,722"/>
+<area shape="rect" id="Node000004" href="$d2/d4e/classOutputBankableMIDIAddress__Base.html" title="Class for keeping track of the active bank, and allows locking of the bank setting." alt="" coords="27,329,263,530"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="145,543,148,580,143,580,145,548"/>
+<area shape="rect" id="Node000005" href="$d9/d36/classOutputBank.html" title="A class for changing the address of BankableMIDIOutputs." alt="" coords="66,5,224,256"/>
+<area shape="poly" id="edge4_Node000004_Node000005" title=" " alt="" coords="145,253,148,312,143,312,145,259"/>
+<area shape="rect" id="Node000006" href="$d7/d0f/classMIDIAddress.html" title="A type&#45;safe utility class for saving a MIDI address consisting of a 7&#45;bit address,..." alt="" coords="309,792,488,1356"/>
+<area shape="poly" id="edge5_Node000001_Node000006" title=" " alt="" coords="359,1353,351,1413,346,1411,355,1358"/>
+</map>

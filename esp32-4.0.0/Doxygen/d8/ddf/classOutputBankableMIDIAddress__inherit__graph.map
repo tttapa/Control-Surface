@@ -1,0 +1,11 @@
+<map id="OutputBankableMIDIAddress" name="OutputBankableMIDIAddress">
+<area shape="rect" id="Node000001" title="A base class for all MIDIOutputElements that can be banked." alt="" coords="210,277,433,416"/>
+<area shape="rect" id="Node000003" href="$dc/d06/classBankable_1_1DualAddresses.html" title=" " alt="" coords="5,464,203,648"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="242,424,201,466,198,462,238,428"/>
+<area shape="rect" id="Node000004" href="$d7/db5/classBankable_1_1MatrixAddress.html" title=" " alt="" coords="227,478,416,634"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="323,428,324,479,319,477,320,433"/>
+<area shape="rect" id="Node000005" href="$df/de5/classBankable_1_1SingleAddress.html" title=" " alt="" coords="441,498,592,614"/>
+<area shape="poly" id="edge4_Node000001_Node000005" title=" " alt="" coords="396,424,466,498,460,498,395,429"/>
+<area shape="rect" id="Node000002" href="$d2/d4e/classOutputBankableMIDIAddress__Base.html" title="Class for keeping track of the active bank, and allows locking of the bank setting." alt="" coords="204,5,440,229"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="323,241,324,278,319,276,321,246"/>
+</map>

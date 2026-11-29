@@ -1,0 +1,11 @@
+<map id="CCAbsoluteEncoder&lt; NumBanks &gt;" name="CCAbsoluteEncoder&lt; NumBanks &gt;">
+<area shape="rect" id="Node000001" title="A class of MIDIOutputElements that read the input of a quadrature (rotary) encoder and send out absol..." alt="" coords="59,1448,223,1537"/>
+<area shape="rect" id="Node000002" href="$df/db5/classBankable_1_1GenericMIDIAbsoluteEncoder.html" title=" " alt="" coords="5,713,276,1400"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="142,1413,143,1449,138,1447,139,1417"/>
+<area shape="rect" id="Node000003" href="$d1/d55/classAH_1_1Updatable.html" title="A super class for object that have to be updated regularly." alt="" coords="71,526,210,665"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="141,677,143,713,138,713,140,683"/>
+<area shape="rect" id="Node000004" href="$d8/d1a/classAH_1_1UpdatableCRTP.html" title=" " alt="" coords="44,210,237,478"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="141,490,143,526,138,526,140,495"/>
+<area shape="rect" id="Node000005" href="$d4/d23/classDoublyLinkable.html" title=" " alt="" coords="44,5,237,162"/>
+<area shape="poly" id="edge4_Node000004_Node000005" title=" " alt="" coords="141,174,143,210,138,210,141,179"/>
+</map>

@@ -1,0 +1,47 @@
+<map id="AHEncoder.hpp" name="AHEncoder.hpp">
+<area shape="rect" id="Node000001" title=" " alt="" coords="649,5,768,33"/>
+<area shape="rect" id="Node000002" href="$d2/d54/AHEncoder_8cpp.html" title=" " alt="" coords="5,81,124,109"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="631,28,410,51,136,84,126,85,123,80,135,78,410,45,636,26"/>
+<area shape="rect" id="Node000003" href="$d7/de4/EncoderSelector_8hpp.html" title=" " alt="" coords="148,81,301,109"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="632,34,302,84,301,79,635,30"/>
+<area shape="rect" id="Node000006" href="$d0/d8b/Abstract_2MIDIAbsoluteEncoder_8hpp.html" title=" " alt="" coords="416,81,604,109"/>
+<area shape="poly" id="edge6_Node000001_Node000006" title=" " alt="" coords="661,38,546,83,544,78,656,40"/>
+<area shape="rect" id="Node000009" href="$d6/dd6/Bankable_2Abstract_2MIDIAbsoluteEncoder_8hpp.html" title=" " alt="" coords="815,81,1002,109"/>
+<area shape="poly" id="edge11_Node000001_Node000009" title=" " alt="" coords="759,36,875,80,870,80,758,41"/>
+<area shape="rect" id="Node000014" href="$db/d50/Abstract_2MIDIRotaryEncoder_8hpp.html" title=" " alt="" coords="1212,81,1386,109"/>
+<area shape="poly" id="edge20_Node000001_Node000014" title=" " alt="" coords="784,27,1215,82,1209,83,783,32"/>
+<area shape="rect" id="Node000016" href="$da/dd5/Bankable_2Abstract_2MIDIRotaryEncoder_8hpp.html" title=" " alt="" coords="1596,81,1770,109"/>
+<area shape="poly" id="edge23_Node000001_Node000016" title=" " alt="" coords="784,23,1598,85,1594,89,784,29"/>
+<area shape="rect" id="Node000004" href="$db/dbf/Control__Surface_8h.html" title="The main header file that includes all Control&#45;Surface header files." alt="" coords="840,232,977,260"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="131,115,93,127,62,143,52,152,47,161,48,171,56,182,70,192,96,201,172,215,275,226,394,234,643,241,842,245,837,245,643,247,394,239,275,231,171,221,94,206,68,197,52,186,43,173,42,160,48,149,59,139,91,123,135,111"/>
+<area shape="rect" id="Node000005" href="$d3/dce/SelectorLEDs_8hpp.html" title=" " alt="" coords="65,157,200,184"/>
+<area shape="poly" id="edge4_Node000003_Node000005" title=" " alt="" coords="199,117,150,158,147,154,194,120"/>
+<area shape="poly" id="edge5_Node000005_Node000004" title=" " alt="" coords="216,182,571,218,843,240,837,241,570,223,215,187"/>
+<area shape="rect" id="Node000007" href="$dd/d09/CCAbsoluteEncoder_8hpp.html" title=" " alt="" coords="224,157,399,184"/>
+<area shape="poly" id="edge7_Node000006_Node000007" title=" " alt="" coords="463,114,348,159,346,154,457,115"/>
+<area shape="rect" id="Node000008" href="$d9/d50/PBAbsoluteEncoder_8hpp.html" title=" " alt="" coords="423,157,597,184"/>
+<area shape="poly" id="edge9_Node000006_Node000008" title=" " alt="" coords="512,122,512,158,508,155,508,127"/>
+<area shape="poly" id="edge8_Node000007_Node000004" title=" " alt="" coords="414,182,842,235,838,238,414,187"/>
+<area shape="poly" id="edge10_Node000008_Node000004" title=" " alt="" coords="596,185,843,232,837,232,596,190"/>
+<area shape="rect" id="Node000010" href="$de/d19/Bankable_2CCAbsoluteEncoder_8hpp.html" title=" " alt="" coords="621,157,796,184"/>
+<area shape="poly" id="edge12_Node000009_Node000010" title=" " alt="" coords="861,114,745,159,744,154,856,115"/>
+<area shape="rect" id="Node000011" href="$d6/d0f/ManyAddresses_2CCAbsoluteEncoder_8hpp.html" title=" " alt="" coords="821,157,996,184"/>
+<area shape="poly" id="edge14_Node000009_Node000011" title=" " alt="" coords="910,123,911,158,906,155,907,126"/>
+<area shape="rect" id="Node000012" href="$d0/d1c/Bankable_2PBAbsoluteEncoder_8hpp.html" title=" " alt="" coords="1020,157,1194,184"/>
+<area shape="poly" id="edge16_Node000009_Node000012" title=" " alt="" coords="959,112,1074,156,1069,156,958,117"/>
+<area shape="rect" id="Node000013" href="$d7/d50/ManyAddresses_2PBAbsoluteEncoder_8hpp.html" title=" " alt="" coords="1219,157,1393,184"/>
+<area shape="poly" id="edge18_Node000009_Node000013" title=" " alt="" coords="995,109,1237,156,1232,156,995,115"/>
+<area shape="poly" id="edge13_Node000010_Node000004" title=" " alt="" coords="759,187,875,232,870,232,758,193"/>
+<area shape="poly" id="edge15_Node000011_Node000004" title=" " alt="" coords="910,198,910,234,907,230,907,202"/>
+<area shape="poly" id="edge17_Node000012_Node000004" title=" " alt="" coords="1060,190,945,234,943,229,1055,191"/>
+<area shape="poly" id="edge19_Node000013_Node000004" title=" " alt="" coords="1222,188,977,235,976,230,1217,188"/>
+<area shape="rect" id="Node000015" href="$dd/dd9/CCRotaryEncoder_8hpp.html" title=" " alt="" coords="1417,157,1578,184"/>
+<area shape="poly" id="edge21_Node000014_Node000015" title=" " alt="" coords="1349,112,1465,156,1460,156,1349,117"/>
+<area shape="poly" id="edge22_Node000015_Node000004" title=" " alt="" coords="1405,185,977,239,977,234,1399,185"/>
+<area shape="rect" id="Node000017" href="$dc/d8b/Bankable_2CCRotaryEncoder_8hpp.html" title=" " alt="" coords="1602,157,1764,184"/>
+<area shape="poly" id="edge24_Node000016_Node000017" title=" " alt="" coords="1685,123,1685,158,1681,154,1681,126"/>
+<area shape="rect" id="Node000018" href="$d1/d6f/ManyAddresses_2CCRotaryEncoder_8hpp.html" title=" " alt="" coords="1788,157,1949,184"/>
+<area shape="poly" id="edge26_Node000016_Node000018" title=" " alt="" coords="1731,112,1838,157,1833,156,1730,117"/>
+<area shape="poly" id="edge25_Node000017_Node000004" title=" " alt="" coords="1589,185,1240,221,977,242,977,237,1240,216,1584,185"/>
+<area shape="poly" id="edge27_Node000018_Node000004" title=" " alt="" coords="1775,185,1540,208,1315,225,977,244,977,239,1315,219,1540,203,1770,185"/>
+</map>

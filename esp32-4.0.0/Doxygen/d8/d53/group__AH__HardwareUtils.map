@@ -1,0 +1,4 @@
+<map id="Hardware Utilities" name="Hardware Utilities">
+<area shape="rect" id="Node000001" title="Classes used for debouncing buttons, incrementing/decrementing push buttons, scanning switch matrices..." alt="" coords="179,5,318,33"/>
+<area shape="rect" id="Node000002" href="$d7/d07/group__AH__group.html" title="Common utility library: https://github.com/tttapa/Arduino&#45;Helpers." alt="" coords="5,5,131,33"/>
+</map>

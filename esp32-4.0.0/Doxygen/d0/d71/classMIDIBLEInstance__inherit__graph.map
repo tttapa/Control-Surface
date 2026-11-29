@@ -1,0 +1,13 @@
+<map id="MIDIBLEInstance" name="MIDIBLEInstance">
+<area shape="rect" id="Node000001" title="Defines the interface for callback functions registered by the low&#45;level BLE code." alt="" coords="481,5,638,189"/>
+<area shape="rect" id="Node000002" href="$de/d82/classESP32BLEBackend.html" title=" " alt="" coords="5,237,226,1041"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="465,118,410,136,348,161,289,195,263,216,239,239,228,252,223,249,235,236,259,212,286,191,346,156,408,131,469,114"/>
+<area shape="rect" id="Node000003" href="$de/d82/classESP32BLEBackend.html" title=" " alt="" coords="250,237,440,1041"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="471,204,454,239,443,263,438,260,449,236,474,199"/>
+<area shape="rect" id="Node000004" href="$d9/d88/classArduinoBLEBackend.html" title="ArduinoBLE backend intended to be plugged into GenericBLEMIDI_Interface." alt="" coords="464,402,655,876"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="561,202,562,403,557,402,559,207"/>
+<area shape="rect" id="Node000005" href="$d5/d2a/classBTstackBackgroundBackend.html" title="Raspberry Pi Pico BTstack background backend intended to be plugged into GenericBLEMIDI_Interface." alt="" coords="679,402,872,876"/>
+<area shape="poly" id="edge4_Node000001_Node000005" title=" " alt="" coords="647,199,670,236,705,317,732,403,726,402,700,319,665,239,646,204"/>
+<area shape="rect" id="Node000006" href="$de/d82/classESP32BLEBackend.html" title="ESP32 backend intended to be plugged into GenericBLEMIDI_Interface." alt="" coords="896,391,1087,888"/>
+<area shape="poly" id="edge5_Node000001_Node000006" title=" " alt="" coords="652,113,712,130,774,155,834,190,861,211,886,236,912,270,933,309,951,349,965,392,960,391,946,351,929,311,907,273,882,239,858,215,831,194,772,160,710,135,653,118"/>
+</map>

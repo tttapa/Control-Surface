@@ -1,0 +1,21 @@
+<map id="MIDIButtonMatrix&lt; BankAddress, Sender, NumRows, NumCols &gt;" name="MIDIButtonMatrix&lt; BankAddress, Sender, NumRows, NumCols &gt;">
+<area shape="rect" id="Node000001" title="MIDIButtonMatrix." alt="" coords="543,967,772,1168"/>
+<area shape="rect" id="Node000002" href="$d1/d55/classAH_1_1Updatable.html" title="A super class for object that have to be updated regularly." alt="" coords="482,539,620,679"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="572,691,637,967,632,967,569,696"/>
+<area shape="rect" id="Node000003" href="$d8/d1a/classAH_1_1UpdatableCRTP.html" title=" " alt="" coords="191,50,383,296"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="392,304,465,412,499,476,527,540,522,539,494,478,461,415,392,309"/>
+<area shape="rect" id="Node000005" href="$d1/d55/classAH_1_1Updatable.html" title=" " alt="" coords="96,472,318,746"/>
+<area shape="poly" id="edge5_Node000005_Node000003" title=" " alt="" coords="262,308,235,473,229,472,261,313"/>
+<area shape="rect" id="Node000004" href="$d4/d23/classDoublyLinkable.html" title=" " alt="" coords="5,1000,198,1134"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="78,986,56,871,47,801,41,726,40,647,46,567,58,488,81,412,101,368,127,327,158,289,192,254,190,259,162,292,132,330,106,371,85,414,64,489,51,568,46,647,47,725,52,800,61,870,83,986"/>
+<area shape="poly" id="edge4_Node000004_Node000005" title=" " alt="" coords="178,743,123,985,118,983,174,747"/>
+<area shape="rect" id="Node000006" href="$dd/d16/classDoublyLinkedList.html" title=" " alt="" coords="229,900,433,1235"/>
+<area shape="poly" id="edge7_Node000006_Node000005" title=" " alt="" coords="245,743,284,884,279,884,243,748"/>
+<area shape="poly" id="edge6_Node000003_Node000006" title=" " alt="" coords="336,900,339,669,335,541,327,414,315,315,316,310,332,413,341,540,344,669,341,901"/>
+<area shape="rect" id="Node000007" href="$dd/d29/classAH_1_1ButtonMatrix.html" title=" " alt="" coords="644,413,885,805"/>
+<area shape="poly" id="edge8_Node000001_Node000007" title=" " alt="" coords="717,817,683,969,679,966,714,821"/>
+<area shape="rect" id="Node000008" href="$d0/d32/structAH_1_1Array.html" title=" " alt="" coords="615,5,751,340"/>
+<area shape="poly" id="edge9_Node000007_Node000008" title=" " alt="" coords="715,337,727,397,722,396,713,342"/>
+<area shape="rect" id="Node000009" href="$d0/d32/structAH_1_1Array.html" title=" " alt="" coords="776,5,913,340"/>
+<area shape="poly" id="edge10_Node000007_Node000009" title=" " alt="" coords="815,338,806,398,801,395,813,342"/>
+</map>

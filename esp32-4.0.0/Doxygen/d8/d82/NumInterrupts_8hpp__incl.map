@@ -1,0 +1,22 @@
+<map id="NumInterrupts.hpp" name="NumInterrupts.hpp">
+<area shape="rect" id="Node000001" title=" " alt="" coords="265,5,408,33"/>
+<area shape="rect" id="Node000002" href="$d6/ddf/Arduino-Wrapper_8h.html" title=" " alt="" coords="143,81,307,109"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="315,35,259,75,255,70,319,32"/>
+<area shape="rect" id="Node000009" href="$d0/da7/Settings_2NamespaceSettings_8hpp.html" title=" " alt="" coords="411,81,647,109"/>
+<area shape="poly" id="edge10_Node000001_Node000009" title=" " alt="" coords="371,31,483,74,478,76,371,36"/>
+<area shape="rect" id="Node000003" href="$d7/d79/MinMaxFix_8hpp.html" title=" " alt="" coords="228,157,408,184"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="242,107,292,147,287,147,241,112"/>
+<area shape="rect" id="Node000006" title=" " alt="" coords="19,308,102,336"/>
+<area shape="poly" id="edge9_Node000002_Node000006" title=" " alt="" coords="146,111,98,130,74,143,52,159,28,182,13,204,8,229,14,259,24,278,37,296,32,297,19,281,9,261,3,229,8,202,24,178,48,155,71,138,96,125,150,107"/>
+<area shape="rect" id="Node000008" title=" " alt="" coords="62,157,203,184"/>
+<area shape="poly" id="edge8_Node000002_Node000008" title=" " alt="" coords="207,111,163,149,159,145,210,107"/>
+<area shape="rect" id="Node000004" href="$d6/d3b/FixArduinoMacros_8hpp.html" title=" " alt="" coords="23,232,248,260"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="283,186,183,229,181,224,288,183"/>
+<area shape="rect" id="Node000007" href="$d6/db0/AH_2Settings_2NamespaceSettings_8hpp.html" title=" " alt="" coords="272,232,532,260"/>
+<area shape="poly" id="edge6_Node000003_Node000007" title=" " alt="" coords="334,182,378,222,373,222,332,187"/>
+<area shape="rect" id="Node000005" href="$d1/d65/Warnings_8hpp.html" title=" " alt="" coords="307,308,497,336"/>
+<area shape="poly" id="edge4_Node000004_Node000005" title=" " alt="" coords="184,258,342,302,338,305,183,263"/>
+<area shape="poly" id="edge5_Node000004_Node000006" title=" " alt="" coords="125,259,87,299,83,295,120,262"/>
+<area shape="poly" id="edge7_Node000007_Node000005" title=" " alt="" coords="404,259,404,294,400,291,400,262"/>
+<area shape="poly" id="edge11_Node000009_Node000005" title=" " alt="" coords="536,107,549,137,559,177,560,221,555,242,546,262,520,287,489,305,487,300,517,283,541,258,550,240,555,220,553,178,544,139,534,111"/>
+</map>

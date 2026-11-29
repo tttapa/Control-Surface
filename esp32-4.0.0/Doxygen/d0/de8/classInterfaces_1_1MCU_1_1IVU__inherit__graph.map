@@ -1,0 +1,15 @@
+<map id="IVU" name="IVU">
+<area shape="rect" id="Node000001" title="An abstract interface for VU meters." alt="" coords="216,5,344,256"/>
+<area shape="rect" id="Node000002" href="$d4/dce/classAudioVU.html" title="A VU meter that reads from an Audio stream using the Analyzer class." alt="" coords="24,382,152,611"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="208,250,180,306,141,384,136,382,175,303,210,245"/>
+<area shape="rect" id="Node000004" href="$d0/d43/classMCU_1_1Bankable_1_1VU.html" title="A MIDI input element that represents a Mackie Control Universal VU meter." alt="" coords="190,304,370,689"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="281,269,283,305,277,304,279,274"/>
+<area shape="rect" id="Node000006" href="$d8/d4c/classMCU_1_1VU.html" title="A MIDI input element that represents a Mackie Control Universal VU meter." alt="" coords="404,360,561,634"/>
+<area shape="poly" id="edge5_Node000001_Node000006" title=" " alt="" coords="351,247,385,303,416,360,410,360,380,306,351,252"/>
+<area shape="rect" id="Node000003" href="$d9/dbf/classAudioVULEDs.html" title="A VU meter that reads from an Audio stream using the AudioAnalyzePeak class, and displays it on an LE..." alt="" coords="5,748,144,955"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="84,624,81,749,76,749,82,629"/>
+<area shape="rect" id="Node000005" href="$db/d17/classMCU_1_1Bankable_1_1VULEDs.html" title="A MIDI input element that represents a Mackie Control Universal VU meter and displays its value using..." alt="" coords="169,737,391,966"/>
+<area shape="poly" id="edge4_Node000004_Node000005" title=" " alt="" coords="281,702,282,739,278,737,279,707"/>
+<area shape="rect" id="Node000007" href="$df/d36/classMCU_1_1VULEDs.html" title="A MIDI input element that represents a Mackie Control Universal VU meter and displays its value using..." alt="" coords="416,748,571,955"/>
+<area shape="poly" id="edge6_Node000006_Node000007" title=" " alt="" coords="489,646,493,750,488,748,486,650"/>
+</map>

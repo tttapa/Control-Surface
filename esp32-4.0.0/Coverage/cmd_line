@@ -1,0 +1,1 @@
+genhtml --prefix /home/runner/work/Control-Surface/Control-Surface /home/runner/work/Control-Surface/Control-Surface/build/ci-cov/coverage/coverage_total.info --output-directory=/home/runner/work/Control-Surface/Control-Surface/docs/Coverage --legend --title 9ebcbcfd7788b0835dc6f11d0fc518a727fb4524 --rc branch_coverage=0 -s --demangle-cpp

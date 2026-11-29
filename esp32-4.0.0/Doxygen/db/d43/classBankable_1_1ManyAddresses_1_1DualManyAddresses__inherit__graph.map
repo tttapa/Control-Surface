@@ -1,0 +1,7 @@
+<map id="DualManyAddresses&lt; NumBanks &gt;" name="DualManyAddresses&lt; NumBanks &gt;">
+<area shape="rect" id="Node000001" title=" " alt="" coords="24,397,222,553"/>
+<area shape="rect" id="Node000002" href="$dd/d3a/classManyAddresses__Base.html" title="A base class for all MIDIOutputElements that can have one of many addresses." alt="" coords="34,277,213,349"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="124,362,126,398,121,397,122,367"/>
+<area shape="rect" id="Node000003" href="$d2/d4e/classOutputBankableMIDIAddress__Base.html" title="Class for keeping track of the active bank, and allows locking of the bank setting." alt="" coords="5,5,241,229"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="124,241,126,277,121,276,123,246"/>
+</map>

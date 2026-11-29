@@ -1,0 +1,13 @@
+<map id="MIDI_Sink" name="MIDI_Sink">
+<area shape="rect" id="Node000001" title="Receives MIDI messages from a MIDI pipe." alt="" coords="5,5,242,524"/>
+<area shape="rect" id="Node000002" href="$df/d72/classMIDI__Pipe.html" title="Class that routes MIDI messages from a MIDI_Source to a MIDI_Sink." alt="" coords="47,620,284,1742"/>
+<area shape="poly" id="edge2_Node000002_Node000001" title=" " alt="" coords="106,537,108,548,107,620,102,620,103,548,105,542"/>
+<area shape="poly" id="edge5_Node000002_Node000001" title=" " alt="" coords="125,522,129,596,129,602,124,602,124,596,124,527"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="174,620,169,549,171,544,171,539,174,548,179,620"/>
+<area shape="rect" id="Node000003" href="$df/d5b/classMIDI__Source.html" title="Class that can send MIDI messages to a MIDI pipe." alt="" coords="55,1815,276,2468"/>
+<area shape="poly" id="edge4_Node000003_Node000002" title=" " alt="" coords="82,1739,88,1790,89,1798,84,1798,83,1791,82,1744"/>
+<area shape="poly" id="edge3_Node000002_Node000003" title=" " alt="" coords="163,1799,165,1744,166,1739,168,1800"/>
+<area shape="poly" id="edge6_Node000002_Node000003" title=" " alt="" coords="177,1815,177,1791,180,1761,181,1756,182,1791,182,1815"/>
+<area shape="rect" id="Node000004" href="$d4/d48/structMIDIStaller.html" title="Struct that can cause a MIDI_Pipe to be stalled." alt="" coords="266,195,389,334"/>
+<area shape="poly" id="edge7_Node000002_Node000004" title=" " alt="" coords="315,337,272,596,271,603,265,602,267,595,316,332"/>
+</map>

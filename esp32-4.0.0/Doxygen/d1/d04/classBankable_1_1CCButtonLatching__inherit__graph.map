@@ -1,0 +1,11 @@
+<map id="CCButtonLatching" name="CCButtonLatching">
+<area shape="rect" id="Node000001" title="A class of MIDIOutputElements that read the input of a latching push button or toggle switch,..." alt="" coords="52,1163,205,1235"/>
+<area shape="rect" id="Node000002" href="$d3/d0b/classBankable_1_1MIDIButtonLatching.html" title=" " alt="" coords="5,713,252,1115"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="130,1128,131,1164,126,1162,127,1132"/>
+<area shape="rect" id="Node000003" href="$d1/d55/classAH_1_1Updatable.html" title="A super class for object that have to be updated regularly." alt="" coords="59,526,198,665"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="129,677,131,714,126,713,128,683"/>
+<area shape="rect" id="Node000004" href="$d8/d1a/classAH_1_1UpdatableCRTP.html" title=" " alt="" coords="32,210,225,478"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="129,490,131,526,126,526,128,495"/>
+<area shape="rect" id="Node000005" href="$d4/d23/classDoublyLinkable.html" title=" " alt="" coords="32,5,225,162"/>
+<area shape="poly" id="edge4_Node000004_Node000005" title=" " alt="" coords="129,174,131,210,126,210,129,179"/>
+</map>

@@ -1,0 +1,112 @@
+<map id="Graphical Class Hierarchy" name="Graphical Class Hierarchy">
+<area shape="rect" id="Node000000" href="$d4/d23/classDoublyLinkable.html" title=" " alt="" coords="5,92,216,136"/>
+<area shape="rect" id="Node000001" href="$d8/d1a/classAH_1_1UpdatableCRTP.html" title=" " alt="" coords="264,92,474,136"/>
+<area shape="poly" id="edge373_Node000000_Node000001" title=" " alt="" coords="230,112,265,112,261,115,233,116"/>
+<area shape="rect" id="Node000002" href="$d5/d12/classMIDIOutputOnly.html" title=" " alt="" coords="574,100,699,128"/>
+<area shape="poly" id="edge374_Node000001_Node000002" title=" " alt="" coords="488,111,575,112,571,115,491,116"/>
+<area shape="rect" id="Node000003" href="$d6/db4/classSerialDebugMIDI__Output.html" title=" " alt="" coords="817,57,999,102"/>
+<area shape="poly" id="edge375_Node000002_Node000003" title=" " alt="" coords="713,102,819,89,815,92,715,106"/>
+<area shape="rect" id="Node000006" href="$d6/db4/classSerialDebugMIDI__Output.html" title=" " alt="" coords="817,126,999,171"/>
+<area shape="poly" id="edge377_Node000002_Node000006" title=" " alt="" coords="713,121,820,136,815,138,715,126"/>
+<area shape="rect" id="Node000008" href="$d6/db4/classSerialDebugMIDI__Output.html" title=" " alt="" coords="817,196,999,240"/>
+<area shape="poly" id="edge379_Node000002_Node000008" title=" " alt="" coords="682,132,799,181,834,194,829,195,797,186,683,137"/>
+<area shape="rect" id="Node000010" href="$d6/db4/classSerialDebugMIDI__Output.html" title="A wrapper class for debug MIDI outputs sending human&#45;readable MIDI messages over a Serial port of cla..." alt="" coords="798,5,1018,33"/>
+<area shape="poly" id="edge381_Node000002_Node000010" title=" " alt="" coords="679,91,735,66,797,42,839,32,835,35,799,47,737,71,682,95"/>
+<area shape="rect" id="Node000004" href="$dc/d60/classHardwareSerialDebugMIDI__Output.html" title="A class for debug MIDI outputs sending human&#45;readable MIDI messages over a HardwareSerial port." alt="" coords="1093,57,1286,102"/>
+<area shape="poly" id="edge376_Node000003_Node000004" title=" " alt="" coords="1014,77,1095,78,1090,80,1015,82"/>
+<area shape="rect" id="Node000007" href="$db/d36/classSoftwareSerialDebugMIDI__Output.html" title="A class for debug MIDI outputs sending human&#45;readable MIDI messages over a SoftwareSerial interface." alt="" coords="1096,126,1283,171"/>
+<area shape="poly" id="edge378_Node000006_Node000007" title=" " alt="" coords="1013,146,1098,148,1093,149,1015,151"/>
+<area shape="rect" id="Node000009" href="$d5/dbc/classUSBDebugMIDI__Output.html" title="A class for debug MIDI outputs sending human&#45;readable MIDI messages over the USB CDC connection." alt="" coords="1104,204,1275,232"/>
+<area shape="poly" id="edge380_Node000008_Node000009" title=" " alt="" coords="1014,215,1106,217,1101,219,1015,220"/>
+<area shape="rect" id="Node000050" href="$d4/d23/classDoublyLinkable.html" title=" " alt="" coords="9,496,212,540"/>
+<area shape="rect" id="Node000049" href="$d8/d1a/classAH_1_1UpdatableCRTP.html" title=" " alt="" coords="267,496,470,540"/>
+<area shape="poly" id="edge382_Node000050_Node000049" title=" " alt="" coords="227,515,269,516,265,519,229,520"/>
+<area shape="rect" id="Node000048" href="$d1/d55/classAH_1_1Updatable.html" title=" " alt="" coords="530,504,743,532"/>
+<area shape="poly" id="edge383_Node000049_Node000048" title=" " alt="" coords="486,515,532,517,527,519,487,520"/>
+<area shape="rect" id="Node000018" href="$d9/d73/classMIDI__Interface.html" title="An abstract class for MIDI interfaces." alt="" coords="850,556,966,584"/>
+<area shape="poly" id="edge384_Node000048_Node000018" title=" " alt="" coords="727,532,852,558,847,559,727,538"/>
+<area shape="rect" id="Node000019" href="$d0/dea/classGenericBLEMIDI__Interface.html" title=" " alt="" coords="1094,558,1284,603"/>
+<area shape="poly" id="edge385_Node000018_Node000019" title=" " alt="" coords="982,570,1097,576,1091,577,982,575"/>
+<area shape="rect" id="Node000021" href="$dd/d0e/classGenericUSBMIDI__Interface.html" title=" " alt="" coords="1070,628,1309,672"/>
+<area shape="poly" id="edge387_Node000018_Node000021" title=" " alt="" coords="974,586,1066,613,1110,627,1104,627,1065,618,974,591"/>
+<area shape="rect" id="Node000023" href="$dd/d0e/classGenericUSBMIDI__Interface.html" title=" " alt="" coords="1066,697,1313,742"/>
+<area shape="poly" id="edge389_Node000018_Node000023" title=" " alt="" coords="937,592,995,638,1030,662,1067,682,1097,696,1091,696,1065,687,1027,666,992,642,936,597"/>
+<area shape="rect" id="Node000025" href="$dd/d0e/classGenericUSBMIDI__Interface.html" title=" " alt="" coords="1085,766,1294,811"/>
+<area shape="poly" id="edge391_Node000018_Node000025" title=" " alt="" coords="926,595,951,631,983,673,1022,716,1067,752,1091,766,1086,765,1064,756,1018,720,979,677,946,634,924,599"/>
+<area shape="rect" id="Node000027" href="$dd/dd7/classFortySevenEffectsMIDI__Interface.html" title="Class that wraps the FortySevenEffects MIDI library." alt="" coords="1088,836,1290,880"/>
+<area shape="poly" id="edge393_Node000018_Node000027" title=" " alt="" coords="920,596,941,646,972,707,1014,768,1039,797,1067,821,1090,837,1085,836,1064,825,1036,800,1010,772,967,709,936,648,918,600"/>
+<area shape="rect" id="Node000028" href="$d0/dea/classGenericBLEMIDI__Interface.html" title="Bluetooth Low Energy MIDI Interface." alt="" coords="1094,369,1284,414"/>
+<area shape="poly" id="edge394_Node000018_Node000028" title=" " alt="" coords="929,542,986,483,1023,451,1064,424,1092,414,1096,412,1067,428,1027,455,989,487,932,546"/>
+<area shape="rect" id="Node000029" href="$dd/d0e/classGenericUSBMIDI__Interface.html" title="A class for MIDI interfaces sending MIDI messages over a USB MIDI connection." alt="" coords="1093,438,1286,483"/>
+<area shape="poly" id="edge395_Node000018_Node000029" title=" " alt="" coords="948,546,1003,519,1065,493,1103,482,1098,484,1067,498,1005,524,950,551"/>
+<area shape="rect" id="Node000030" href="$d8/d0b/classStreamDebugMIDI__Interface.html" title="A class for MIDI interfaces sending and receiving human&#45;readable MIDI messages over a Stream." alt="" coords="1087,260,1292,288"/>
+<area shape="poly" id="edge396_Node000018_Node000030" title=" " alt="" coords="927,542,1015,422,1038,387,1064,355,1113,315,1159,290,1164,287,1116,319,1068,358,1042,390,1020,425,930,546"/>
+<area shape="rect" id="Node000039" href="$d3/dc3/classStreamMIDI__Interface.html" title="A class for MIDI interfaces sending and receiving MIDI messages over a Stream." alt="" coords="1108,507,1271,534"/>
+<area shape="poly" id="edge404_Node000018_Node000039" title=" " alt="" coords="981,554,1110,534,1105,535,982,560"/>
+<area shape="rect" id="Node000020" href="$df/d43/structBluetoothMIDI__Interface.html" title="A class for MIDI interfaces sending MIDI messages over a Bluetooth Low Energy (BLE) connection." alt="" coords="1388,620,1567,648"/>
+<area shape="poly" id="edge386_Node000019_Node000020" title=" " alt="" coords="1300,598,1401,619,1396,619,1300,604"/>
+<area shape="rect" id="Node000022" href="$d3/d56/classUSBHostMIDI__Interface.html" title="A class for MIDI interfaces sending MIDI messages to a MIDI USB device connected to a Teensy&#39;s USB ho..." alt="" coords="1391,672,1564,700"/>
+<area shape="poly" id="edge388_Node000021_Node000022" title=" " alt="" coords="1324,664,1393,675,1388,675,1324,669"/>
+<area shape="rect" id="Node000024" href="$d5/de5/classUSBHostMIDI__Interface__BigBuffer.html" title="A class for MIDI interfaces sending MIDI messages to a MIDI USB device connected to a Teensy&#39;s USB ho..." alt="" coords="1391,724,1564,768"/>
+<area shape="poly" id="edge390_Node000023_Node000024" title=" " alt="" coords="1328,729,1393,738,1388,738,1328,735"/>
+<area shape="rect" id="Node000026" href="$de/d05/classUSBMIDI__Interface.html" title="A class for MIDI interfaces sending MIDI messages over a USB MIDI connection." alt="" coords="1406,792,1549,820"/>
+<area shape="poly" id="edge392_Node000025_Node000026" title=" " alt="" coords="1309,793,1408,802,1403,802,1309,798"/>
+<area shape="rect" id="Node000031" href="$db/dc4/classSerialDebugMIDI__Interface.html" title=" " alt="" coords="1380,102,1575,147"/>
+<area shape="poly" id="edge397_Node000030_Node000031" title=" " alt="" coords="1295,251,1311,241,1328,222,1335,201,1342,179,1359,157,1377,149,1382,146,1363,161,1346,181,1340,202,1333,224,1315,245,1298,256"/>
+<area shape="rect" id="Node000033" href="$db/dc4/classSerialDebugMIDI__Interface.html" title=" " alt="" coords="1380,172,1575,216"/>
+<area shape="poly" id="edge399_Node000030_Node000033" title=" " alt="" coords="1264,253,1312,241,1360,226,1402,216,1398,218,1362,231,1314,246,1266,258"/>
+<area shape="rect" id="Node000035" href="$db/dc4/classSerialDebugMIDI__Interface.html" title=" " alt="" coords="1380,241,1575,286"/>
+<area shape="poly" id="edge401_Node000030_Node000035" title=" " alt="" coords="1307,267,1382,266,1377,267,1308,272"/>
+<area shape="rect" id="Node000037" href="$db/dc4/classSerialDebugMIDI__Interface.html" title="A wrapper class for debug MIDI interfaces sending and receiving human&#45;readable MIDI messages over a S..." alt="" coords="1361,309,1594,337"/>
+<area shape="poly" id="edge403_Node000030_Node000037" title=" " alt="" coords="1289,288,1395,308,1390,309,1289,293"/>
+<area shape="rect" id="Node000032" href="$d8/d29/classHardwareSerialDebugMIDI__Interface.html" title="A class for debug MIDI interfaces sending and receiving human&#45;readable MIDI messages over a HardwareS..." alt="" coords="1642,102,1836,147"/>
+<area shape="poly" id="edge398_Node000031_Node000032" title=" " alt="" coords="1590,122,1645,124,1639,125,1591,127"/>
+<area shape="rect" id="Node000034" href="$d3/d54/classSoftwareSerialDebugMIDI__Interface.html" title="A class for debug MIDI interfaces sending and receiving human&#45;readable MIDI messages over a SoftwareS..." alt="" coords="1645,172,1833,216"/>
+<area shape="poly" id="edge400_Node000033_Node000034" title=" " alt="" coords="1590,191,1648,193,1642,194,1591,196"/>
+<area shape="rect" id="Node000036" href="$de/d2d/classUSBDebugMIDI__Interface.html" title="A class for debug MIDI interfaces sending and receiving human&#45;readable MIDI messages over the USB CDC..." alt="" coords="1646,249,1832,277"/>
+<area shape="poly" id="edge402_Node000035_Node000036" title=" " alt="" coords="1590,261,1648,263,1643,264,1591,266"/>
+<area shape="rect" id="Node000040" href="$d9/db8/classSerialMIDI__Interface.html" title=" " alt="" coords="1401,413,1554,458"/>
+<area shape="poly" id="edge405_Node000039_Node000040" title=" " alt="" coords="1285,501,1312,493,1336,481,1360,467,1398,456,1403,455,1362,472,1338,485,1314,498,1287,506"/>
+<area shape="rect" id="Node000042" href="$d9/db8/classSerialMIDI__Interface.html" title=" " alt="" coords="1401,482,1554,527"/>
+<area shape="poly" id="edge407_Node000039_Node000042" title=" " alt="" coords="1286,512,1403,508,1398,509,1287,518"/>
+<area shape="rect" id="Node000044" href="$d9/db8/classSerialMIDI__Interface.html" title=" " alt="" coords="1401,552,1554,596"/>
+<area shape="poly" id="edge409_Node000039_Node000044" title=" " alt="" coords="1283,535,1403,560,1398,560,1283,540"/>
+<area shape="rect" id="Node000047" href="$d9/db8/classSerialMIDI__Interface.html" title="A wrapper class for MIDI interfaces sending and receiving MIDI messages over a Serial port of generic..." alt="" coords="1382,361,1573,389"/>
+<area shape="poly" id="edge412_Node000039_Node000047" title=" " alt="" coords="1285,507,1311,493,1322,482,1329,471,1334,447,1341,422,1348,410,1359,398,1379,389,1384,387,1363,403,1352,413,1346,424,1340,449,1334,473,1326,486,1315,497,1287,512"/>
+<area shape="rect" id="Node000041" href="$d9/d78/classHardwareSerialMIDI__Interface.html" title="A class for MIDI interfaces sending and receiving MIDI messages over a Hardware Serial port." alt="" coords="1663,413,1815,458"/>
+<area shape="poly" id="edge406_Node000040_Node000041" title=" " alt="" coords="1570,433,1665,435,1660,436,1570,438"/>
+<area shape="rect" id="Node000043" href="$d6/d6d/classSoftwareSerialMIDI__Interface.html" title="A class for MIDI interfaces sending and receiving MIDI messages over a SoftwareSerial interface." alt="" coords="1666,482,1812,527"/>
+<area shape="poly" id="edge408_Node000042_Node000043" title=" " alt="" coords="1570,502,1668,504,1663,505,1570,507"/>
+<area shape="rect" id="Node000045" href="$d8/d57/classUSBSerialMIDI__Interface.html" title="A class for MIDI interfaces sending and receiving MIDI messages over the Serial port of the USB conne..." alt="" coords="1649,560,1829,588"/>
+<area shape="poly" id="edge410_Node000044_Node000045" title=" " alt="" coords="1570,571,1651,574,1646,574,1570,576"/>
+<area shape="rect" id="Node000046" href="$dc/dff/classHairlessMIDI__Interface.html" title="A class for MIDI Interfaces sending and receiving data over the USB Serial CDC connection for the use..." alt="" coords="1884,560,2053,588"/>
+<area shape="poly" id="edge411_Node000045_Node000046" title=" " alt="" coords="1844,571,1886,574,1880,574,1845,576"/>
+<area shape="rect" id="Node000017" href="$d6/d72/classMIDI__Sender.html" title=" " alt="" coords="554,320,719,364"/>
+<area shape="rect" id="Node000016" href="$dc/d45/classControl__Surface__.html" title="This class ensures initialization, updating, and interaction between all other classes,..." alt="" coords="842,384,974,412"/>
+<area shape="poly" id="edge413_Node000017_Node000016" title=" " alt="" coords="734,359,844,384,839,385,734,365"/>
+<area shape="rect" id="Node000051" href="$d6/d72/classMIDI__Sender.html" title=" " alt="" coords="522,556,750,584"/>
+<area shape="poly" id="edge414_Node000051_Node000018" title=" " alt="" coords="766,567,852,569,847,570,766,572"/>
+<area shape="rect" id="Node000011" href="$d6/d72/classMIDI__Sender.html" title=" " alt="" coords="265,178,472,223"/>
+<area shape="rect" id="Node000005" href="$d0/d9c/classStreamDebugMIDI__Output.html" title="A class for MIDI outputs sending human&#45;readable MIDI messages over a Stream." alt="" coords="540,187,732,214"/>
+<area shape="poly" id="edge415_Node000011_Node000005" title=" " alt="" coords="487,198,542,199,538,202,489,203"/>
+<area shape="poly" id="edge416_Node000005_Node000003" title=" " alt="" coords="676,177,797,111,831,101,827,104,799,116,679,181"/>
+<area shape="poly" id="edge417_Node000005_Node000006" title=" " alt="" coords="726,181,819,165,814,167,728,186"/>
+<area shape="poly" id="edge418_Node000005_Node000008" title=" " alt="" coords="747,205,819,211,814,213,748,210"/>
+<area shape="poly" id="edge419_Node000005_Node000010" title=" " alt="" coords="689,178,720,160,748,137,764,113,770,89,777,66,797,42,818,32,814,35,800,47,782,68,775,91,769,115,752,141,723,164,692,182"/>
+<area shape="rect" id="Node000012" href="$d9/db6/classMIDI__Sink.html" title="Receives MIDI messages from a MIDI pipe." alt="" coords="326,388,412,416"/>
+<area shape="poly" id="edge421_Node000012_Node000005" title=" " alt="" coords="400,376,618,213,614,217,403,380"/>
+<area shape="rect" id="Node000013" href="$df/d72/classMIDI__Pipe.html" title="Class that routes MIDI messages from a MIDI_Source to a MIDI_Sink." alt="" coords="593,388,679,416"/>
+<area shape="poly" id="edge420_Node000012_Node000013" title=" " alt="" coords="427,399,595,400,590,403,428,404"/>
+<area shape="rect" id="Node000015" href="$d0/dc3/structTrueMIDI__SinkSource.html" title="A struct that is both a TrueMIDI_Sink and a TrueMIDI_Source." alt="" coords="558,440,715,468"/>
+<area shape="poly" id="edge422_Node000012_Node000015" title=" " alt="" coords="426,410,564,438,559,440,427,416"/>
+<area shape="poly" id="edge424_Node000015_Node000018" title=" " alt="" coords="698,470,751,490,822,523,883,555,877,555,820,527,749,495,699,476"/>
+<area shape="poly" id="edge423_Node000015_Node000016" title=" " alt="" coords="721,434,844,410,839,412,723,439"/>
+<area shape="rect" id="Node000014" href="$df/d5b/classMIDI__Source.html" title="Class that can send MIDI messages to a MIDI pipe." alt="" coords="318,440,420,468"/>
+<area shape="poly" id="edge425_Node000014_Node000013" title=" " alt="" coords="434,439,595,409,590,412,436,444"/>
+<area shape="poly" id="edge426_Node000014_Node000015" title=" " alt="" coords="435,451,559,453,555,455,436,456"/>
+<area shape="rect" id="Node000052" href="$d4/d48/structMIDIStaller.html" title="Struct that can cause a MIDI_Pipe to be stalled." alt="" coords="590,608,683,636"/>
+<area shape="poly" id="edge427_Node000052_Node000018" title=" " alt="" coords="697,608,852,580,847,582,699,613"/>
+<area shape="rect" id="Node000038" href="$db/d85/classPrintDebugMIDI__Base.html" title="A class that implements MIDI debug send functions." alt="" coords="288,256,450,284"/>
+<area shape="poly" id="edge428_Node000038_Node000030" title=" " alt="" coords="465,268,1088,271,1085,275,466,273"/>
+<area shape="poly" id="edge429_Node000038_Node000005" title=" " alt="" coords="438,249,582,213,578,217,441,254"/>
+</map>

@@ -1,0 +1,34 @@
+<map id="NoteCCKPLEDBar&lt; Type, BankSize, NumLEDs &gt;" name="NoteCCKPLEDBar&lt; Type, BankSize, NumLEDs &gt;">
+<area shape="rect" id="Node000001" title="Class that turns on a different number of LEDs depending on the received MIDI velocity,..." alt="" coords="674,2636,856,2837"/>
+<area shape="rect" id="Node000002" href="$d5/dcd/classBankable_1_1NoteCCKPValue.html" title="Generic base class for classes that listen for MIDI Note, Control Change and Key Pressure events on a..." alt="" coords="570,2363,752,2586"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="712,2598,728,2637,723,2635,710,2603"/>
+<area shape="rect" id="Node000003" href="$d9/dc0/classBankableMatchingMIDIInputElement.html" title=" " alt="" coords="99,1681,332,2290"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="341,2285,346,2288,397,2337,456,2378,516,2411,573,2439,568,2440,513,2416,453,2382,394,2341,342,2292,342,2290"/>
+<area shape="rect" id="Node000004" href="$d5/dae/classMatchingMIDIInputElement.html" title=" " alt="" coords="78,1122,340,1585"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="212,1598,215,1681,210,1681,211,1603"/>
+<area shape="rect" id="Node000005" href="$d9/db1/classMIDIInputElement.html" title="A class for objects that listen for incoming MIDI events." alt="" coords="115,753,303,1026"/>
+<area shape="poly" id="edge4_Node000004_Node000005" title=" " alt="" coords="209,1039,212,1122,206,1122,209,1044"/>
+<area shape="rect" id="Node000006" href="$d8/d1a/classAH_1_1UpdatableCRTP.html" title=" " alt="" coords="115,436,303,681"/>
+<area shape="poly" id="edge5_Node000005_Node000006" title=" " alt="" coords="209,694,212,753,206,753,209,699"/>
+<area shape="rect" id="Node000007" href="$d4/d23/classDoublyLinkable.html" title=" " alt="" coords="5,106,194,262"/>
+<area shape="poly" id="edge6_Node000006_Node000007" title=" " alt="" coords="126,274,176,436,171,436,127,279"/>
+<area shape="rect" id="Node000008" href="$dd/d16/classDoublyLinkedList.html" title=" " alt="" coords="218,5,418,363"/>
+<area shape="poly" id="edge7_Node000006_Node000008" title=" " alt="" coords="266,365,252,420,247,419,267,360"/>
+<area shape="rect" id="Node000009" href="$d2/dbf/classBankSettingChangeCallback.html" title="Callback class for Bankable objects that need to be notified when the active setting of their Bank ch..." alt="" coords="364,1317,558,1390"/>
+<area shape="poly" id="edge8_Node000003_Node000009" title=" " alt="" coords="441,1406,334,1687,329,1685,443,1401"/>
+<area shape="rect" id="Node000010" href="$d4/d23/classDoublyLinkable.html" title=" " alt="" coords="356,1918,561,2052"/>
+<area shape="poly" id="edge10_Node000010_Node000009" title=" " alt="" coords="452,1387,430,1488,410,1610,407,1687,413,1765,425,1838,438,1902,433,1902,420,1839,408,1765,402,1687,405,1609,425,1487,451,1392"/>
+<area shape="poly" id="edge9_Node000009_Node000010" title=" " alt="" coords="468,1903,482,1766,486,1687,485,1609,475,1488,465,1392,466,1387,480,1488,490,1609,491,1687,488,1766,473,1904"/>
+<area shape="rect" id="Node000011" href="$d8/d87/classInterfaces_1_1IValue.html" title="Abstract interface for MIDI input elements that receive and store a 7&#45;bit value." alt="" coords="585,1927,686,2044"/>
+<area shape="poly" id="edge11_Node000002_Node000011" title=" " alt="" coords="641,2056,658,2364,653,2363,638,2060"/>
+<area shape="rect" id="Node000012" href="$d0/d32/structAH_1_1Array.html" title=" " alt="" coords="711,1826,899,2144"/>
+<area shape="poly" id="edge12_Node000002_Node000012" title=" " alt="" coords="760,2142,701,2348,696,2345,757,2146"/>
+<area shape="rect" id="Node000013" href="$d6/d44/classNoteCCKPLEDBarDriver.html" title="Callback class that drives a LED dot/bar display based on a note or control change value." alt="" coords="823,2419,1013,2530"/>
+<area shape="poly" id="edge13_Node000001_Node000013" title=" " alt="" coords="881,2542,825,2638,822,2634,876,2545"/>
+<area shape="rect" id="Node000014" href="$d9/d89/classAH_1_1DotBarDisplayLEDs.html" title=" " alt="" coords="924,1796,1086,2175"/>
+<area shape="poly" id="edge14_Node000013_Node000014" title=" " alt="" coords="971,2188,930,2420,926,2418,967,2192"/>
+<area shape="rect" id="Node000015" href="$df/d06/classAH_1_1LEDs.html" title="A class for collections of LEDs that can display ranges." alt="" coords="942,1250,1068,1457"/>
+<area shape="poly" id="edge15_Node000014_Node000015" title=" " alt="" coords="1006,1469,1008,1797,1002,1795,1004,1474"/>
+<area shape="rect" id="Node000016" href="$d0/d32/structAH_1_1Array.html" title=" " alt="" coords="922,731,1088,1049"/>
+<area shape="poly" id="edge16_Node000015_Node000016" title=" " alt="" coords="1006,1046,1008,1234,1002,1233,1004,1051"/>
+</map>

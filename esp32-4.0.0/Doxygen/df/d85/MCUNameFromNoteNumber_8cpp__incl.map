@@ -1,0 +1,24 @@
+<map id="MCUNameFromNoteNumber.cpp" name="MCUNameFromNoteNumber.cpp">
+<area shape="rect" id="Node000001" title=" " alt="" coords="220,5,453,33"/>
+<area shape="rect" id="Node000002" href="$d8/dc0/MCUNameFromNoteNumber_8hpp.html" title=" " alt="" coords="220,81,454,109"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="338,31,339,66,334,64,336,36"/>
+<area shape="rect" id="Node000003" href="$d6/ddf/Arduino-Wrapper_8h.html" title=" " alt="" coords="143,157,307,184"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="315,111,259,150,255,146,319,107"/>
+<area shape="rect" id="Node000010" href="$d0/da7/Settings_2NamespaceSettings_8hpp.html" title=" " alt="" coords="411,157,647,184"/>
+<area shape="poly" id="edge11_Node000002_Node000010" title=" " alt="" coords="371,107,483,150,478,152,371,112"/>
+<area shape="rect" id="Node000004" href="$d7/d79/MinMaxFix_8hpp.html" title=" " alt="" coords="228,232,408,260"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="242,182,292,222,287,223,241,188"/>
+<area shape="rect" id="Node000007" title=" " alt="" coords="19,384,102,411"/>
+<area shape="poly" id="edge10_Node000003_Node000007" title=" " alt="" coords="146,187,98,205,74,218,52,234,28,257,13,280,8,305,14,335,24,354,37,371,32,373,19,357,9,337,3,305,8,278,24,254,48,230,71,214,96,201,150,183"/>
+<area shape="rect" id="Node000009" title=" " alt="" coords="62,232,203,260"/>
+<area shape="poly" id="edge9_Node000003_Node000009" title=" " alt="" coords="207,187,163,225,159,221,210,183"/>
+<area shape="rect" id="Node000005" href="$d6/d3b/FixArduinoMacros_8hpp.html" title=" " alt="" coords="23,308,248,336"/>
+<area shape="poly" id="edge4_Node000004_Node000005" title=" " alt="" coords="283,262,183,304,181,300,288,259"/>
+<area shape="rect" id="Node000008" href="$d6/db0/AH_2Settings_2NamespaceSettings_8hpp.html" title=" " alt="" coords="272,308,532,336"/>
+<area shape="poly" id="edge7_Node000004_Node000008" title=" " alt="" coords="334,258,378,298,373,297,332,263"/>
+<area shape="rect" id="Node000006" href="$d1/d65/Warnings_8hpp.html" title=" " alt="" coords="307,384,497,411"/>
+<area shape="poly" id="edge5_Node000005_Node000006" title=" " alt="" coords="184,334,342,378,338,381,183,339"/>
+<area shape="poly" id="edge6_Node000005_Node000007" title=" " alt="" coords="125,335,87,375,83,370,120,337"/>
+<area shape="poly" id="edge8_Node000008_Node000006" title=" " alt="" coords="404,334,404,370,400,366,400,338"/>
+<area shape="poly" id="edge12_Node000010_Node000006" title=" " alt="" coords="536,182,549,213,559,253,560,296,555,318,546,337,520,363,489,380,487,375,517,359,541,334,550,316,555,296,553,254,544,215,534,187"/>
+</map>

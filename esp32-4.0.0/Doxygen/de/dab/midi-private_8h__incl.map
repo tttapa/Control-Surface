@@ -1,0 +1,15 @@
+<map id="midi&#45;private.h" name="midi&#45;private.h">
+<area shape="rect" id="Node000001" title="Declarations of internal functions for the MIDI over BLE system, used in the midi&#45;*...." alt="" coords="208,5,321,33"/>
+<area shape="rect" id="Node000002" href="$dc/dc7/midi_8h.html" title="Public MIDI over Bluetooth Low Energy API." alt="" coords="116,81,178,109"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="241,35,182,75,179,71,246,32"/>
+<area shape="rect" id="Node000006" title=" " alt="" coords="202,81,327,109"/>
+<area shape="poly" id="edge5_Node000001_Node000006" title=" " alt="" coords="266,31,267,67,262,64,263,36"/>
+<area shape="rect" id="Node000007" title=" " alt="" coords="351,81,474,109"/>
+<area shape="poly" id="edge6_Node000001_Node000007" title=" " alt="" coords="292,31,376,73,370,74,291,36"/>
+<area shape="rect" id="Node000003" title=" " alt="" coords="5,157,87,184"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="132,108,78,150,75,145,127,110"/>
+<area shape="rect" id="Node000004" title=" " alt="" coords="111,157,184,184"/>
+<area shape="poly" id="edge3_Node000002_Node000004" title=" " alt="" coords="149,107,150,142,145,140,146,111"/>
+<area shape="rect" id="Node000005" title=" " alt="" coords="208,157,278,184"/>
+<area shape="poly" id="edge4_Node000002_Node000005" title=" " alt="" coords="165,107,217,147,212,147,164,112"/>
+</map>

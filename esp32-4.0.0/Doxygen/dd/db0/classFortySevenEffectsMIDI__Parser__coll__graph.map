@@ -1,0 +1,15 @@
+<map id="FortySevenEffectsMIDI_Parser" name="FortySevenEffectsMIDI_Parser">
+<area shape="rect" id="Node000001" title="Wrapper class for the FortySevenEffects MIDI parser." alt="" coords="294,1448,516,1626"/>
+<area shape="rect" id="Node000002" href="$df/d0c/classMIDI__Parser.html" title="Base class for MIDI parsers." alt="" coords="233,1237,431,1398"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="364,1410,378,1449,373,1447,362,1415"/>
+<area shape="rect" id="Node000003" href="$d4/d61/structMIDIMessage.html" title=" " alt="" coords="5,352,255,826"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="141,823,156,920,176,1019,204,1118,242,1212,247,1222,242,1222,237,1214,199,1119,171,1020,151,921,141,828"/>
+<area shape="rect" id="Node000004" href="$d2/d75/classCable.html" title="A type&#45;safe class for MIDI USB Cable numbers." alt="" coords="295,5,427,279"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="294,273,263,338,258,336,296,267"/>
+<area shape="rect" id="Node000005" href="$d6/d99/structRealTimeMessage.html" title=" " alt="" coords="280,374,442,804"/>
+<area shape="poly" id="edge5_Node000005_Node000004" title=" " alt="" coords="361,276,364,357,358,357,361,281"/>
+<area shape="rect" id="Node000006" href="$db/d45/structSysExMessage.html" title=" " alt="" coords="395,850,564,1213"/>
+<area shape="poly" id="edge7_Node000006_Node000004" title=" " alt="" coords="427,267,457,351,479,474,491,600,496,722,495,833,489,832,490,722,486,601,474,475,452,352,427,273"/>
+<area shape="poly" id="edge4_Node000002_Node000005" title=" " alt="" coords="331,801,329,850,324,952,324,1031,329,1213,329,1221,324,1219,324,1213,319,1031,319,952,324,850,330,806"/>
+<area shape="poly" id="edge6_Node000001_Node000006" title=" " alt="" coords="469,1210,459,1306,445,1399,437,1433,433,1430,440,1398,454,1305,466,1215"/>
+</map>

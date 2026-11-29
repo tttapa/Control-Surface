@@ -1,0 +1,11 @@
+<map id="GenericFilteredAnalog&lt; MappingFunction, Precision, FilterShiftFactor, FilterType, AnalogType, IncRes &gt;" name="GenericFilteredAnalog&lt; MappingFunction, Precision, FilterShiftFactor, FilterType, AnalogType, IncRes &gt;">
+<area shape="rect" id="Node000001" title="FilteredAnalog base class with generic MappingFunction." alt="" coords="298,5,506,508"/>
+<area shape="rect" id="Node000002" href="$d3/d6e/classAH_1_1FilteredAnalog.html" title=" " alt="" coords="5,556,174,1539"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="288,391,236,470,190,557,177,589,172,587,185,555,231,468,290,386"/>
+<area shape="rect" id="Node000003" href="$d3/d6e/classAH_1_1FilteredAnalog.html" title=" " alt="" coords="199,601,392,1494"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="367,520,358,602,353,600,365,526"/>
+<area shape="rect" id="Node000004" href="$d3/d6e/classAH_1_1FilteredAnalog.html" title=" " alt="" coords="415,601,605,1494"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="439,520,451,601,446,601,438,526"/>
+<area shape="rect" id="Node000005" href="$d3/d6e/classAH_1_1FilteredAnalog.html" title="A class that reads and filters an analog input." alt="" coords="629,961,820,1134"/>
+<area shape="poly" id="edge4_Node000001_Node000005" title=" " alt="" coords="515,388,572,469,619,555,658,661,687,771,707,874,719,962,714,960,701,875,682,772,653,663,614,557,567,471,515,393"/>
+</map>

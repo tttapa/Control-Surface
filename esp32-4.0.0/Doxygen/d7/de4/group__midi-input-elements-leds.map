@@ -1,0 +1,5 @@
+<map id="MIDI Input Elements LEDs" name="MIDI Input Elements LEDs">
+<area shape="rect" id="Node000003" href="$d8/d8b/group__BankableMIDIInputElementsLEDs.html" title="All Bankable MIDIInputElements that visualize their state using LEDs." alt="" coords="444,5,596,50"/>
+<area shape="rect" id="Node000002" href="$df/d8b/group__MIDIInputElements.html" title="All Elements that listen for incoming MIDI events." alt="" coords="5,14,159,42"/>
+<area shape="rect" id="Node000001" title="All MIDIInputElements that visualize their state using LEDs." alt="" coords="207,14,396,42"/>
+</map>

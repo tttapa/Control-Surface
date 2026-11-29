@@ -1,0 +1,19 @@
+<map id="GenericMIDIAbsoluteEncoder&lt; Enc, NumBanks, BankAddress, Sender &gt;" name="GenericMIDIAbsoluteEncoder&lt; Enc, NumBanks, BankAddress, Sender &gt;">
+<area shape="rect" id="Node000001" title="An abstract class for rotary encoders that send absolute MIDI events." alt="" coords="155,714,381,1155"/>
+<area shape="rect" id="Node000002" href="$d1/d55/classAH_1_1Updatable.html" title="A super class for object that have to be updated regularly." alt="" coords="5,390,144,529"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="109,540,181,713,176,714,108,545"/>
+<area shape="rect" id="Node000003" href="$d8/d1a/classAH_1_1UpdatableCRTP.html" title=" " alt="" coords="576,5,768,251"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="559,143,467,162,360,193,306,214,254,239,204,268,158,302,139,322,123,344,99,391,94,389,118,341,135,318,154,298,201,264,251,234,304,209,359,188,465,157,563,140"/>
+<area shape="rect" id="Node000005" href="$d1/d55/classAH_1_1Updatable.html" title=" " alt="" coords="635,323,858,596"/>
+<area shape="poly" id="edge5_Node000005_Node000003" title=" " alt="" coords="704,263,719,323,713,322,702,268"/>
+<area shape="rect" id="Node000004" href="$d4/d23/classDoublyLinkable.html" title=" " alt="" coords="556,867,748,1001"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="637,852,623,744,612,605,610,453,613,376,621,300,632,253,635,248,627,301,619,376,615,453,618,605,628,743,642,854"/>
+<area shape="poly" id="edge4_Node000004_Node000005" title=" " alt="" coords="689,593,677,643,660,750,654,852,649,849,655,750,672,642,686,598"/>
+<area shape="rect" id="Node000006" href="$dd/d16/classDoublyLinkedList.html" title=" " alt="" coords="789,767,992,1102"/>
+<area shape="poly" id="edge7_Node000006_Node000005" title=" " alt="" coords="789,593,838,751,832,750,786,598"/>
+<area shape="poly" id="edge6_Node000003_Node000006" title=" " alt="" coords="918,765,927,658,925,539,919,477,908,417,891,358,868,302,851,272,830,245,782,200,782,194,834,242,856,269,873,299,896,356,913,416,924,477,931,538,932,659,923,768"/>
+<area shape="rect" id="Node000007" href="$d0/d32/structAH_1_1Array.html" title=" " alt="" coords="168,300,368,618"/>
+<area shape="poly" id="edge8_Node000001_Node000007" title=" " alt="" coords="269,615,271,697,265,696,267,620"/>
+<area shape="rect" id="Node000008" href="$db/dd2/classEncoderState.html" title=" " alt="" coords="392,348,560,571"/>
+<area shape="poly" id="edge9_Node000001_Node000008" title=" " alt="" coords="429,569,374,699,369,697,426,573"/>
+</map>

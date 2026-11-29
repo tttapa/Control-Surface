@@ -1,0 +1,11 @@
+<map id="OutputBank" name="OutputBank">
+<area shape="rect" id="Node000001" title="A class for changing the address of BankableMIDIOutputs." alt="" coords="226,5,384,256"/>
+<area shape="rect" id="Node000002" href="$db/dbd/classBank.html" title=" " alt="" coords="26,304,198,751"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="227,272,213,306,201,331,196,329,208,303,229,267"/>
+<area shape="rect" id="Node000004" href="$db/dbd/classBank.html" title=" " alt="" coords="223,313,388,742"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="306,268,308,313,303,312,305,274"/>
+<area shape="rect" id="Node000005" href="$db/dbd/classBank.html" title="A class that groups Bankable MIDI Output Elements and Bankable MIDI Input Elements,..." alt="" coords="412,447,577,608"/>
+<area shape="poly" id="edge4_Node000001_Node000005" title=" " alt="" coords="382,267,402,303,466,447,460,447,397,305,382,272"/>
+<area shape="rect" id="Node000003" href="$da/db8/classTransposer.html" title="Class for transposing the address of NoteButton and other MIDI elements." alt="" coords="5,799,218,978"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="113,763,114,800,109,798,111,768"/>
+</map>

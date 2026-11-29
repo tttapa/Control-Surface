@@ -1,0 +1,33 @@
+<map id="LCDDisplay" name="LCDDisplay">
+<area shape="rect" id="Node000001" title="Displays the text of the Mackie Control Universal LCD screen for a single track." alt="" coords="502,1781,637,2166"/>
+<area shape="rect" id="Node000002" href="$d8/d43/classDisplayElement.html" title="An interface for elements that draw to a display." alt="" coords="193,1278,344,1685"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="353,1594,415,1684,473,1779,505,1838,500,1838,469,1782,411,1687,352,1600"/>
+<area shape="rect" id="Node000003" href="$d4/d23/classDoublyLinkable.html" title=" " alt="" coords="5,1915,249,2032"/>
+<area shape="poly" id="edge3_Node000003_Node000002" title=" " alt="" coords="192,1596,166,1651,144,1710,133,1758,127,1807,125,1898,120,1897,122,1806,128,1757,139,1709,162,1649,194,1591"/>
+<area shape="rect" id="Node000006" href="$dd/d16/classDoublyLinkedList.html" title=" " alt="" coords="273,1806,459,2141"/>
+<area shape="poly" id="edge7_Node000006_Node000002" title=" " alt="" coords="280,1683,293,1756,301,1790,296,1789,288,1757,278,1688"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="161,1900,192,1831,219,1756,239,1688,241,1683,224,1757,197,1833,166,1903"/>
+<area shape="rect" id="Node000004" href="$df/d42/classDisplayInterface.html" title="An interface for displays." alt="" coords="89,731,294,1205"/>
+<area shape="poly" id="edge4_Node000002_Node000004" title=" " alt="" coords="227,1202,238,1261,233,1261,227,1208"/>
+<area shape="rect" id="Node000005" title=" " alt="" coords="171,522,212,595"/>
+<area shape="poly" id="edge5_Node000004_Node000005" title=" " alt="" coords="191,607,194,731,189,731,191,612"/>
+<area shape="poly" id="edge6_Node000002_Node000006" title=" " alt="" coords="347,1805,331,1710,332,1704,333,1699,336,1709,352,1806"/>
+<area shape="rect" id="Node000007" href="$d5/d2e/classMCU_1_1LCD.html" title="A class that represents the Mackie Control Universal LCD display and saves the text it receives." alt="" coords="492,1334,647,1630"/>
+<area shape="poly" id="edge8_Node000001_Node000007" title=" " alt="" coords="571,1627,572,1765,567,1763,568,1631"/>
+<area shape="rect" id="Node000008" href="$d9/db1/classMIDIInputElement.html" title=" " alt="" coords="317,764,484,1172"/>
+<area shape="poly" id="edge9_Node000007_Node000008" title=" " alt="" coords="473,1183,524,1334,519,1334,472,1188"/>
+<area shape="rect" id="Node000009" href="$d8/d1a/classAH_1_1UpdatableCRTP.html" title=" " alt="" coords="306,436,495,681"/>
+<area shape="poly" id="edge10_Node000008_Node000009" title=" " alt="" coords="401,694,403,765,398,764,400,699"/>
+<area shape="rect" id="Node000010" href="$d4/d23/classDoublyLinkable.html" title=" " alt="" coords="197,106,386,262"/>
+<area shape="poly" id="edge11_Node000009_Node000010" title=" " alt="" coords="318,274,368,436,362,436,318,279"/>
+<area shape="rect" id="Node000011" href="$dd/d16/classDoublyLinkedList.html" title=" " alt="" coords="410,5,610,363"/>
+<area shape="poly" id="edge12_Node000009_Node000011" title=" " alt="" coords="457,365,443,421,438,419,458,360"/>
+<area shape="rect" id="Node000012" href="$d5/d37/classMCU_1_1LCDCounter.html" title="Counts the number of instances of the LCD class." alt="" coords="507,909,632,1026"/>
+<area shape="poly" id="edge13_Node000007_Node000012" title=" " alt="" coords="571,1039,572,1334,567,1333,569,1044"/>
+<area shape="rect" id="Node000013" href="$d0/d32/structAH_1_1Array.html" title=" " alt="" coords="656,809,811,1127"/>
+<area shape="poly" id="edge14_Node000007_Node000013" title=" " alt="" coords="685,1124,624,1319,619,1317,682,1129"/>
+<area shape="rect" id="Node000014" href="$d2/d75/classCable.html" title="A type&#45;safe class for MIDI USB Cable numbers." alt="" coords="836,831,968,1104"/>
+<area shape="poly" id="edge15_Node000007_Node000014" title=" " alt="" coords="879,1102,858,1159,825,1207,811,1218,791,1227,743,1245,694,1261,661,1280,629,1321,625,1318,657,1276,692,1256,741,1239,789,1222,808,1213,821,1203,853,1156,876,1106"/>
+<area shape="rect" id="Node000015" href="$d9/d36/classOutputBank.html" title="A class for changing the address of BankableMIDIOutputs." alt="" coords="671,1356,829,1607"/>
+<area shape="poly" id="edge16_Node000001_Node000015" title=" " alt="" coords="706,1605,645,1774,641,1771,702,1609"/>
+</map>

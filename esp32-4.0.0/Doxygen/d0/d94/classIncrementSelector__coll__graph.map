@@ -1,0 +1,31 @@
+<map id="IncrementSelector&lt; N &gt;" name="IncrementSelector&lt; N &gt;">
+<area shape="rect" id="Node000001" title="Selector with one button that increments the selection." alt="" coords="235,1530,404,1624"/>
+<area shape="rect" id="Node000002" href="$d1/d94/classGenericIncrementSelector.html" title=" " alt="" coords="217,1302,423,1480"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="321,1493,322,1532,317,1529,318,1497"/>
+<area shape="rect" id="Node000003" href="$d0/d04/classGenericSelector.html" title=" " alt="" coords="348,760,529,1229"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="365,1241,348,1303,344,1300,362,1245"/>
+<area shape="rect" id="Node000004" href="$dc/d77/classSelectorBase.html" title="Base class for all Selectors exposing the get method, so it can be used by display elements etc,..." alt="" coords="573,447,695,542"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="612,553,531,765,526,763,609,558"/>
+<area shape="rect" id="Node000005" href="$d1/d55/classAH_1_1Updatable.html" title="A super class for object that have to be updated regularly." alt="" coords="248,424,364,564"/>
+<area shape="poly" id="edge4_Node000003_Node000005" title=" " alt="" coords="329,575,379,760,374,760,328,581"/>
+<area shape="rect" id="Node000006" href="$d8/d1a/classAH_1_1UpdatableCRTP.html" title=" " alt="" coords="713,5,905,251"/>
+<area shape="poly" id="edge5_Node000005_Node000006" title=" " alt="" coords="696,156,620,182,535,218,451,265,413,294,378,326,360,348,345,373,324,426,319,424,340,371,355,345,374,322,409,290,448,261,533,213,619,177,700,153"/>
+<area shape="rect" id="Node000008" href="$d1/d55/classAH_1_1Updatable.html" title=" " alt="" coords="859,358,1082,631"/>
+<area shape="poly" id="edge8_Node000008_Node000006" title=" " alt="" coords="869,262,913,358,908,358,869,267"/>
+<area shape="rect" id="Node000007" href="$d4/d23/classDoublyLinkable.html" title=" " alt="" coords="962,927,1155,1061"/>
+<area shape="poly" id="edge6_Node000006_Node000007" title=" " alt="" coords="1085,912,1118,792,1133,719,1142,641,1145,560,1139,479,1122,400,1109,362,1092,325,1075,298,1055,274,1008,231,956,196,906,169,904,164,958,191,1011,226,1059,270,1080,295,1097,323,1114,360,1127,398,1145,478,1151,560,1148,641,1138,720,1124,793,1090,915"/>
+<area shape="poly" id="edge7_Node000007_Node000008" title=" " alt="" coords="996,628,1046,911,1041,910,993,633"/>
+<area shape="rect" id="Node000009" href="$dd/d16/classDoublyLinkedList.html" title=" " alt="" coords="687,827,891,1162"/>
+<area shape="poly" id="edge10_Node000009_Node000008" title=" " alt="" coords="923,629,858,812,853,809,919,633"/>
+<area shape="poly" id="edge9_Node000006_Node000009" title=" " alt="" coords="762,826,751,715,743,589,743,455,754,324,766,270,768,265,759,324,749,455,749,588,756,715,767,828"/>
+<area shape="rect" id="Node000010" href="$d3/d8b/structEmptySelectorCallback.html" title="A callback for the GenericSelector class that does nothing." alt="" coords="388,436,550,553"/>
+<area shape="poly" id="edge11_Node000003_Node000010" title=" " alt="" coords="466,550,456,744,451,742,465,555"/>
+<area shape="rect" id="Node000011" href="$d7/d83/classAH_1_1IncrementButton.html" title="A class for buttons that increment some counter or setting." alt="" coords="123,880,309,1108"/>
+<area shape="poly" id="edge12_Node000002_Node000011" title=" " alt="" coords="247,1106,295,1285,289,1285,244,1111"/>
+<area shape="rect" id="Node000012" href="$de/d0d/classAH_1_1Button.html" title="A class for reading and debouncing buttons and switches." alt="" coords="50,324,224,664"/>
+<area shape="poly" id="edge13_Node000011_Node000012" title=" " alt="" coords="164,662,198,863,192,863,163,667"/>
+<area shape="rect" id="Node000013" href="$d7/de2/structAH_1_1ExtIO_1_1pin__t.html" title="Type for storing pin numbers of Extended Input/Output elements." alt="" coords="5,14,119,242"/>
+<area shape="poly" id="edge14_Node000012_Node000013" title=" " alt="" coords="85,240,102,307,96,308,86,245"/>
+<area shape="rect" id="Node000014" href="$dc/db4/structAH_1_1Button_1_1InternalState.html" title=" " alt="" coords="143,47,280,209"/>
+<area shape="poly" id="edge15_Node000012_Node000014" title=" " alt="" coords="195,211,178,308,173,307,196,206"/>
+</map>

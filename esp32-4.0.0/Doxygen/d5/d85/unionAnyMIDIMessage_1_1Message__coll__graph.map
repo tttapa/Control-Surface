@@ -1,0 +1,18 @@
+<map id="AnyMIDIMessage::Message" name="AnyMIDIMessage::Message">
+<area shape="rect" id="Node000001" title=" " alt="" coords="242,1806,431,1968"/>
+<area shape="rect" id="Node000002" href="$d7/d3f/structChannelMessage.html" title=" " alt="" coords="5,1304,158,1733"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="85,1730,98,1757,112,1781,136,1807,164,1828,195,1845,228,1860,223,1861,192,1850,161,1832,132,1810,108,1784,93,1760,85,1735"/>
+<area shape="rect" id="Node000003" href="$d4/d61/structMIDIMessage.html" title=" " alt="" coords="144,352,394,826"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="218,843,127,1304,122,1303,218,838"/>
+<area shape="rect" id="Node000005" href="$d5/dad/structSysCommonMessage.html" title=" " alt="" coords="183,1348,376,1689"/>
+<area shape="poly" id="edge5_Node000005_Node000003" title=" " alt="" coords="273,839,280,1349,275,1348,270,843"/>
+<area shape="rect" id="Node000004" href="$d2/d75/classCable.html" title="A type&#45;safe class for MIDI USB Cable numbers." alt="" coords="365,5,497,279"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="364,266,350,304,338,336,333,335,345,302,366,260"/>
+<area shape="rect" id="Node000006" href="$d6/d99/structRealTimeMessage.html" title=" " alt="" coords="346,850,509,1280"/>
+<area shape="poly" id="edge7_Node000006_Node000004" title=" " alt="" coords="431,276,431,833,426,833,430,281"/>
+<area shape="rect" id="Node000007" href="$db/d45/structSysExMessage.html" title=" " alt="" coords="520,884,689,1246"/>
+<area shape="poly" id="edge9_Node000007_Node000004" title=" " alt="" coords="483,276,492,302,525,448,552,597,589,867,583,866,547,598,520,449,487,303,483,281"/>
+<area shape="poly" id="edge4_Node000001_Node000005" title=" " alt="" coords="239,1686,242,1736,253,1782,257,1792,251,1791,248,1783,237,1737,237,1691"/>
+<area shape="poly" id="edge6_Node000001_Node000006" title=" " alt="" coords="435,1277,438,1420,436,1563,427,1691,419,1743,410,1783,406,1793,402,1789,405,1782,414,1742,422,1690,430,1563,433,1420,433,1282"/>
+<area shape="poly" id="edge8_Node000001_Node000007" title=" " alt="" coords="640,1244,651,1361,651,1424,647,1488,639,1552,625,1616,604,1677,576,1735,551,1770,519,1799,484,1825,447,1845,445,1841,481,1820,516,1795,547,1766,572,1732,599,1675,620,1614,634,1551,642,1487,646,1424,645,1361,638,1248"/>
+</map>

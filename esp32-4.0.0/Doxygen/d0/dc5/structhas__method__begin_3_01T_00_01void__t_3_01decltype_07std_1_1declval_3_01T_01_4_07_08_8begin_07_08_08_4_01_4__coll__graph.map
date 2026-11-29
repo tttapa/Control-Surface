@@ -1,0 +1,7 @@
+<map id="has_method_begin&lt; T, void_t&lt; decltype(std::declval&lt; T &gt;().begin())&gt; &gt;" name="has_method_begin&lt; T, void_t&lt; decltype(std::declval&lt; T &gt;().begin())&gt; &gt;">
+<area shape="rect" id="Node000001" title=" " alt="" coords="5,126,200,232"/>
+<area shape="rect" id="Node000002" title=" " alt="" coords="14,5,93,78"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="72,89,87,126,81,126,71,94"/>
+<area shape="rect" id="Node000003" title=" " alt="" coords="117,5,190,78"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="137,90,124,128,120,125,133,94"/>
+</map>

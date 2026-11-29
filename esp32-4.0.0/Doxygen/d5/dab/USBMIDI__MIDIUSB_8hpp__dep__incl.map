@@ -1,0 +1,17 @@
+<map id="USBMIDI_MIDIUSB.hpp" name="USBMIDI_MIDIUSB.hpp">
+<area shape="rect" id="Node000001" title=" " alt="" coords="286,5,456,33"/>
+<area shape="rect" id="Node000002" href="$d1/d93/USBMIDI_8hpp.html" title=" " alt="" coords="318,81,424,109"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="372,47,373,82,368,79,369,51"/>
+<area shape="rect" id="Node000003" href="$d1/d64/USBMIDI__Interface_8hpp.html" title=" " alt="" coords="181,157,352,184"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="343,117,287,159,284,154,338,119"/>
+<area shape="rect" id="Node000006" href="$d6/d0f/USBMIDI__Teensy3_8hpp.html" title=" " alt="" coords="392,157,558,184"/>
+<area shape="poly" id="edge5_Node000002_Node000006" title=" " alt="" coords="402,115,459,156,454,156,401,120"/>
+<area shape="rect" id="Node000004" href="$db/dbf/Control__Surface_8h.html" title="The main header file that includes all Control&#45;Surface header files." alt="" coords="5,232,142,260"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="220,192,109,234,107,229,217,188"/>
+<area shape="rect" id="Node000005" href="$df/d33/USBHostMIDI__Interface_8hpp.html" title=" " alt="" coords="166,232,368,260"/>
+<area shape="poly" id="edge4_Node000003_Node000005" title=" " alt="" coords="269,198,269,233,265,230,265,202"/>
+<area shape="rect" id="Node000007" href="$db/db8/USBMIDI__Teensy4_8hpp.html" title=" " alt="" coords="392,232,558,260"/>
+<area shape="poly" id="edge6_Node000006_Node000007" title=" " alt="" coords="477,198,477,234,473,230,473,202"/>
+<area shape="rect" id="Node000008" href="$dd/db3/USBMIDI__TeensyLC_8hpp.html" title=" " alt="" coords="582,232,757,260"/>
+<area shape="poly" id="edge7_Node000006_Node000008" title=" " alt="" coords="524,188,638,232,632,232,523,193"/>
+</map>

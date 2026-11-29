@@ -1,0 +1,9 @@
+<map id="BulkTX&lt; Derived, MessageTypeT, MaxPacketSizeV &gt;::Writing" name="BulkTX&lt; Derived, MessageTypeT, MaxPacketSizeV &gt;::Writing">
+<area shape="rect" id="Node000001" title="State for writing outgoing USB&#45;MIDI data." alt="" coords="106,436,295,542"/>
+<area shape="rect" id="Node000002" href="$d1/db2/structBulkTX_1_1Writing_1_1Buffer.html" title=" " alt="" coords="5,103,70,198"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="48,195,80,298,104,356,133,410,141,423,136,422,129,413,99,358,75,300,47,200"/>
+<area shape="rect" id="Node000003" href="$de/df5/classinterrupt__atomic.html" title=" " alt="" coords="94,5,306,296"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="202,294,203,419,198,418,199,298"/>
+<area shape="rect" id="Node000004" href="$de/df5/classinterrupt__atomic.html" title=" " alt="" coords="330,14,542,287"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="410,285,384,354,367,385,345,413,311,443,308,439,341,410,362,382,380,351,407,289"/>
+</map>

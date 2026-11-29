@@ -1,0 +1,7 @@
+<map id="ThreadedBLEMIDISender&lt; Derived &gt;" name="ThreadedBLEMIDISender&lt; Derived &gt;">
+<area shape="rect" id="Node000001" title="Class that manages a background thread that sends BLE packets asynchronously." alt="" coords="126,5,334,586"/>
+<area shape="rect" id="Node000002" href="$de/d82/classESP32BLEBackend.html" title=" " alt="" coords="5,634,226,1438"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="184,598,181,635,175,634,183,604"/>
+<area shape="rect" id="Node000003" href="$de/d82/classESP32BLEBackend.html" title=" " alt="" coords="250,634,440,1438"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="278,598,285,634,280,634,277,604"/>
+</map>

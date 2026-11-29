@@ -1,0 +1,8 @@
+<map id="VPotRing.hpp" name="VPotRing.hpp">
+<area shape="rect" id="Node000001" title=" " alt="" coords="19,5,128,33"/>
+<area shape="rect" id="Node000002" href="$db/dbf/Control__Surface_8h.html" title="The main header file that includes all Control&#45;Surface header files." alt="" coords="5,157,142,184"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="59,44,48,81,48,108,57,134,68,156,63,156,52,136,43,109,43,81,57,49"/>
+<area shape="rect" id="Node000003" href="$dc/d48/VPotRingLEDs_8hpp.html" title=" " alt="" coords="58,81,198,109"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="93,43,121,80,116,81,92,48"/>
+<area shape="poly" id="edge3_Node000003_Node000002" title=" " alt="" coords="112,120,85,158,81,154,107,122"/>
+</map>

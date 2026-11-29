@@ -1,0 +1,18 @@
+<map id="BankableMatchingMIDIInputElement&lt; Type, Matcher &gt;" name="BankableMatchingMIDIInputElement&lt; Type, Matcher &gt;">
+<area shape="rect" id="Node000001" title="Similar to MatchingMIDIInputElement, but for Bankable MIDI Input Elements." alt="" coords="162,1283,384,1451"/>
+<area shape="rect" id="Node000002" href="$d5/dae/classMatchingMIDIInputElement.html" title="The MIDIInputElement base class is very general: you give it a MIDI message, and it calls the updateW..." alt="" coords="102,1053,316,1187"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="231,1199,254,1283,249,1282,229,1204"/>
+<area shape="rect" id="Node000003" href="$d9/db1/classMIDIInputElement.html" title="A class for objects that listen for incoming MIDI events." alt="" coords="115,731,303,1004"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="210,1016,212,1054,206,1053,208,1022"/>
+<area shape="rect" id="Node000004" href="$d8/d1a/classAH_1_1UpdatableCRTP.html" title=" " alt="" coords="115,436,303,681"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="209,694,212,731,206,731,209,699"/>
+<area shape="rect" id="Node000005" href="$d4/d23/classDoublyLinkable.html" title=" " alt="" coords="5,106,194,262"/>
+<area shape="poly" id="edge4_Node000004_Node000005" title=" " alt="" coords="126,274,176,436,171,436,127,279"/>
+<area shape="rect" id="Node000006" href="$dd/d16/classDoublyLinkedList.html" title=" " alt="" coords="218,5,418,363"/>
+<area shape="poly" id="edge5_Node000004_Node000006" title=" " alt="" coords="266,365,252,420,247,419,267,360"/>
+<area shape="rect" id="Node000007" href="$d2/dbf/classBankSettingChangeCallback.html" title="Callback class for Bankable objects that need to be notified when the active setting of their Bank ch..." alt="" coords="340,1084,534,1156"/>
+<area shape="poly" id="edge6_Node000001_Node000007" title=" " alt="" coords="408,1167,331,1285,327,1281,403,1170"/>
+<area shape="rect" id="Node000008" href="$d4/d23/classDoublyLinkable.html" title=" " alt="" coords="419,1300,623,1434"/>
+<area shape="poly" id="edge8_Node000008_Node000007" title=" " alt="" coords="428,1154,423,1206,424,1232,430,1258,444,1287,439,1286,425,1260,418,1233,417,1205,425,1158"/>
+<area shape="poly" id="edge7_Node000007_Node000008" title=" " alt="" coords="520,1283,515,1248,505,1212,490,1183,471,1159,473,1154,494,1180,510,1210,521,1247,525,1286"/>
+</map>

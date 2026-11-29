@@ -1,0 +1,22 @@
+<map id="MAX7219&lt; NumChips, SPIDriver &gt;" name="MAX7219&lt; NumChips, SPIDriver &gt;">
+<area shape="rect" id="Node000001" title="A class for LED outputs using the MAX7219 LED display driver." alt="" coords="659,2399,868,2823"/>
+<area shape="rect" id="Node000002" href="$dd/de5/classAH_1_1MAX7219__Base.html" title=" " alt="" coords="607,1029,789,1475"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="738,1488,741,1499,758,1740,767,1982,770,2208,770,2400,765,2398,765,2208,761,1982,752,1740,735,1500,737,1493"/>
+<area shape="rect" id="Node000003" href="$d7/de2/structAH_1_1ExtIO_1_1pin__t.html" title="Type for storing pin numbers of Extended Input/Output elements." alt="" coords="401,5,515,234"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="486,231,494,257,580,655,653,1012,648,1012,575,656,489,259,486,236"/>
+<area shape="rect" id="Node000005" href="$d2/dda/classAH_1_1ExtendedIOElement.html" title="An abstract base class for Extended Input/Output elements." alt="" coords="271,352,476,1005"/>
+<area shape="poly" id="edge10_Node000005_Node000003" title=" " alt="" coords="441,231,428,336,423,335,440,236"/>
+<area shape="rect" id="Node000004" href="$d6/d57/classAH_1_1StaticSizeExtendedIOElement.html" title=" " alt="" coords="496,1499,726,2326"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="706,2338,720,2400,715,2398,703,2343"/>
+<area shape="poly" id="edge4_Node000004_Node000005" title=" " alt="" coords="440,1016,535,1500,529,1500,439,1022"/>
+<area shape="rect" id="Node000007" href="$d4/d23/classDoublyLinkable.html" title=" " alt="" coords="65,1846,251,1980"/>
+<area shape="poly" id="edge7_Node000007_Node000005" title=" " alt="" coords="298,1007,296,1029,256,1255,220,1480,171,1829,166,1828,215,1479,251,1255,291,1028,299,1002"/>
+<area shape="rect" id="Node000008" href="$dd/d16/classDoublyLinkedList.html" title=" " alt="" coords="275,1745,473,2080"/>
+<area shape="poly" id="edge9_Node000008_Node000005" title=" " alt="" coords="375,1002,377,1729,371,1728,373,1007"/>
+<area shape="rect" id="Node000006" href="$d8/d1a/classAH_1_1UpdatableCRTP.html" title=" " alt="" coords="23,2496,293,2725"/>
+<area shape="poly" id="edge5_Node000005_Node000006" title=" " alt="" coords="97,2483,70,2407,50,2326,14,2095,5,2001,3,1913,6,1824,15,1730,50,1499,67,1414,89,1329,144,1162,207,1007,272,870,271,876,212,1009,149,1164,94,1330,72,1415,55,1500,20,1731,11,1825,8,1913,11,2001,19,2095,55,2325,75,2405,103,2482"/>
+<area shape="poly" id="edge6_Node000006_Node000007" title=" " alt="" coords="160,1994,161,2497,155,2497,155,1995"/>
+<area shape="poly" id="edge8_Node000006_Node000008" title=" " alt="" coords="334,2077,303,2202,266,2326,211,2482,206,2480,261,2325,298,2200,332,2082"/>
+<area shape="rect" id="Node000009" href="$d0/d32/structAH_1_1Array.html" title=" " alt="" coords="800,1754,956,2072"/>
+<area shape="poly" id="edge11_Node000001_Node000009" title=" " alt="" coords="854,2069,803,2384,798,2381,850,2073"/>
+</map>

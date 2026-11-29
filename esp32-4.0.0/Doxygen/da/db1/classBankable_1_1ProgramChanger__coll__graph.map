@@ -1,0 +1,15 @@
+<map id="ProgramChanger&lt; N &gt;" name="ProgramChanger&lt; N &gt;">
+<area shape="rect" id="Node000001" title=" " alt="" coords="370,993,529,1088"/>
+<area shape="rect" id="Node000002" href="$de/de7/classSelectable.html" title=" " alt="" coords="5,669,160,831"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="118,841,144,883,174,918,220,953,271,981,322,1002,372,1020,367,1020,320,1007,268,985,217,957,170,922,139,886,118,847"/>
+<area shape="rect" id="Node000003" href="$d2/d97/classOutputBankableMIDIAddress.html" title="A base class for all MIDIOutputElements that can be banked." alt="" coords="185,680,408,820"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="334,817,420,978,414,978,331,822"/>
+<area shape="rect" id="Node000004" href="$d2/d4e/classOutputBankableMIDIAddress__Base.html" title="Class for keeping track of the active bank, and allows locking of the bank setting." alt="" coords="178,329,414,530"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="297,543,299,681,294,680,295,548"/>
+<area shape="rect" id="Node000005" href="$d9/d36/classOutputBank.html" title="A class for changing the address of BankableMIDIOutputs." alt="" coords="217,5,375,256"/>
+<area shape="poly" id="edge4_Node000004_Node000005" title=" " alt="" coords="297,254,299,312,294,312,296,259"/>
+<area shape="rect" id="Node000006" href="$d0/d32/structAH_1_1Array.html" title=" " alt="" coords="432,591,571,909"/>
+<area shape="poly" id="edge5_Node000001_Node000006" title=" " alt="" coords="475,907,463,978,459,975,471,910"/>
+<area shape="rect" id="Node000007" href="$d7/d46/classMIDIChannelCable.html" title="A class for saving a MIDI channel and cable number." alt="" coords="595,580,770,920"/>
+<area shape="poly" id="edge6_Node000001_Node000007" title=" " alt="" coords="598,909,549,971,533,985,531,980,545,967,593,912"/>
+</map>

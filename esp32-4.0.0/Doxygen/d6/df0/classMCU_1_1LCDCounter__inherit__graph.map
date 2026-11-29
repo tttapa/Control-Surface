@@ -1,0 +1,5 @@
+<map id="LCDCounter" name="LCDCounter">
+<area shape="rect" id="Node000001" title="Counts the number of instances of the LCD class." alt="" coords="20,5,145,122"/>
+<area shape="rect" id="Node000002" href="$d5/d2e/classMCU_1_1LCD.html" title="A class that represents the Mackie Control Universal LCD display and saves the text it receives." alt="" coords="5,170,160,511"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="83,134,85,171,80,170,83,140"/>
+</map>

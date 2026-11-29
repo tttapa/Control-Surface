@@ -1,0 +1,17 @@
+<map id="Arduino&#45;Wrapper.h" name="Arduino&#45;Wrapper.h">
+<area shape="rect" id="Node000001" title=" " alt="" coords="482,5,623,33"/>
+<area shape="rect" id="Node000002" href="$d7/d79/MinMaxFix_8hpp.html" title=" " alt="" coords="312,81,492,109"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="528,32,443,76,441,71,523,35"/>
+<area shape="rect" id="Node000005" title=" " alt="" coords="435,232,518,260"/>
+<area shape="poly" id="edge8_Node000001_Node000005" title=" " alt="" coords="554,32,551,100,544,143,529,185,518,205,503,223,500,219,513,202,525,183,538,142,546,100,551,35"/>
+<area shape="rect" id="Node000007" title=" " alt="" coords="590,81,731,109"/>
+<area shape="poly" id="edge7_Node000001_Node000007" title=" " alt="" coords="572,31,631,72,626,72,571,36"/>
+<area shape="rect" id="Node000003" href="$d6/d3b/FixArduinoMacros_8hpp.html" title=" " alt="" coords="289,157,514,184"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="403,107,404,142,399,140,400,111"/>
+<area shape="rect" id="Node000006" href="$d6/db0/AH_2Settings_2NamespaceSettings_8hpp.html" title=" " alt="" coords="5,157,265,184"/>
+<area shape="poly" id="edge5_Node000002_Node000006" title=" " alt="" coords="352,111,198,155,196,150,356,108"/>
+<area shape="rect" id="Node000004" href="$d1/d65/Warnings_8hpp.html" title=" " alt="" coords="168,232,358,260"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="379,184,302,227,300,222,374,185"/>
+<area shape="poly" id="edge4_Node000003_Node000005" title=" " alt="" coords="416,182,455,222,450,221,414,187"/>
+<area shape="poly" id="edge6_Node000006_Node000004" title=" " alt="" coords="159,182,230,224,225,225,157,187"/>
+</map>

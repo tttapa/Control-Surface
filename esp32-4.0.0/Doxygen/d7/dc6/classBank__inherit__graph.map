@@ -1,0 +1,7 @@
+<map id="Bank&lt; NumBanks &gt;" name="Bank&lt; NumBanks &gt;">
+<area shape="rect" id="Node000001" title="A class that groups Bankable MIDI Output Elements and Bankable MIDI Input Elements,..." alt="" coords="109,304,274,466"/>
+<area shape="rect" id="Node000002" href="$de/de7/classSelectable.html" title=" " alt="" coords="5,50,185,212"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="132,223,164,304,158,305,130,228"/>
+<area shape="rect" id="Node000003" href="$d9/d36/classOutputBank.html" title="A class for changing the address of BankableMIDIOutputs." alt="" coords="210,5,368,256"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="237,268,224,306,220,303,233,273"/>
+</map>

@@ -1,0 +1,15 @@
+<map id="Chords.hpp" name="Chords.hpp">
+<area shape="rect" id="Node000001" title=" " alt="" coords="67,5,161,33"/>
+<area shape="rect" id="Node000002" href="$db/dbf/Control__Surface_8h.html" title="The main header file that includes all Control&#45;Surface header files." alt="" coords="46,232,182,260"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="64,43,43,60,24,82,12,109,8,133,12,156,24,183,35,198,49,211,81,231,76,233,45,215,31,202,19,186,7,158,3,133,7,108,19,80,39,56,67,38"/>
+<area shape="rect" id="Node000003" href="$dd/d31/Abstract_2MIDIChordButton_8hpp.html" title=" " alt="" coords="34,81,194,109"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="115,46,116,81,111,80,113,51"/>
+<area shape="rect" id="Node000005" href="$dc/d34/Bankable_2Abstract_2MIDIChordButton_8hpp.html" title=" " alt="" coords="218,81,378,109"/>
+<area shape="poly" id="edge5_Node000001_Node000005" title=" " alt="" coords="161,37,267,79,263,82,161,42"/>
+<area shape="rect" id="Node000004" href="$df/de2/NoteChordButton_8hpp.html" title=" " alt="" coords="33,157,194,184"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="115,122,116,157,111,155,112,127"/>
+<area shape="poly" id="edge4_Node000004_Node000002" title=" " alt="" coords="116,198,116,233,111,231,112,202"/>
+<area shape="rect" id="Node000006" href="$de/de3/Bankable_2NoteChordButton_8hpp.html" title=" " alt="" coords="218,157,380,184"/>
+<area shape="poly" id="edge6_Node000005_Node000006" title=" " alt="" coords="300,122,301,158,296,155,297,127"/>
+<area shape="poly" id="edge7_Node000006_Node000002" title=" " alt="" coords="255,190,147,234,146,229,249,190"/>
+</map>

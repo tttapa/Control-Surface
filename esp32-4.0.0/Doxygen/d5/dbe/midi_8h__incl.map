@@ -1,0 +1,9 @@
+<map id="midi.h" name="midi.h">
+<area shape="rect" id="Node000001" title="Public MIDI over Bluetooth Low Energy API." alt="" coords="116,5,178,33"/>
+<area shape="rect" id="Node000002" title=" " alt="" coords="5,81,87,109"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="132,33,78,74,75,70,127,34"/>
+<area shape="rect" id="Node000003" title=" " alt="" coords="111,81,184,109"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="149,32,150,67,145,64,146,36"/>
+<area shape="rect" id="Node000004" title=" " alt="" coords="208,81,278,109"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="165,31,217,71,212,72,164,36"/>
+</map>

@@ -1,0 +1,15 @@
+<map id="IncrementDecrementSelectorLEDs&lt; N &gt;" name="IncrementDecrementSelectorLEDs&lt; N &gt;">
+<area shape="rect" id="Node000001" title="Selector with two buttons (one to increment, one to decrement). &#160;&#160;&#160;This version displays the setting ..." alt="" coords="43,1915,261,2021"/>
+<area shape="rect" id="Node000002" href="$d3/d78/classGenericIncrementDecrementSelector.html" title=" " alt="" coords="5,1269,298,1867"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="153,1880,154,1916,149,1914,150,1884"/>
+<area shape="rect" id="Node000003" href="$d0/d04/classGenericSelector.html" title=" " alt="" coords="74,713,230,1221"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="152,1233,154,1270,149,1269,151,1239"/>
+<area shape="rect" id="Node000004" href="$dc/d77/classSelectorBase.html" title="Base class for all Selectors exposing the get method, so it can be used by display elements etc,..." alt="" coords="20,548,142,643"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="92,655,106,713,101,713,93,660"/>
+<area shape="rect" id="Node000005" href="$d1/d55/classAH_1_1Updatable.html" title="A super class for object that have to be updated regularly." alt="" coords="166,526,282,665"/>
+<area shape="poly" id="edge4_Node000003_Node000005" title=" " alt="" coords="207,682,204,714,198,713,208,677"/>
+<area shape="rect" id="Node000006" href="$d8/d1a/classAH_1_1UpdatableCRTP.html" title=" " alt="" coords="127,210,320,478"/>
+<area shape="poly" id="edge5_Node000005_Node000006" title=" " alt="" coords="224,490,226,526,221,526,223,495"/>
+<area shape="rect" id="Node000007" href="$d4/d23/classDoublyLinkable.html" title=" " alt="" coords="127,5,320,162"/>
+<area shape="poly" id="edge6_Node000006_Node000007" title=" " alt="" coords="224,174,226,210,221,210,224,179"/>
+</map>

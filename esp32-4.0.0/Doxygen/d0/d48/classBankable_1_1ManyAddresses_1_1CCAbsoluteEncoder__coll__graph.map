@@ -1,0 +1,17 @@
+<map id="CCAbsoluteEncoder&lt; NumBanks &gt;" name="CCAbsoluteEncoder&lt; NumBanks &gt;">
+<area shape="rect" id="Node000001" title="A class of MIDIOutputElements that read the input of a quadrature (rotary) encoder and send out absol..." alt="" coords="59,1405,223,1495"/>
+<area shape="rect" id="Node000002" href="$df/db5/classBankable_1_1GenericMIDIAbsoluteEncoder.html" title=" " alt="" coords="5,669,276,1356"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="142,1369,143,1407,138,1405,139,1373"/>
+<area shape="rect" id="Node000003" href="$d1/d55/classAH_1_1Updatable.html" title="A super class for object that have to be updated regularly." alt="" coords="71,367,210,507"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="141,519,143,669,138,669,140,524"/>
+<area shape="rect" id="Node000004" href="$d8/d1a/classAH_1_1UpdatableCRTP.html" title=" " alt="" coords="275,5,468,251"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="264,245,241,277,181,368,176,366,237,273,266,240"/>
+<area shape="rect" id="Node000006" href="$d1/d55/classAH_1_1Updatable.html" title=" " alt="" coords="373,300,596,574"/>
+<area shape="poly" id="edge6_Node000006_Node000004" title=" " alt="" coords="422,263,437,301,432,301,422,268"/>
+<area shape="rect" id="Node000005" href="$d4/d23/classDoublyLinkable.html" title=" " alt="" coords="535,946,728,1080"/>
+<area shape="poly" id="edge4_Node000004_Node000005" title=" " alt="" coords="648,930,669,802,676,724,678,640,675,554,663,466,640,381,606,302,579,262,544,227,505,198,468,174,466,169,508,194,548,223,583,258,611,299,645,380,668,465,680,553,684,640,681,725,674,803,653,932"/>
+<area shape="poly" id="edge5_Node000005_Node000006" title=" " alt="" coords="521,571,613,929,608,929,518,576"/>
+<area shape="rect" id="Node000007" href="$dd/d16/classDoublyLinkedList.html" title=" " alt="" coords="303,845,506,1180"/>
+<area shape="poly" id="edge8_Node000007_Node000006" title=" " alt="" coords="449,571,447,598,430,714,418,829,413,828,425,714,441,597,448,576"/>
+<area shape="poly" id="edge7_Node000004_Node000007" title=" " alt="" coords="339,845,298,714,281,644,268,574,256,497,250,436,252,375,268,300,284,264,282,269,274,301,258,376,255,436,262,496,274,573,286,643,303,713,344,845"/>
+</map>

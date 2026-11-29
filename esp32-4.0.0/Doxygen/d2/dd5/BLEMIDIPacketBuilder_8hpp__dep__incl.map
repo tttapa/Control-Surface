@@ -1,0 +1,19 @@
+<map id="BLEMIDIPacketBuilder.hpp" name="BLEMIDIPacketBuilder.hpp">
+<area shape="rect" id="Node000001" title=" " alt="" coords="222,5,412,33"/>
+<area shape="rect" id="Node000002" href="$de/d48/BLEMIDIPacketBuilder_8cpp.html" title=" " alt="" coords="8,81,197,109"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="263,41,142,83,140,78,266,36"/>
+<area shape="rect" id="Node000003" href="$d1/d0b/PollingBLEMIDISender_8hpp.html" title=" " alt="" coords="222,81,413,109"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="319,47,320,82,315,79,316,51"/>
+<area shape="rect" id="Node000006" href="$d2/d66/ThreadedBLEMIDISender_8hpp.html" title=" " alt="" coords="437,81,645,109"/>
+<area shape="poly" id="edge5_Node000001_Node000006" title=" " alt="" coords="372,36,504,80,499,81,372,41"/>
+<area shape="rect" id="Node000004" href="$d0/d3e/ArduinoBLEBackend_8hpp.html" title=" " alt="" coords="5,157,184,184"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="261,116,135,159,133,154,264,112"/>
+<area shape="rect" id="Node000005" href="$d7/d71/BTstackBackgroundBackend_8hpp.html" title=" " alt="" coords="208,157,440,184"/>
+<area shape="poly" id="edge4_Node000003_Node000005" title=" " alt="" coords="321,122,325,157,320,155,318,127"/>
+<area shape="rect" id="Node000007" href="$d8/d26/ESP32Backend_8hpp.html" title=" " alt="" coords="469,157,613,184"/>
+<area shape="poly" id="edge6_Node000006_Node000007" title=" " alt="" coords="543,122,543,158,539,155,539,127"/>
+<area shape="rect" id="Node000008" href="$df/daf/ESP32BluedroidBackend_8hpp.html" title=" " alt="" coords="325,232,531,260"/>
+<area shape="poly" id="edge7_Node000007_Node000008" title=" " alt="" coords="511,192,449,234,447,229,506,194"/>
+<area shape="rect" id="Node000009" href="$d7/da6/ESP32NimBLEBackend_8hpp.html" title=" " alt="" coords="556,232,751,260"/>
+<area shape="poly" id="edge8_Node000007_Node000009" title=" " alt="" coords="574,190,636,232,631,231,573,196"/>
+</map>

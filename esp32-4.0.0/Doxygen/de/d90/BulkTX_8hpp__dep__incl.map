@@ -1,0 +1,11 @@
+<map id="BulkTX.hpp" name="BulkTX.hpp">
+<area shape="rect" id="Node000001" title=" " alt="" coords="175,5,270,33"/>
+<area shape="rect" id="Node000002" href="$dd/dbf/PluggableUSBMIDI_8hpp.html" title=" " alt="" coords="44,81,214,109"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="196,41,147,83,144,78,192,44"/>
+<area shape="rect" id="Node000004" href="$d2/df7/TeensyHostMIDI_8hpp.html" title=" " alt="" coords="249,81,404,109"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="254,39,311,80,305,81,252,45"/>
+<area shape="rect" id="Node000003" href="$d5/d22/USBMIDI__Arduino__mbed_8hpp.html" title=" " alt="" coords="5,157,213,184"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="124,122,115,158,110,155,119,125"/>
+<area shape="rect" id="Node000005" href="$df/d33/USBHostMIDI__Interface_8hpp.html" title=" " alt="" coords="236,157,438,184"/>
+<area shape="poly" id="edge4_Node000004_Node000005" title=" " alt="" coords="332,122,337,158,333,155,329,126"/>
+</map>

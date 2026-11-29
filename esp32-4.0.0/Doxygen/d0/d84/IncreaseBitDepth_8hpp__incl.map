@@ -1,0 +1,9 @@
+<map id="IncreaseBitDepth.hpp" name="IncreaseBitDepth.hpp">
+<area shape="rect" id="Node000001" title=" " alt="" coords="125,5,286,33"/>
+<area shape="rect" id="Node000002" title=" " alt="" coords="5,81,147,109"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="185,33,113,76,111,71,180,34"/>
+<area shape="rect" id="Node000003" title=" " alt="" coords="170,81,240,109"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="207,32,208,67,203,64,204,35"/>
+<area shape="rect" id="Node000004" title=" " alt="" coords="265,81,338,109"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="223,31,275,71,270,71,222,36"/>
+</map>

@@ -1,0 +1,11 @@
+<map id="BulkTX&lt; Derived, MessageTypeT, MaxPacketSizeV &gt;" name="BulkTX&lt; Derived, MessageTypeT, MaxPacketSizeV &gt;">
+<area shape="rect" id="Node000001" title="Sends Bulk packets (IN for device mode, OUT for host mode)." alt="" coords="106,581,295,1251"/>
+<area shape="rect" id="Node000002" href="$d4/d25/structBulkTX_1_1Writing.html" title="State for writing outgoing USB&#45;MIDI data." alt="" coords="149,436,252,508"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="201,505,203,564,198,564,200,510"/>
+<area shape="rect" id="Node000003" href="$d1/db2/structBulkTX_1_1Writing_1_1Buffer.html" title=" " alt="" coords="5,103,70,198"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="46,195,60,244,77,300,101,357,133,410,144,423,139,425,129,413,97,359,72,301,55,246,46,200"/>
+<area shape="rect" id="Node000004" href="$de/df5/classinterrupt__atomic.html" title=" " alt="" coords="94,5,306,296"/>
+<area shape="poly" id="edge3_Node000002_Node000004" title=" " alt="" coords="201,293,203,419,198,418,200,298"/>
+<area shape="rect" id="Node000005" href="$de/df5/classinterrupt__atomic.html" title=" " alt="" coords="330,14,542,287"/>
+<area shape="poly" id="edge4_Node000002_Node000005" title=" " alt="" coords="412,285,386,354,368,386,345,414,309,440,270,457,266,453,307,436,341,410,363,382,382,352,410,290"/>
+</map>

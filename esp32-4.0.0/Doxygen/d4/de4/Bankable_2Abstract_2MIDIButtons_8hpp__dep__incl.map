@@ -1,0 +1,10 @@
+<map id="MIDIButtons.hpp" name="MIDIButtons.hpp">
+<area shape="rect" id="Node000001" title=" " alt="" coords="73,5,202,33"/>
+<area shape="rect" id="Node000002" href="$d7/d16/Bankable_2CCButtons_8hpp.html" title=" " alt="" coords="5,81,123,109"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="112,46,79,82,75,79,115,42"/>
+<area shape="rect" id="Node000004" href="$dd/dbb/Bankable_2NoteButtons_8hpp.html" title=" " alt="" coords="147,81,277,109"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="162,42,201,80,196,81,161,47"/>
+<area shape="rect" id="Node000003" href="$db/dbf/Control__Surface_8h.html" title="The main header file that includes all Control&#45;Surface header files." alt="" coords="69,157,206,184"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="89,117,127,156,122,157,87,122"/>
+<area shape="poly" id="edge4_Node000004_Node000003" title=" " alt="" coords="190,119,152,158,149,154,185,121"/>
+</map>

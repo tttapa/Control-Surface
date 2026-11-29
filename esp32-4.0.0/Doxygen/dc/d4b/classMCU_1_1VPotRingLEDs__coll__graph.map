@@ -1,0 +1,31 @@
+<map id="VPotRingLEDs" name="VPotRingLEDs">
+<area shape="rect" id="Node000001" title="A MIDI input element that represents a Mackie Control Universal VPot ring and displays it using LEDs." alt="" coords="761,2165,892,2327"/>
+<area shape="rect" id="Node000002" href="$d5/ddb/classMCU_1_1VPotRing.html" title="A MIDI input element that represents a Mackie Control Universal VPot ring." alt="" coords="656,1842,813,2116"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="788,2128,801,2166,796,2164,785,2132"/>
+<area shape="rect" id="Node000003" href="$d5/dae/classMatchingMIDIInputElement.html" title=" " alt="" coords="379,1328,631,1769"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="630,1780,664,1843,659,1842,629,1785"/>
+<area shape="rect" id="Node000004" href="$d9/db1/classMIDIInputElement.html" title="A class for objects that listen for incoming MIDI events." alt="" coords="251,959,439,1233"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="398,1244,430,1328,424,1328,398,1249"/>
+<area shape="rect" id="Node000005" href="$d8/d1a/classAH_1_1UpdatableCRTP.html" title=" " alt="" coords="224,642,413,888"/>
+<area shape="poly" id="edge4_Node000004_Node000005" title=" " alt="" coords="330,900,337,960,331,959,329,905"/>
+<area shape="rect" id="Node000006" href="$d4/d23/classDoublyLinkable.html" title=" " alt="" coords="5,209,194,365"/>
+<area shape="poly" id="edge5_Node000005_Node000006" title=" " alt="" coords="130,376,167,471,209,568,247,642,242,643,204,570,162,473,130,382"/>
+<area shape="rect" id="Node000007" href="$dd/d16/classDoublyLinkedList.html" title=" " alt="" coords="218,108,418,466"/>
+<area shape="poly" id="edge6_Node000005_Node000007" title=" " alt="" coords="319,463,321,625,316,625,318,468"/>
+<area shape="rect" id="Node000008" href="$da/dbd/structMCU_1_1VPotMatcher.html" title="MIDI Input matcher for Mackie Control Universal VPot LED rings." alt="" coords="464,1060,584,1132"/>
+<area shape="poly" id="edge7_Node000003_Node000008" title=" " alt="" coords="523,1129,517,1312,512,1311,521,1134"/>
+<area shape="rect" id="Node000009" href="$d8/d6b/structTwoByteMIDIMatcher.html" title="Matcher for MIDI messages with 2 data bytes, such as Note On/Off, Control Change, Key Pressure (but n..." alt="" coords="442,718,616,812"/>
+<area shape="poly" id="edge8_Node000008_Node000009" title=" " alt="" coords="529,824,527,1060,522,1059,527,830"/>
+<area shape="rect" id="Node000010" href="$d7/d0f/classMIDIAddress.html" title="A type&#45;safe utility class for saving a MIDI address consisting of a 7&#45;bit address,..." alt="" coords="442,5,621,569"/>
+<area shape="poly" id="edge9_Node000009_Node000010" title=" " alt="" coords="531,566,532,701,527,700,530,572"/>
+<area shape="rect" id="Node000011" href="$d2/dde/classInterfaces_1_1MCU_1_1IVPot.html" title=" " alt="" coords="655,1468,779,1630"/>
+<area shape="poly" id="edge10_Node000002_Node000011" title=" " alt="" coords="722,1642,731,1844,726,1842,719,1647"/>
+<area shape="rect" id="Node000012" href="$d4/de4/structMCU_1_1VPotState.html" title="Struct that keeps track of the value and overload indicator of a Mackie Control Universal VPot LED ri..." alt="" coords="803,1434,927,1663"/>
+<area shape="poly" id="edge11_Node000002_Node000012" title=" " alt="" coords="832,1661,783,1827,778,1825,829,1665"/>
+<area shape="rect" id="Node000013" href="$db/d36/classMCU_1_1VPotRingLEDsDriver.html" title=" " alt="" coords="870,1932,1038,2026"/>
+<area shape="poly" id="edge12_Node000001_Node000013" title=" " alt="" coords="928,2038,867,2167,863,2163,924,2041"/>
+<area shape="rect" id="Node000014" href="$df/d06/classAH_1_1LEDs.html" title=" " alt="" coords="950,1457,1076,1641"/>
+<area shape="poly" id="edge13_Node000013_Node000014" title=" " alt="" coords="1000,1653,963,1933,958,1930,997,1657"/>
+<area shape="rect" id="Node000015" href="$d0/d32/structAH_1_1Array.html" title=" " alt="" coords="930,937,1096,1255"/>
+<area shape="poly" id="edge14_Node000014_Node000015" title=" " alt="" coords="1014,1252,1016,1441,1010,1439,1012,1257"/>
+</map>

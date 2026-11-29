@@ -1,0 +1,31 @@
+<map id="LEDs&lt; N &gt;" name="LEDs&lt; N &gt;">
+<area shape="rect" id="Node000001" title="A class for collections of LEDs that can display ranges." alt="" coords="846,5,971,212"/>
+<area shape="rect" id="Node000002" href="$d9/d89/classAH_1_1DotBarDisplayLEDs.html" title=" " alt="" coords="731,260,894,639"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="877,223,869,261,864,259,875,228"/>
+<area shape="rect" id="Node000015" href="$d9/d89/classAH_1_1DotBarDisplayLEDs.html" title="A class for LED bars." alt="" coords="918,335,1094,564"/>
+<area shape="poly" id="edge14_Node000001_Node000015" title=" " alt="" coords="942,223,976,336,971,335,942,228"/>
+<area shape="rect" id="Node000003" href="$d1/d29/classMCU_1_1VULEDsDriver.html" title="Small helper to display the VU meters on an LED bar display." alt="" coords="233,696,427,790"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="717,510,408,698,404,694,720,506"/>
+<area shape="rect" id="Node000006" href="$d6/d44/classNoteCCKPLEDBarDriver.html" title="Callback class that drives a LED dot/bar display based on a note or control change value." alt="" coords="1202,687,1392,799"/>
+<area shape="poly" id="edge5_Node000002_Node000006" title=" " alt="" coords="904,636,908,637,941,661,977,680,1054,709,1132,727,1204,738,1199,740,1131,732,1053,715,975,685,938,665,904,641,905,641"/>
+<area shape="rect" id="Node000004" href="$db/d17/classMCU_1_1Bankable_1_1VULEDs.html" title="A MIDI input element that represents a Mackie Control Universal VU meter and displays its value using..." alt="" coords="5,1288,228,1517"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="271,804,243,848,218,903,197,960,163,1078,141,1191,128,1289,123,1288,136,1190,158,1077,192,959,213,901,238,846,273,799"/>
+<area shape="rect" id="Node000005" href="$df/d36/classMCU_1_1VULEDs.html" title="A MIDI input element that represents a Mackie Control Universal VU meter and displays its value using..." alt="" coords="253,1300,407,1506"/>
+<area shape="poly" id="edge4_Node000003_Node000005" title=" " alt="" coords="331,803,333,1300,327,1300,329,807"/>
+<area shape="rect" id="Node000007" href="$d2/d0a/classBankable_1_1NoteCCKPLEDBar.html" title=" " alt="" coords="431,847,658,1958"/>
+<area shape="poly" id="edge6_Node000006_Node000007" title=" " alt="" coords="1185,749,1050,760,897,777,824,790,760,806,708,826,672,849,660,861,656,857,668,845,705,821,758,801,823,785,896,772,1049,754,1190,747"/>
+<area shape="rect" id="Node000008" href="$d2/d0a/classBankable_1_1NoteCCKPLEDBar.html" title=" " alt="" coords="682,847,909,1958"/>
+<area shape="poly" id="edge7_Node000006_Node000008" title=" " alt="" coords="1185,763,1110,779,1032,799,965,822,940,835,922,849,910,862,906,859,919,845,937,831,963,817,1030,794,1109,774,1190,760"/>
+<area shape="rect" id="Node000009" href="$d2/d0a/classBankable_1_1NoteCCKPLEDBar.html" title=" " alt="" coords="933,847,1159,1958"/>
+<area shape="poly" id="edge8_Node000006_Node000009" title=" " alt="" coords="1205,807,1174,849,1161,869,1157,866,1169,845,1201,811"/>
+<area shape="rect" id="Node000010" href="$d2/daa/classNoteCCKPLEDBar.html" title=" " alt="" coords="1183,1012,1410,1794"/>
+<area shape="poly" id="edge9_Node000006_Node000010" title=" " alt="" coords="1298,811,1299,1013,1294,1011,1295,816"/>
+<area shape="rect" id="Node000011" href="$d2/daa/classNoteCCKPLEDBar.html" title=" " alt="" coords="1435,1012,1665,1794"/>
+<area shape="poly" id="edge10_Node000006_Node000011" title=" " alt="" coords="1391,806,1424,846,1466,925,1497,1013,1492,1011,1461,928,1420,848,1390,812"/>
+<area shape="rect" id="Node000012" href="$d2/daa/classNoteCCKPLEDBar.html" title=" " alt="" coords="1690,1012,1917,1794"/>
+<area shape="poly" id="edge11_Node000006_Node000012" title=" " alt="" coords="1406,759,1486,774,1566,793,1635,817,1661,831,1680,845,1711,882,1736,922,1757,966,1774,1013,1769,1011,1753,968,1732,925,1706,885,1676,849,1658,835,1633,822,1565,799,1485,779,1407,764"/>
+<area shape="rect" id="Node000013" href="$d2/d0a/classBankable_1_1NoteCCKPLEDBar.html" title="Class that turns on a different number of LEDs depending on the received MIDI velocity,..." alt="" coords="1941,1302,2122,1503"/>
+<area shape="poly" id="edge12_Node000006_Node000013" title=" " alt="" coords="1406,745,1546,753,1701,771,1775,784,1840,800,1893,820,1930,845,1971,894,2002,950,2024,1009,2038,1072,2047,1134,2050,1195,2046,1304,2042,1301,2045,1195,2041,1135,2033,1073,2019,1011,1997,952,1967,897,1927,849,1891,825,1838,805,1774,789,1701,776,1546,759,1407,750"/>
+<area shape="rect" id="Node000014" href="$d2/daa/classNoteCCKPLEDBar.html" title="Class that turns on a different number of LEDs depending on the received MIDI velocity,..." alt="" coords="2146,1324,2319,1481"/>
+<area shape="poly" id="edge13_Node000006_Node000014" title=" " alt="" coords="1406,748,1604,762,1832,783,1938,796,2029,810,2097,827,2121,836,2136,845,2179,897,2211,956,2233,1020,2246,1087,2253,1153,2254,1217,2247,1326,2242,1323,2249,1217,2248,1153,2241,1088,2228,1022,2206,958,2175,900,2132,849,2118,840,2096,832,2028,816,1937,801,1831,788,1603,767,1407,753"/>
+</map>

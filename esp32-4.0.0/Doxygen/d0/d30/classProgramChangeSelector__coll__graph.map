@@ -1,0 +1,37 @@
+<map id="ProgramChangeSelector&lt; N &gt;" name="ProgramChangeSelector&lt; N &gt;">
+<area shape="rect" id="Node000001" title="Selector that listens for MIDI Program Change events on a given MIDI Channel, and uses the program nu..." alt="" coords="819,1942,1027,2014"/>
+<area shape="rect" id="Node000002" href="$d1/d0b/classGenericProgramChangeSelector.html" title=" " alt="" coords="801,1736,1045,1892"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="925,1905,925,1943,921,1940,921,1909"/>
+<area shape="rect" id="Node000003" href="$d0/d04/classGenericSelector.html" title=" " alt="" coords="655,1218,836,1687"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="844,1648,888,1737,883,1735,841,1652"/>
+<area shape="rect" id="Node000004" href="$dc/d77/classSelectorBase.html" title="Base class for all Selectors exposing the get method, so it can be used by display elements etc,..." alt="" coords="482,938,604,1033"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="570,1044,658,1244,653,1244,568,1049"/>
+<area shape="rect" id="Node000005" href="$d1/d55/classAH_1_1Updatable.html" title="A super class for object that have to be updated regularly." alt="" coords="628,916,744,1055"/>
+<area shape="poly" id="edge4_Node000003_Node000005" title=" " alt="" coords="697,1067,718,1218,713,1217,695,1072"/>
+<area shape="rect" id="Node000006" href="$d8/d1a/classAH_1_1UpdatableCRTP.html" title=" " alt="" coords="191,483,383,729"/>
+<area shape="poly" id="edge5_Node000005_Node000006" title=" " alt="" coords="395,666,453,703,511,746,567,794,618,847,642,880,661,916,656,916,637,883,614,851,564,798,507,750,450,707,397,672"/>
+<area shape="rect" id="Node000008" href="$d1/d55/classAH_1_1Updatable.html" title=" " alt="" coords="96,849,318,1122"/>
+<area shape="poly" id="edge8_Node000008_Node000006" title=" " alt="" coords="258,746,238,850,233,849,259,741"/>
+<area shape="rect" id="Node000007" href="$d4/d23/classDoublyLinkable.html" title=" " alt="" coords="5,1385,198,1519"/>
+<area shape="poly" id="edge6_Node000006_Node000007" title=" " alt="" coords="78,1371,58,1264,45,1132,44,1061,49,988,61,917,81,848,101,804,127,762,157,723,192,688,190,693,162,727,132,765,106,806,85,850,66,918,54,989,49,1061,50,1132,63,1264,83,1370"/>
+<area shape="poly" id="edge7_Node000007_Node000008" title=" " alt="" coords="176,1124,123,1369,118,1368,177,1119"/>
+<area shape="rect" id="Node000009" href="$dd/d16/classDoublyLinkedList.html" title=" " alt="" coords="229,1285,433,1620"/>
+<area shape="poly" id="edge10_Node000009_Node000008" title=" " alt="" coords="243,1120,252,1146,285,1268,280,1268,247,1147,243,1125"/>
+<area shape="poly" id="edge9_Node000006_Node000009" title=" " alt="" coords="336,1285,337,1077,334,962,327,849,315,748,316,743,332,849,340,962,343,1077,341,1285"/>
+<area shape="rect" id="Node000010" href="$d3/d8b/structEmptySelectorCallback.html" title="A callback for the GenericSelector class that does nothing." alt="" coords="768,927,929,1044"/>
+<area shape="poly" id="edge11_Node000003_Node000010" title=" " alt="" coords="837,1042,803,1202,798,1200,834,1046"/>
+<area shape="rect" id="Node000011" href="$d5/dae/classMatchingMIDIInputElement.html" title=" " alt="" coords="912,1232,1172,1673"/>
+<area shape="poly" id="edge12_Node000002_Node000011" title=" " alt="" coords="967,1685,950,1738,946,1734,963,1688"/>
+<area shape="rect" id="Node000012" href="$d9/db1/classMIDIInputElement.html" title="A class for objects that listen for incoming MIDI events." alt="" coords="1153,849,1341,1122"/>
+<area shape="poly" id="edge13_Node000011_Node000012" title=" " alt="" coords="1183,1134,1141,1233,1136,1230,1179,1138"/>
+<area shape="rect" id="Node000013" href="$d8/d1a/classAH_1_1UpdatableCRTP.html" title=" " alt="" coords="1153,483,1341,729"/>
+<area shape="poly" id="edge14_Node000012_Node000013" title=" " alt="" coords="1248,741,1249,850,1245,848,1246,746"/>
+<area shape="rect" id="Node000014" href="$d4/d23/classDoublyLinkable.html" title=" " alt="" coords="1043,106,1232,262"/>
+<area shape="poly" id="edge15_Node000013_Node000014" title=" " alt="" coords="1162,274,1218,484,1213,483,1161,279"/>
+<area shape="rect" id="Node000015" href="$dd/d16/classDoublyLinkedList.html" title=" " alt="" coords="1256,5,1456,363"/>
+<area shape="poly" id="edge16_Node000013_Node000015" title=" " alt="" coords="1311,360,1285,468,1281,465,1309,365"/>
+<area shape="rect" id="Node000016" href="$dc/dd7/structOneByteMIDIMatcher.html" title="Matcher for MIDI messages with 1 data byte, such as Channel Pressure and Program Change." alt="" coords="954,938,1130,1033"/>
+<area shape="poly" id="edge17_Node000011_Node000016" title=" " alt="" coords="1043,1030,1044,1216,1039,1214,1040,1035"/>
+<area shape="rect" id="Node000017" href="$d7/d46/classMIDIChannelCable.html" title="A class for saving a MIDI channel and cable number." alt="" coords="954,436,1129,776"/>
+<area shape="poly" id="edge18_Node000016_Node000017" title=" " alt="" coords="1043,773,1044,922,1039,920,1041,778"/>
+</map>

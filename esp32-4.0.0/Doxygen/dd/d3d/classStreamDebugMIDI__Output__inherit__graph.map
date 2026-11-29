@@ -1,0 +1,23 @@
+<map id="StreamDebugMIDI_Output" name="StreamDebugMIDI_Output">
+<area shape="rect" id="Node000001" title="A class for MIDI outputs sending human&#45;readable MIDI messages over a Stream." alt="" coords="409,746,622,1081"/>
+<area shape="rect" id="Node000005" href="$d6/db4/classSerialDebugMIDI__Output.html" title=" " alt="" coords="5,1129,242,2776"/>
+<area shape="poly" id="edge4_Node000001_Node000005" title=" " alt="" coords="396,986,360,1015,321,1049,286,1088,257,1130,245,1152,240,1150,252,1127,282,1085,317,1046,356,1011,399,981"/>
+<area shape="rect" id="Node000007" href="$d6/db4/classSerialDebugMIDI__Output.html" title=" " alt="" coords="267,1129,504,2776"/>
+<area shape="poly" id="edge6_Node000001_Node000007" title=" " alt="" coords="494,1093,491,1130,486,1129,493,1098"/>
+<area shape="rect" id="Node000009" href="$d6/db4/classSerialDebugMIDI__Output.html" title=" " alt="" coords="528,1129,765,2776"/>
+<area shape="poly" id="edge8_Node000001_Node000009" title=" " alt="" coords="539,1093,546,1129,540,1129,538,1098"/>
+<area shape="rect" id="Node000011" href="$d6/db4/classSerialDebugMIDI__Output.html" title="A wrapper class for debug MIDI outputs sending human&#45;readable MIDI messages over a Serial port of cla..." alt="" coords="789,1894,998,2011"/>
+<area shape="poly" id="edge10_Node000001_Node000011" title=" " alt="" coords="634,981,676,1011,715,1045,750,1084,779,1127,805,1177,827,1228,861,1336,884,1446,899,1555,906,1658,907,1752,901,1895,896,1893,902,1751,900,1658,893,1555,879,1447,856,1337,822,1230,800,1179,775,1130,746,1088,711,1049,673,1015,635,986"/>
+<area shape="rect" id="Node000002" href="$db/d85/classPrintDebugMIDI__Base.html" title="A class that implements MIDI debug send functions." alt="" coords="185,237,393,466"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="327,477,365,586,408,697,430,745,424,746,403,699,360,588,327,482"/>
+<area shape="rect" id="Node000003" href="$d6/d72/classMIDI__Sender.html" title=" " alt="" coords="418,5,614,698"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="516,710,518,746,513,746,516,715"/>
+<area shape="rect" id="Node000004" href="$d9/db6/classMIDI__Sink.html" title="Receives MIDI messages from a MIDI pipe." alt="" coords="639,92,876,611"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="657,627,629,699,606,747,601,745,624,697,658,622"/>
+<area shape="rect" id="Node000006" href="$dc/d60/classHardwareSerialDebugMIDI__Output.html" title="A class for debug MIDI outputs sending human&#45;readable MIDI messages over a HardwareSerial port." alt="" coords="24,2824,223,2970"/>
+<area shape="poly" id="edge5_Node000005_Node000006" title=" " alt="" coords="125,2788,126,2825,121,2823,123,2793"/>
+<area shape="rect" id="Node000008" href="$db/d36/classSoftwareSerialDebugMIDI__Output.html" title="A class for debug MIDI outputs sending human&#45;readable MIDI messages over a SoftwareSerial interface." alt="" coords="289,2844,482,2950"/>
+<area shape="poly" id="edge7_Node000007_Node000008" title=" " alt="" coords="387,2789,387,2845,383,2843,383,2793"/>
+<area shape="rect" id="Node000010" href="$d5/dbc/classUSBDebugMIDI__Output.html" title="A class for debug MIDI outputs sending human&#45;readable MIDI messages over the USB CDC connection." alt="" coords="553,2850,740,2944"/>
+<area shape="poly" id="edge9_Node000009_Node000010" title=" " alt="" coords="648,2789,649,2851,644,2848,645,2792"/>
+</map>

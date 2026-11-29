@@ -1,0 +1,55 @@
+<map id="MIDIInputElementMatchers.hpp" name="MIDIInputElementMatchers.hpp">
+<area shape="rect" id="Node000001" title=" " alt="" coords="856,5,1082,33"/>
+<area shape="rect" id="Node000002" href="$d1/d8e/NoteCCKPRange_8hpp.html" title=" " alt="" coords="42,157,198,184"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="879,39,195,159,194,153,879,34"/>
+<area shape="rect" id="Node000005" href="$d5/de4/NoteCCKPValue_8hpp.html" title=" " alt="" coords="459,157,610,184"/>
+<area shape="poly" id="edge5_Node000001_Node000005" title=" " alt="" coords="919,38,573,159,572,154,914,39"/>
+<area shape="rect" id="Node000009" href="$db/d4b/PBValue_8hpp.html" title=" " alt="" coords="805,81,907,109"/>
+<area shape="poly" id="edge13_Node000001_Node000009" title=" " alt="" coords="939,41,877,83,875,78,934,43"/>
+<area shape="rect" id="Node000010" href="$d0/da3/ProgramChangeSelector_8hpp.html" title=" " alt="" coords="866,157,1072,184"/>
+<area shape="poly" id="edge15_Node000001_Node000010" title=" " alt="" coords="971,46,971,158,967,155,967,50"/>
+<area shape="rect" id="Node000012" href="$d4/d18/SevenSegmentDisplay_8hpp.html" title=" " alt="" coords="1069,81,1264,109"/>
+<area shape="poly" id="edge19_Node000001_Node000012" title=" " alt="" coords="1019,36,1134,81,1129,81,1018,41"/>
+<area shape="rect" id="Node000016" href="$d7/d81/VPotRing_8hpp.html" title=" " alt="" coords="1498,157,1606,184"/>
+<area shape="poly" id="edge27_Node000001_Node000016" title=" " alt="" coords="1063,34,1167,53,1276,78,1410,117,1518,156,1513,156,1408,123,1275,84,1166,59,1064,39"/>
+<area shape="rect" id="Node000018" href="$db/dda/VU_8hpp.html" title=" " alt="" coords="1646,157,1714,184"/>
+<area shape="poly" id="edge31_Node000001_Node000018" title=" " alt="" coords="1080,33,1205,53,1340,78,1513,120,1648,159,1643,159,1511,125,1339,84,1204,58,1080,38"/>
+<area shape="rect" id="Node000003" href="$db/dbf/Control__Surface_8h.html" title="The main header file that includes all Control&#45;Surface header files." alt="" coords="937,308,1073,336"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="67,193,41,207,19,224,8,241,9,249,15,258,27,264,53,269,140,280,404,297,704,309,939,319,934,319,704,315,404,303,140,285,52,275,25,269,11,262,4,251,3,240,15,220,39,203,70,188"/>
+<area shape="rect" id="Node000004" href="$dd/da9/NoteCCKPRangeLEDs_8hpp.html" title=" " alt="" coords="26,232,214,260"/>
+<area shape="poly" id="edge3_Node000002_Node000004" title=" " alt="" coords="121,198,122,233,117,231,118,202"/>
+<area shape="poly" id="edge4_Node000004_Node000003" title=" " alt="" coords="229,257,233,257,632,291,939,316,934,316,631,296,233,263,229,262"/>
+<area shape="poly" id="edge6_Node000005_Node000003" title=" " alt="" coords="441,176,371,186,306,201,283,212,270,224,268,239,279,258,291,266,312,274,375,287,460,297,559,305,767,314,939,320,934,320,767,319,558,310,459,302,374,292,310,279,289,271,275,262,262,241,265,222,280,207,304,196,370,181,446,175"/>
+<area shape="rect" id="Node000006" href="$d2/df7/NoteCCKPLED_8hpp.html" title=" " alt="" coords="290,232,430,260"/>
+<area shape="poly" id="edge7_Node000005_Node000006" title=" " alt="" coords="492,190,392,234,390,229,487,192"/>
+<area shape="rect" id="Node000007" href="$db/db4/NoteCCKPLEDBar_8hpp.html" title=" " alt="" coords="454,232,615,260"/>
+<area shape="poly" id="edge9_Node000005_Node000007" title=" " alt="" coords="536,198,537,233,532,230,533,202"/>
+<area shape="rect" id="Node000008" href="$dd/d26/NoteCCKPLEDPWM_8hpp.html" title=" " alt="" coords="640,232,813,260"/>
+<area shape="poly" id="edge11_Node000005_Node000008" title=" " alt="" coords="583,188,695,232,690,232,582,193"/>
+<area shape="poly" id="edge8_Node000006_Node000003" title=" " alt="" coords="445,258,722,290,939,314,934,314,721,295,445,263"/>
+<area shape="poly" id="edge10_Node000007_Node000003" title=" " alt="" coords="630,260,939,310,934,310,630,265"/>
+<area shape="poly" id="edge12_Node000008_Node000003" title=" " alt="" coords="791,262,958,308,953,307,790,267"/>
+<area shape="poly" id="edge14_Node000009_Node000003" title=" " alt="" coords="852,122,852,154,857,183,880,224,913,259,948,286,981,308,976,307,945,290,909,263,876,227,852,185,846,154,849,126"/>
+<area shape="poly" id="edge16_Node000010_Node000003" title=" " alt="" coords="948,194,929,227,925,243,929,259,951,286,980,308,975,307,947,290,924,261,920,243,924,225,943,197"/>
+<area shape="rect" id="Node000011" href="$d3/dce/SelectorLEDs_8hpp.html" title=" " alt="" coords="938,232,1072,260"/>
+<area shape="poly" id="edge17_Node000010_Node000011" title=" " alt="" coords="984,196,1001,233,996,231,981,201"/>
+<area shape="poly" id="edge18_Node000011_Node000003" title=" " alt="" coords="1007,274,1007,309,1003,306,1003,278"/>
+<area shape="poly" id="edge22_Node000012_Node000003" title=" " alt="" coords="1154,121,1137,158,1115,212,1104,235,1086,262,1058,289,1028,310,1026,305,1054,285,1082,258,1100,232,1110,210,1132,156,1150,124"/>
+<area shape="rect" id="Node000013" href="$de/d83/AssignmentDisplay_8hpp.html" title=" " alt="" coords="1146,157,1320,184"/>
+<area shape="poly" id="edge20_Node000012_Node000013" title=" " alt="" coords="1189,118,1224,157,1219,155,1188,123"/>
+<area shape="rect" id="Node000014" href="$d9/dc9/TimeDisplay_8hpp.html" title=" " alt="" coords="1344,157,1474,184"/>
+<area shape="poly" id="edge23_Node000012_Node000014" title=" " alt="" coords="1225,111,1368,156,1363,156,1224,116"/>
+<area shape="poly" id="edge21_Node000013_Node000003" title=" " alt="" coords="1211,194,1173,229,1129,262,1082,289,1037,310,1036,305,1079,284,1126,258,1170,225,1206,196"/>
+<area shape="poly" id="edge24_Node000014_Node000003" title=" " alt="" coords="1358,189,1237,235,1166,262,1041,310,1040,305,1164,258,1235,230,1353,190"/>
+<area shape="rect" id="Node000015" href="$d2/d35/TimeDisplayDisplay_8hpp.html" title=" " alt="" coords="1248,232,1426,260"/>
+<area shape="poly" id="edge25_Node000014_Node000015" title=" " alt="" coords="1388,195,1351,234,1349,230,1383,197"/>
+<area shape="poly" id="edge26_Node000015_Node000003" title=" " alt="" coords="1265,264,1065,310,1065,305,1260,264"/>
+<area shape="poly" id="edge28_Node000016_Node000003" title=" " alt="" coords="1532,194,1491,232,1440,262,1392,280,1343,294,1244,312,1151,322,1074,324,1074,319,1151,316,1243,307,1342,289,1391,275,1437,258,1488,227,1527,196"/>
+<area shape="rect" id="Node000017" href="$dc/d48/VPotRingLEDs_8hpp.html" title=" " alt="" coords="1502,232,1642,260"/>
+<area shape="poly" id="edge29_Node000016_Node000017" title=" " alt="" coords="1561,197,1570,233,1566,230,1558,202"/>
+<area shape="poly" id="edge30_Node000017_Node000003" title=" " alt="" coords="1489,259,1483,263,1074,315,1074,309,1482,257,1483,260"/>
+<area shape="poly" id="edge32_Node000018_Node000003" title=" " alt="" coords="1682,198,1676,233,1668,249,1656,262,1624,275,1568,286,1407,304,1225,315,1074,321,1074,316,1225,310,1407,298,1567,281,1623,270,1653,258,1663,246,1670,231,1678,201"/>
+<area shape="rect" id="Node000019" href="$de/d3d/VULEDs_8hpp.html" title=" " alt="" coords="1718,232,1818,260"/>
+<area shape="poly" id="edge33_Node000018_Node000019" title=" " alt="" coords="1708,192,1755,233,1750,231,1706,197"/>
+<area shape="poly" id="edge34_Node000019_Node000003" title=" " alt="" coords="1705,259,1699,263,1523,283,1348,300,1074,319,1074,314,1347,294,1522,278,1698,257,1700,260"/>
+</map>

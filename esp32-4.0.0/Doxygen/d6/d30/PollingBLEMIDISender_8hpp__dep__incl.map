@@ -1,0 +1,7 @@
+<map id="PollingBLEMIDISender.hpp" name="PollingBLEMIDISender.hpp">
+<area shape="rect" id="Node000001" title=" " alt="" coords="114,5,305,33"/>
+<area shape="rect" id="Node000002" href="$d0/d3e/ArduinoBLEBackend_8hpp.html" title=" " alt="" coords="5,81,184,109"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="179,41,116,83,114,78,173,42"/>
+<area shape="rect" id="Node000003" href="$d7/d71/BTstackBackgroundBackend_8hpp.html" title=" " alt="" coords="208,81,440,109"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="243,39,306,81,301,81,242,44"/>
+</map>

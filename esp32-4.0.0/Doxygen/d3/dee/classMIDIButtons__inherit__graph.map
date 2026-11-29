@@ -1,0 +1,9 @@
+<map id="MIDIButtons&lt; Sender, NumButtons &gt;" name="MIDIButtons&lt; Sender, NumButtons &gt;">
+<area shape="rect" id="Node000001" title="An abstract class for momentary push buttons that send MIDI events." alt="" coords="5,713,226,1048"/>
+<area shape="rect" id="Node000002" href="$d1/d55/classAH_1_1Updatable.html" title="A super class for object that have to be updated regularly." alt="" coords="46,526,185,665"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="116,677,118,714,113,713,115,683"/>
+<area shape="rect" id="Node000003" href="$d8/d1a/classAH_1_1UpdatableCRTP.html" title=" " alt="" coords="20,210,212,478"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="116,490,118,526,113,526,116,495"/>
+<area shape="rect" id="Node000004" href="$d4/d23/classDoublyLinkable.html" title=" " alt="" coords="20,5,212,162"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="116,174,118,210,113,210,116,179"/>
+</map>

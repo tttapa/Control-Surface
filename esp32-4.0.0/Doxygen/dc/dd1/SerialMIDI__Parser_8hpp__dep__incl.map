@@ -1,0 +1,34 @@
+<map id="SerialMIDI_Parser.hpp" name="SerialMIDI_Parser.hpp">
+<area shape="rect" id="Node000001" title=" " alt="" coords="1164,5,1326,33"/>
+<area shape="rect" id="Node000002" href="$dc/d8a/BufferedBLEMIDIParser_8hpp.html" title=" " alt="" coords="332,81,529,109"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="1147,32,530,87,529,82,1150,27"/>
+<area shape="rect" id="Node000008" href="$db/d55/DebugMIDI__Interface_8hpp.html" title=" " alt="" coords="1048,81,1234,109"/>
+<area shape="poly" id="edge7_Node000001_Node000008" title=" " alt="" coords="1217,41,1161,83,1159,78,1212,43"/>
+<area shape="rect" id="Node000013" href="$d1/d23/SerialMIDI__Interface_8hpp.html" title=" " alt="" coords="1258,81,1440,109"/>
+<area shape="poly" id="edge12_Node000001_Node000013" title=" " alt="" coords="1277,39,1333,81,1328,80,1275,45"/>
+<area shape="rect" id="Node000016" href="$d1/d49/SerialMIDI__Parser_8cpp.html" title=" " alt="" coords="1464,81,1626,109"/>
+<area shape="poly" id="edge16_Node000001_Node000016" title=" " alt="" coords="1314,35,1494,80,1488,80,1314,40"/>
+<area shape="rect" id="Node000003" href="$d0/d3e/ArduinoBLEBackend_8hpp.html" title=" " alt="" coords="5,165,184,193"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="361,115,149,167,148,162,363,110"/>
+<area shape="rect" id="Node000004" href="$d7/d71/BTstackBackgroundBackend_8hpp.html" title=" " alt="" coords="208,165,440,193"/>
+<area shape="poly" id="edge3_Node000002_Node000004" title=" " alt="" coords="404,117,342,167,340,162,399,119"/>
+<area shape="rect" id="Node000005" href="$d8/d26/ESP32Backend_8hpp.html" title=" " alt="" coords="464,165,608,193"/>
+<area shape="poly" id="edge4_Node000002_Node000005" title=" " alt="" coords="460,116,522,165,516,164,458,121"/>
+<area shape="rect" id="Node000006" href="$df/daf/ESP32BluedroidBackend_8hpp.html" title=" " alt="" coords="319,249,526,277"/>
+<area shape="poly" id="edge5_Node000005_Node000006" title=" " alt="" coords="508,201,442,251,440,246,503,203"/>
+<area shape="rect" id="Node000007" href="$d7/da6/ESP32NimBLEBackend_8hpp.html" title=" " alt="" coords="550,249,746,277"/>
+<area shape="poly" id="edge6_Node000005_Node000007" title=" " alt="" coords="567,200,632,249,627,248,565,205"/>
+<area shape="rect" id="Node000009" href="$db/dbf/Control__Surface_8h.html" title="The main header file that includes all Control&#45;Surface header files." alt="" coords="1270,165,1407,193"/>
+<area shape="poly" id="edge8_Node000008_Node000009" title=" " alt="" coords="1187,112,1310,165,1304,164,1186,118"/>
+<area shape="rect" id="Node000010" href="$d9/d38/Control__Surface__Class_8cpp.html" title=" " alt="" coords="632,165,826,193"/>
+<area shape="poly" id="edge9_Node000008_Node000010" title=" " alt="" coords="1063,112,796,167,795,162,1057,113"/>
+<area shape="rect" id="Node000011" href="$d1/d40/DebugMIDI__Interface_8cpp.html" title=" " alt="" coords="850,165,1035,193"/>
+<area shape="poly" id="edge10_Node000008_Node000011" title=" " alt="" coords="1098,114,975,167,974,162,1093,116"/>
+<area shape="rect" id="Node000012" href="$de/d83/SoftwareSerialDebugMIDI__Interface_8hpp.html" title=" " alt="" coords="1060,157,1247,201"/>
+<area shape="poly" id="edge11_Node000008_Node000012" title=" " alt="" coords="1147,122,1152,158,1148,154,1144,126"/>
+<area shape="poly" id="edge13_Node000013_Node000009" title=" " alt="" coords="1347,122,1342,167,1338,163,1344,126"/>
+<area shape="rect" id="Node000014" href="$d5/db6/SerialMIDI__Interface_8cpp.html" title=" " alt="" coords="1431,165,1611,193"/>
+<area shape="poly" id="edge14_Node000013_Node000014" title=" " alt="" coords="1391,113,1496,165,1491,164,1390,118"/>
+<area shape="rect" id="Node000015" href="$d3/df2/SoftwareSerialMIDI__Interface_8hpp.html" title=" " alt="" coords="1635,157,1780,201"/>
+<area shape="poly" id="edge15_Node000013_Node000015" title=" " alt="" coords="1426,110,1624,154,1637,159,1632,159,1623,159,1426,115"/>
+</map>

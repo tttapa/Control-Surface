@@ -1,0 +1,23 @@
+<map id="TimeDisplay" name="TimeDisplay">
+<area shape="rect" id="Node000001" title="Class that receives and stores the text of the Mackie Control Universal 7&#45;segment time display." alt="" coords="446,2943,564,3104"/>
+<area shape="rect" id="Node000002" href="$d5/d54/classMCU_1_1SevenSegmentDisplay.html" title=" " alt="" coords="413,1933,597,2893"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="507,2906,507,2944,503,2942,503,2911"/>
+<area shape="rect" id="Node000003" href="$d5/dae/classMatchingMIDIInputElement.html" title=" " alt="" coords="195,1419,447,1860"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="377,1872,416,2026,410,2026,376,1877"/>
+<area shape="rect" id="Node000004" href="$d9/db1/classMIDIInputElement.html" title="A class for objects that listen for incoming MIDI events." alt="" coords="115,1072,303,1346"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="248,1357,266,1419,261,1419,248,1363"/>
+<area shape="rect" id="Node000005" href="$d8/d1a/classAH_1_1UpdatableCRTP.html" title=" " alt="" coords="115,595,303,840"/>
+<area shape="poly" id="edge4_Node000004_Node000005" title=" " alt="" coords="209,853,212,1073,206,1073,209,858"/>
+<area shape="rect" id="Node000006" href="$d4/d23/classDoublyLinkable.html" title=" " alt="" coords="5,106,194,262"/>
+<area shape="poly" id="edge5_Node000005_Node000006" title=" " alt="" coords="118,274,187,595,181,595,119,279"/>
+<area shape="rect" id="Node000007" href="$dd/d16/classDoublyLinkedList.html" title=" " alt="" coords="218,5,418,363"/>
+<area shape="poly" id="edge6_Node000005_Node000007" title=" " alt="" coords="281,365,240,578,235,577,282,360"/>
+<area shape="rect" id="Node000008" href="$d1/d7a/structTwoByteRangeMIDIMatcher.html" title="Matcher for MIDI messages with 2 data bytes, such as Note On/Off, Control Change, Key Pressure (but n..." alt="" coords="326,1162,542,1256"/>
+<area shape="poly" id="edge7_Node000003_Node000008" title=" " alt="" coords="422,1259,386,1403,381,1402,423,1254"/>
+<area shape="rect" id="Node000009" href="$d7/d0f/classMIDIAddress.html" title="A type&#45;safe utility class for saving a MIDI address consisting of a 7&#45;bit address,..." alt="" coords="345,436,524,999"/>
+<area shape="poly" id="edge8_Node000008_Node000009" title=" " alt="" coords="435,997,437,1145,432,1144,434,1002"/>
+<area shape="rect" id="Node000010" title=" " alt="" coords="471,1603,539,1676"/>
+<area shape="poly" id="edge9_Node000002_Node000010" title=" " alt="" coords="506,1688,508,1933,502,1933,504,1693"/>
+<area shape="rect" id="Node000011" href="$d0/d32/structAH_1_1Array.html" title=" " alt="" coords="564,1480,729,1798"/>
+<area shape="poly" id="edge10_Node000002_Node000011" title=" " alt="" coords="618,1796,598,1917,593,1915,617,1801"/>
+</map>

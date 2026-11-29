@@ -1,0 +1,23 @@
+<map id="ExtendedIOElement" name="ExtendedIOElement">
+<area shape="rect" id="Node000001" title="An abstract base class for Extended Input/Output elements." alt="" coords="272,509,478,1229"/>
+<area shape="rect" id="Node000004" href="$d6/d57/classAH_1_1StaticSizeExtendedIOElement.html" title=" " alt="" coords="5,1277,235,2103"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="268,1215,251,1277,238,1319,233,1318,246,1276,269,1210"/>
+<area shape="rect" id="Node000006" href="$d6/d57/classAH_1_1StaticSizeExtendedIOElement.html" title=" " alt="" coords="260,1277,490,2103"/>
+<area shape="poly" id="edge5_Node000001_Node000006" title=" " alt="" coords="375,1241,378,1277,372,1277,375,1246"/>
+<area shape="rect" id="Node000008" href="$d6/d57/classAH_1_1StaticSizeExtendedIOElement.html" title="A class for ExtendedIOElements with a fixed size." alt="" coords="514,1631,758,1748"/>
+<area shape="poly" id="edge7_Node000001_Node000008" title=" " alt="" coords="482,1202,621,1631,616,1632,481,1208"/>
+<area shape="rect" id="Node000002" href="$d8/d1a/classAH_1_1UpdatableCRTP.html" title=" " alt="" coords="240,210,510,461"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="375,473,378,509,372,509,375,478"/>
+<area shape="rect" id="Node000003" href="$d4/d23/classDoublyLinkable.html" title=" " alt="" coords="282,5,468,162"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="375,174,378,210,372,210,375,179"/>
+<area shape="rect" id="Node000005" href="$de/de9/classAH_1_1MAX7219.html" title="A class for LED outputs using the MAX7219 LED display driver." alt="" coords="16,2232,225,2678"/>
+<area shape="poly" id="edge4_Node000004_Node000005" title=" " alt="" coords="121,2115,123,2232,118,2232,120,2120"/>
+<area shape="rect" id="Node000007" href="$d5/dd2/classAH_1_1MCP23017.html" title="Class for MCP23017 I²C I/O expanders." alt="" coords="275,2151,475,2759"/>
+<area shape="poly" id="edge6_Node000006_Node000007" title=" " alt="" coords="376,2115,378,2152,372,2151,374,2121"/>
+<area shape="rect" id="Node000009" href="$dc/d0e/classAH_1_1ShiftRegisterOutBase.html" title="A class for serial&#45;in/parallel&#45;out shift registers, like the 74HC595." alt="" coords="542,2196,731,2715"/>
+<area shape="poly" id="edge8_Node000008_Node000009" title=" " alt="" coords="638,1761,639,2196,634,2195,635,1765"/>
+<area shape="rect" id="Node000010" href="$d5/d09/classAH_1_1SPIShiftRegisterOut.html" title="A class for serial&#45;in/parallel&#45;out shift registers, like the 74HC595 that are connected to the SPI bu..." alt="" coords="436,2807,624,2964"/>
+<area shape="poly" id="edge9_Node000009_Node000010" title=" " alt="" coords="570,2728,551,2809,547,2806,566,2731"/>
+<area shape="rect" id="Node000011" href="$d0/dca/classAH_1_1ShiftRegisterOut.html" title="A class for serial&#45;in/parallel&#45;out shift registers, like the 74HC595." alt="" coords="648,2816,836,2955"/>
+<area shape="poly" id="edge10_Node000009_Node000011" title=" " alt="" coords="705,2727,727,2817,723,2815,702,2731"/>
+</map>

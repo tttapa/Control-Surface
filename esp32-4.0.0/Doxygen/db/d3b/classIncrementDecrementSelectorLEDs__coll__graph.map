@@ -1,0 +1,29 @@
+<map id="IncrementDecrementSelectorLEDs&lt; N &gt;" name="IncrementDecrementSelectorLEDs&lt; N &gt;">
+<area shape="rect" id="Node000001" title="Selector with two buttons (one to increment, one to decrement). &#160;&#160;&#160;This version displays the setting ..." alt="" coords="394,1966,612,2072"/>
+<area shape="rect" id="Node000002" href="$d3/d78/classGenericIncrementDecrementSelector.html" title=" " alt="" coords="357,1341,650,1916"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="505,1929,505,1967,501,1964,501,1933"/>
+<area shape="rect" id="Node000003" href="$d0/d04/classGenericSelector.html" title=" " alt="" coords="96,760,252,1268"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="258,1252,267,1267,311,1347,360,1426,354,1426,306,1349,262,1269,258,1257"/>
+<area shape="rect" id="Node000004" href="$dc/d77/classSelectorBase.html" title="Base class for all Selectors exposing the get method, so it can be used by display elements etc,..." alt="" coords="145,447,267,542"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="202,554,192,761,187,760,202,559"/>
+<area shape="rect" id="Node000005" href="$d1/d55/classAH_1_1Updatable.html" title="A super class for object that have to be updated regularly." alt="" coords="5,424,121,564"/>
+<area shape="poly" id="edge4_Node000003_Node000005" title=" " alt="" coords="81,576,122,759,117,760,81,581"/>
+<area shape="rect" id="Node000006" href="$d8/d1a/classAH_1_1UpdatableCRTP.html" title=" " alt="" coords="255,5,448,251"/>
+<area shape="poly" id="edge5_Node000005_Node000006" title=" " alt="" coords="242,211,187,264,135,326,106,375,86,425,81,424,102,372,130,322,183,260,245,206"/>
+<area shape="rect" id="Node000008" href="$d1/d55/classAH_1_1Updatable.html" title=" " alt="" coords="342,358,565,631"/>
+<area shape="poly" id="edge8_Node000008_Node000006" title=" " alt="" coords="390,263,418,358,413,358,390,268"/>
+<area shape="rect" id="Node000007" href="$d4/d23/classDoublyLinkable.html" title=" " alt="" coords="276,947,469,1081"/>
+<area shape="poly" id="edge6_Node000006_Node000007" title=" " alt="" coords="357,932,340,807,327,665,321,494,327,324,335,253,336,248,332,324,326,494,332,664,346,806,363,932"/>
+<area shape="poly" id="edge7_Node000007_Node000008" title=" " alt="" coords="424,628,415,689,396,816,383,931,378,930,391,815,410,688,422,633"/>
+<area shape="rect" id="Node000009" href="$dd/d16/classDoublyLinkedList.html" title=" " alt="" coords="493,846,697,1181"/>
+<area shape="poly" id="edge10_Node000009_Node000008" title=" " alt="" coords="491,628,548,830,543,830,490,633"/>
+<area shape="poly" id="edge9_Node000006_Node000009" title=" " alt="" coords="624,846,636,727,636,593,629,524,617,455,599,389,574,325,552,288,524,254,492,224,462,197,460,192,496,220,528,250,556,285,579,323,604,387,623,454,635,523,641,593,641,727,629,847"/>
+<area shape="rect" id="Node000010" href="$df/dc6/classAH_1_1IncrementDecrementButtons.html" title="A class for buttons that increment and decrement some counter or setting." alt="" coords="721,900,946,1128"/>
+<area shape="poly" id="edge11_Node000002_Node000010" title=" " alt="" coords="781,1126,711,1269,660,1362,656,1359,706,1267,778,1130"/>
+<area shape="rect" id="Node000011" href="$de/d0d/classAH_1_1Button.html" title="A class for reading and debouncing buttons and switches." alt="" coords="747,324,921,664"/>
+<area shape="poly" id="edge12_Node000010_Node000011" title=" " alt="" coords="835,662,836,883,831,882,833,667"/>
+<area shape="rect" id="Node000012" href="$d7/de2/structAH_1_1ExtIO_1_1pin__t.html" title="Type for storing pin numbers of Extended Input/Output elements." alt="" coords="702,14,816,242"/>
+<area shape="poly" id="edge13_Node000011_Node000012" title=" " alt="" coords="783,240,798,308,793,307,782,245"/>
+<area shape="rect" id="Node000013" href="$dc/db4/structAH_1_1Button_1_1InternalState.html" title=" " alt="" coords="840,47,977,209"/>
+<area shape="poly" id="edge14_Node000011_Node000013" title=" " alt="" coords="893,206,875,308,869,306,891,211"/>
+</map>

@@ -1,0 +1,10 @@
+<map id="MIDIButtonMatrix.hpp" name="MIDIButtonMatrix.hpp">
+<area shape="rect" id="Node000001" title=" " alt="" coords="90,5,254,33"/>
+<area shape="rect" id="Node000002" href="$d5/d9b/CCButtonMatrix_8hpp.html" title=" " alt="" coords="5,81,158,109"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="142,45,99,83,96,79,146,41"/>
+<area shape="rect" id="Node000004" href="$d2/da8/NoteButtonMatrix_8hpp.html" title=" " alt="" coords="182,81,347,109"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="201,40,251,80,245,81,200,45"/>
+<area shape="rect" id="Node000003" href="$db/dbf/Control__Surface_8h.html" title="The main header file that includes all Control&#45;Surface header files." alt="" coords="104,157,240,184"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="111,116,159,156,153,157,109,121"/>
+<area shape="poly" id="edge4_Node000004_Node000003" title=" " alt="" coords="239,118,190,159,187,154,234,119"/>
+</map>

@@ -1,0 +1,27 @@
+<map id="Arduino_mbed_USBDeviceMIDIBackend" name="Arduino_mbed_USBDeviceMIDIBackend">
+<area shape="rect" id="Node000001" title=" " alt="" coords="74,2133,342,2272"/>
+<area shape="rect" id="Node000002" href="$d1/dd4/classPluggableUSBMIDI.html" title=" " alt="" coords="103,1278,313,2060"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="210,2057,211,2117,206,2115,207,2062"/>
+<area shape="rect" id="Node000003" title=" " alt="" coords="5,880,155,952"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="89,964,144,1278,139,1278,89,970"/>
+<area shape="rect" id="Node000004" href="$d5/d1c/structBulkRX.html" title=" " alt="" coords="235,748,432,1084"/>
+<area shape="poly" id="edge3_Node000002_Node000004" title=" " alt="" coords="304,1096,276,1279,271,1278,303,1101"/>
+<area shape="rect" id="Node000005" href="$d2/da9/structBulkRX_1_1Reading.html" title="State for reading incoming USB data." alt="" coords="287,436,390,530"/>
+<area shape="poly" id="edge4_Node000004_Node000005" title=" " alt="" coords="339,527,338,732,333,731,338,533"/>
+<area shape="rect" id="Node000006" href="$de/dc6/structBulkRX_1_1Reading_1_1Buffer.html" title=" " alt="" coords="306,92,371,209"/>
+<area shape="poly" id="edge5_Node000005_Node000006" title=" " alt="" coords="339,206,341,419,336,418,339,212"/>
+<area shape="rect" id="Node000007" href="$de/df5/classinterrupt__atomic.html" title=" " alt="" coords="396,14,608,287"/>
+<area shape="poly" id="edge6_Node000005_Node000007" title=" " alt="" coords="465,289,443,352,410,413,403,424,398,421,406,410,438,350,466,284"/>
+<area shape="rect" id="Node000010" href="$d4/d25/structBulkTX_1_1Writing.html" title="State for writing outgoing USB&#45;MIDI data." alt="" coords="567,447,670,519"/>
+<area shape="poly" id="edge12_Node000010_Node000007" title=" " alt="" coords="531,284,553,349,577,411,588,432,582,433,572,413,548,351,531,290"/>
+<area shape="rect" id="Node000008" href="$de/df5/classinterrupt__atomic.html" title=" " alt="" coords="70,14,282,287"/>
+<area shape="poly" id="edge13_Node000002_Node000008" title=" " alt="" coords="181,285,202,1261,197,1261,177,289"/>
+<area shape="poly" id="edge7_Node000005_Node000008" title=" " alt="" coords="209,284,236,350,268,410,279,426,274,427,263,413,231,352,209,290"/>
+<area shape="rect" id="Node000009" href="$dc/d2d/structBulkTX.html" title=" " alt="" coords="507,603,704,1229"/>
+<area shape="poly" id="edge8_Node000002_Node000009" title=" " alt="" coords="499,1124,447,1230,315,1475,311,1473,442,1227,501,1119"/>
+<area shape="poly" id="edge9_Node000009_Node000010" title=" " alt="" coords="618,516,618,587,613,586,617,521"/>
+<area shape="rect" id="Node000011" href="$d1/db2/structBulkTX_1_1Writing_1_1Buffer.html" title=" " alt="" coords="632,103,697,198"/>
+<area shape="poly" id="edge10_Node000010_Node000011" title=" " alt="" coords="659,195,632,412,629,431,624,429,627,411,658,200"/>
+<area shape="rect" id="Node000012" href="$de/df5/classinterrupt__atomic.html" title=" " alt="" coords="721,5,933,296"/>
+<area shape="poly" id="edge11_Node000010_Node000012" title=" " alt="" coords="777,298,750,357,713,413,686,440,681,438,709,410,746,354,779,293"/>
+</map>

@@ -1,0 +1,13 @@
+<map id="CCButtonMatrix&lt; NumRows, NumCols &gt;" name="CCButtonMatrix&lt; NumRows, NumCols &gt;">
+<area shape="rect" id="Node000001" title="A class of MIDIOutputElements that read the input from a matrix of momentary push buttons or switches..." alt="" coords="109,1817,308,1906"/>
+<area shape="rect" id="Node000002" href="$d0/d54/classMIDIButtonMatrix.html" title=" " alt="" coords="94,1010,323,1769"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="210,1782,211,1818,206,1816,207,1786"/>
+<area shape="rect" id="Node000003" href="$d1/d55/classAH_1_1Updatable.html" title="A super class for object that have to be updated regularly." alt="" coords="32,674,171,813"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="116,826,148,1010,143,1010,115,831"/>
+<area shape="rect" id="Node000004" href="$d8/d1a/classAH_1_1UpdatableCRTP.html" title=" " alt="" coords="5,210,198,478"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="102,490,104,674,99,674,102,495"/>
+<area shape="rect" id="Node000005" href="$d4/d23/classDoublyLinkable.html" title=" " alt="" coords="5,5,198,162"/>
+<area shape="poly" id="edge4_Node000004_Node000005" title=" " alt="" coords="102,174,104,210,99,210,102,179"/>
+<area shape="rect" id="Node000006" href="$dd/d29/classAH_1_1ButtonMatrix.html" title=" " alt="" coords="195,526,435,962"/>
+<area shape="poly" id="edge5_Node000002_Node000006" title=" " alt="" coords="277,974,274,1011,268,1009,276,979"/>
+</map>

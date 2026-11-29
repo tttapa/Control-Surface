@@ -1,0 +1,15 @@
+<map id="BankableMatchingMIDIInputElement&lt; Type, Matcher &gt;" name="BankableMatchingMIDIInputElement&lt; Type, Matcher &gt;">
+<area shape="rect" id="Node000001" title="Similar to MatchingMIDIInputElement, but for Bankable MIDI Input Elements." alt="" coords="115,1029,336,1197"/>
+<area shape="rect" id="Node000002" href="$d5/dae/classMatchingMIDIInputElement.html" title="The MIDIInputElement base class is very general: you give it a MIDI message, and it calls the updateW..." alt="" coords="5,847,219,981"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="158,991,181,1029,175,1029,157,996"/>
+<area shape="rect" id="Node000003" href="$d9/db1/classMIDIInputElement.html" title="A class for objects that listen for incoming MIDI events." alt="" coords="18,526,206,799"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="113,811,115,848,110,847,112,816"/>
+<area shape="rect" id="Node000004" href="$d8/d1a/classAH_1_1UpdatableCRTP.html" title=" " alt="" coords="18,210,207,478"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="113,490,115,526,110,526,112,495"/>
+<area shape="rect" id="Node000005" href="$d4/d23/classDoublyLinkable.html" title=" " alt="" coords="18,5,207,162"/>
+<area shape="poly" id="edge4_Node000004_Node000005" title=" " alt="" coords="112,174,115,210,110,210,112,179"/>
+<area shape="rect" id="Node000006" href="$d2/dbf/classBankSettingChangeCallback.html" title="Callback class for Bankable objects that need to be notified when the active setting of their Bank ch..." alt="" coords="243,878,438,950"/>
+<area shape="poly" id="edge5_Node000001_Node000006" title=" " alt="" coords="314,961,276,1031,272,1028,310,965"/>
+<area shape="rect" id="Node000007" href="$d4/d23/classDoublyLinkable.html" title=" " alt="" coords="238,584,443,740"/>
+<area shape="poly" id="edge6_Node000006_Node000007" title=" " alt="" coords="342,753,343,879,338,877,339,758"/>
+</map>

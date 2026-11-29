@@ -1,0 +1,11 @@
+<map id="CCIncrementDecrementButtons" name="CCIncrementDecrementButtons">
+<area shape="rect" id="Node000001" title="A class of MIDIOutputElements that read the input of two momentary push buttons to increment or decre..." alt="" coords="26,1386,269,1459"/>
+<area shape="rect" id="Node000002" href="$dc/dc2/classMIDIIncrementDecrementButtons.html" title=" " alt="" coords="5,713,290,1338"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="149,1351,150,1388,145,1385,146,1355"/>
+<area shape="rect" id="Node000003" href="$d1/d55/classAH_1_1Updatable.html" title="A super class for object that have to be updated regularly." alt="" coords="78,526,217,665"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="148,678,150,714,145,713,147,683"/>
+<area shape="rect" id="Node000004" href="$d8/d1a/classAH_1_1UpdatableCRTP.html" title=" " alt="" coords="51,210,244,478"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="148,490,150,526,145,526,147,495"/>
+<area shape="rect" id="Node000005" href="$d4/d23/classDoublyLinkable.html" title=" " alt="" coords="51,5,244,162"/>
+<area shape="poly" id="edge4_Node000004_Node000005" title=" " alt="" coords="148,174,150,210,145,210,148,179"/>
+</map>

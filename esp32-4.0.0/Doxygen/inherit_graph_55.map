@@ -1,0 +1,633 @@
+<map id="Graphical Class Hierarchy" name="Graphical Class Hierarchy">
+<area shape="rect" id="Node000000" href="$dd/d29/classAH_1_1ButtonMatrix.html" title=" " alt="" coords="547,5,798,84"/>
+<area shape="rect" id="Node000001" href="$d3/d65/classBankable_1_1MIDIButtonMatrix.html" title="MIDIButtonMatrix." alt="" coords="922,48,1162,92"/>
+<area shape="poly" id="edge16_Node000000_Node000001" title=" " alt="" coords="812,52,923,60,919,63,815,56"/>
+<area shape="rect" id="Node000256" href="$dd/d29/classAH_1_1ButtonMatrix.html" title=" " alt="" coords="547,108,798,187"/>
+<area shape="rect" id="Node000254" href="$d0/d54/classMIDIButtonMatrix.html" title=" " alt="" coords="922,154,1162,199"/>
+<area shape="poly" id="edge17_Node000256_Node000254" title=" " alt="" coords="812,156,923,165,919,169,815,161"/>
+<area shape="rect" id="Node000255" href="$d3/d2a/classCCButtonMatrix.html" title="A class of MIDIOutputElements that read the input from a matrix of momentary push buttons or switches..." alt="" coords="1297,154,1506,199"/>
+<area shape="poly" id="edge18_Node000254_Node000255" title=" " alt="" coords="1176,175,1299,175,1295,178,1179,179"/>
+<area shape="rect" id="Node000259" href="$dd/d29/classAH_1_1ButtonMatrix.html" title=" " alt="" coords="547,211,798,289"/>
+<area shape="rect" id="Node000257" href="$d0/d54/classMIDIButtonMatrix.html" title=" " alt="" coords="915,240,1169,284"/>
+<area shape="poly" id="edge19_Node000259_Node000257" title=" " alt="" coords="812,253,917,256,913,260,816,257"/>
+<area shape="rect" id="Node000258" href="$d2/daf/classNoteButtonMatrix.html" title="A class of MIDIOutputElements that read the input from a matrix of momentary push buttons or switches..." alt="" coords="1291,240,1513,284"/>
+<area shape="poly" id="edge20_Node000257_Node000258" title=" " alt="" coords="1183,260,1293,260,1289,264,1186,264"/>
+<area shape="rect" id="Node000038" href="$dd/d29/classAH_1_1ButtonMatrix.html" title=" " alt="" coords="545,313,800,408"/>
+<area shape="rect" id="Node000036" href="$d3/d65/classBankable_1_1MIDIButtonMatrix.html" title=" " alt="" coords="916,325,1168,404"/>
+<area shape="poly" id="edge21_Node000038_Node000036" title=" " alt="" coords="814,360,917,362,913,365,817,364"/>
+<area shape="rect" id="Node000037" href="$d7/d2b/classBankable_1_1ManyAddresses_1_1CCButtonMatrix.html" title="A class of MIDIOutputElements that read the input from a matrix of momentary push buttons or switches..." alt="" coords="1295,342,1509,387"/>
+<area shape="poly" id="edge22_Node000036_Node000037" title=" " alt="" coords="1182,363,1296,363,1292,366,1186,367"/>
+<area shape="rect" id="Node000041" href="$dd/d29/classAH_1_1ButtonMatrix.html" title=" " alt="" coords="545,433,800,528"/>
+<area shape="rect" id="Node000039" href="$d3/d65/classBankable_1_1MIDIButtonMatrix.html" title=" " alt="" coords="916,436,1168,515"/>
+<area shape="poly" id="edge23_Node000041_Node000039" title=" " alt="" coords="814,477,917,475,913,479,817,481"/>
+<area shape="rect" id="Node000040" href="$d3/d39/classBankable_1_1ManyAddresses_1_1NoteButtonMatrix.html" title="A class of MIDIOutputElements that read the input from a matrix of momentary push buttons or switches..." alt="" coords="1288,453,1516,498"/>
+<area shape="poly" id="edge24_Node000039_Node000040" title=" " alt="" coords="1182,473,1290,474,1286,477,1186,477"/>
+<area shape="rect" id="Node000035" href="$dd/d29/classAH_1_1ButtonMatrix.html" title=" " alt="" coords="508,552,837,631"/>
+<area shape="rect" id="Node000033" href="$d3/d65/classBankable_1_1MIDIButtonMatrix.html" title=" " alt="" coords="928,539,1156,617"/>
+<area shape="poly" id="edge25_Node000035_Node000033" title=" " alt="" coords="851,583,929,580,925,584,854,587"/>
+<area shape="rect" id="Node000034" href="$db/d2b/classBankable_1_1CCButtonMatrix.html" title="A class of MIDIOutputElements that read the input from a matrix of momentary push buttons or switches..." alt="" coords="1297,556,1506,600"/>
+<area shape="poly" id="edge26_Node000033_Node000034" title=" " alt="" coords="1170,576,1299,576,1295,580,1173,580"/>
+<area shape="rect" id="Node000044" href="$dd/d29/classAH_1_1ButtonMatrix.html" title=" " alt="" coords="522,654,823,750"/>
+<area shape="rect" id="Node000042" href="$d3/d65/classBankable_1_1MIDIButtonMatrix.html" title=" " alt="" coords="921,641,1163,720"/>
+<area shape="poly" id="edge27_Node000044_Node000042" title=" " alt="" coords="836,691,923,686,919,689,840,694"/>
+<area shape="rect" id="Node000043" href="$d2/d2b/classBankable_1_1NoteButtonMatrix.html" title="A class of MIDIOutputElements that read the input from a matrix of momentary push buttons or switches..." alt="" coords="1291,658,1513,703"/>
+<area shape="poly" id="edge28_Node000042_Node000043" title=" " alt="" coords="1177,679,1293,679,1289,682,1180,683"/>
+<area shape="rect" id="Node000288" href="$dd/d29/classAH_1_1ButtonMatrix.html" title=" " alt="" coords="545,774,800,836"/>
+<area shape="rect" id="Node000287" href="$d0/d54/classMIDIButtonMatrix.html" title="MIDIButtonMatrix." alt="" coords="942,744,1142,788"/>
+<area shape="poly" id="edge29_Node000288_Node000287" title=" " alt="" coords="814,788,944,775,940,778,817,792"/>
+<area shape="rect" id="Node000196" href="$d4/d23/classDoublyLinkable.html" title=" " alt="" coords="565,6616,780,6660"/>
+<area shape="rect" id="Node000119" href="$d2/dbf/classBankSettingChangeCallback.html" title="Callback class for Bankable objects that need to be notified when the active setting of their Bank ch..." alt="" coords="939,6624,1145,6652"/>
+<area shape="poly" id="edge30_Node000196_Node000119" title=" " alt="" coords="794,6636,941,6636,937,6640,797,6640"/>
+<area shape="rect" id="Node000120" href="$d9/dc0/classBankableMatchingMIDIInputElement.html" title=" " alt="" coords="1298,6375,1506,6437"/>
+<area shape="poly" id="edge31_Node000119_Node000120" title=" " alt="" coords="1158,6625,1179,6614,1197,6601,1211,6583,1219,6565,1220,6526,1222,6487,1230,6466,1245,6447,1269,6429,1299,6417,1295,6421,1272,6434,1249,6451,1234,6469,1227,6488,1226,6527,1224,6566,1216,6586,1201,6605,1182,6619,1162,6628"/>
+<area shape="rect" id="Node000122" href="$d9/dc0/classBankableMatchingMIDIInputElement.html" title=" " alt="" coords="1295,6460,1509,6522"/>
+<area shape="poly" id="edge32_Node000119_Node000122" title=" " alt="" coords="1158,6620,1197,6601,1213,6585,1220,6568,1228,6550,1245,6532,1268,6518,1296,6508,1292,6512,1271,6523,1248,6536,1233,6553,1225,6570,1217,6588,1200,6605,1162,6624"/>
+<area shape="rect" id="Node000123" href="$d9/dc0/classBankableMatchingMIDIInputElement.html" title=" " alt="" coords="1275,6546,1529,6591"/>
+<area shape="poly" id="edge33_Node000119_Node000123" title=" " alt="" coords="1131,6618,1284,6590,1280,6593,1134,6623"/>
+<area shape="rect" id="Node000106" href="$d9/dc0/classBankableMatchingMIDIInputElement.html" title=" " alt="" coords="1277,8400,1527,8462"/>
+<area shape="poly" id="edge34_Node000119_Node000106" title=" " alt="" coords="1159,6646,1182,6658,1201,6675,1211,6693,1220,6718,1233,6786,1240,6877,1243,6986,1238,7244,1226,7532,1214,7820,1209,8079,1212,8188,1218,8278,1231,8346,1239,8370,1249,8387,1262,8400,1279,8413,1273,8413,1258,8404,1245,8390,1234,8372,1226,8347,1213,8279,1206,8188,1204,8079,1209,7820,1221,7532,1233,7244,1237,6986,1235,6877,1228,6787,1215,6719,1207,6695,1197,6678,1179,6662,1160,6651"/>
+<area shape="rect" id="Node000125" href="$d9/dc0/classBankableMatchingMIDIInputElement.html" title=" " alt="" coords="1280,8315,1524,8377"/>
+<area shape="poly" id="edge47_Node000119_Node000125" title=" " alt="" coords="1159,6646,1182,6658,1201,6675,1211,6692,1219,6716,1231,6781,1238,6867,1241,6970,1237,7215,1226,7489,1215,7762,1211,8008,1213,8111,1220,8197,1232,8261,1240,8284,1249,8300,1263,8315,1282,8328,1277,8328,1260,8319,1245,8304,1235,8286,1227,8262,1215,8197,1208,8111,1206,8008,1210,7762,1221,7488,1232,7215,1236,6970,1233,6867,1226,6781,1214,6717,1206,6694,1197,6678,1179,6662,1160,6651"/>
+<area shape="rect" id="Node000180" href="$d9/dc0/classBankableMatchingMIDIInputElement.html" title=" " alt="" coords="1247,6873,1557,6952"/>
+<area shape="poly" id="edge64_Node000119_Node000180" title=" " alt="" coords="1158,6649,1182,6660,1201,6675,1218,6698,1226,6722,1228,6745,1226,6769,1226,6815,1233,6837,1249,6860,1261,6872,1256,6873,1245,6864,1228,6840,1220,6816,1221,6768,1222,6745,1221,6723,1213,6701,1197,6679,1179,6665,1160,6654"/>
+<area shape="rect" id="Node000186" href="$d9/dc0/classBankableMatchingMIDIInputElement.html" title=" " alt="" coords="1264,8487,1540,8565"/>
+<area shape="poly" id="edge66_Node000119_Node000186" title=" " alt="" coords="1159,6646,1182,6658,1201,6675,1212,6694,1221,6720,1234,6792,1242,6886,1245,7001,1240,7271,1228,7574,1215,7876,1209,8147,1212,8262,1218,8357,1231,8428,1239,8454,1249,8472,1266,8492,1261,8491,1245,8476,1234,8456,1225,8430,1213,8357,1206,8262,1204,8147,1210,7876,1222,7573,1235,7271,1240,7001,1237,6887,1229,6792,1216,6721,1207,6696,1197,6678,1179,6662,1160,6651"/>
+<area shape="rect" id="Node000157" href="$d9/dc0/classBankableMatchingMIDIInputElement.html" title=" " alt="" coords="1263,6272,1541,6351"/>
+<area shape="poly" id="edge69_Node000119_Node000157" title=" " alt="" coords="1158,6626,1179,6615,1197,6601,1217,6573,1226,6544,1226,6515,1222,6485,1217,6455,1217,6424,1225,6393,1245,6362,1264,6347,1261,6351,1249,6365,1230,6395,1222,6425,1223,6454,1227,6484,1231,6515,1231,6545,1222,6575,1201,6605,1182,6620,1161,6630"/>
+<area shape="rect" id="Node000124" href="$d9/dc0/classBankableMatchingMIDIInputElement.html" title="Similar to MatchingMIDIInputElement, but for Bankable MIDI Input Elements." alt="" coords="1300,6616,1504,6660"/>
+<area shape="poly" id="edge72_Node000119_Node000124" title=" " alt="" coords="1159,6636,1301,6637,1297,6639,1161,6640"/>
+<area shape="rect" id="Node000107" href="$d9/dd1/classBankable_1_1NoteCCKPRange.html" title=" " alt="" coords="1616,8462,1847,8524"/>
+<area shape="poly" id="edge35_Node000106_Node000107" title=" " alt="" coords="1542,8455,1618,8471,1612,8471,1543,8460"/>
+<area shape="rect" id="Node000108" href="$d9/dd1/classBankable_1_1NoteCCKPRange.html" title=" " alt="" coords="1616,8547,1847,8609"/>
+<area shape="poly" id="edge36_Node000106_Node000108" title=" " alt="" coords="1542,8463,1559,8473,1575,8488,1584,8504,1592,8519,1607,8533,1626,8547,1621,8546,1603,8537,1588,8522,1579,8506,1570,8492,1555,8477,1541,8469"/>
+<area shape="rect" id="Node000109" href="$d9/dd1/classBankable_1_1NoteCCKPRange.html" title=" " alt="" coords="1616,8376,1847,8438"/>
+<area shape="poly" id="edge37_Node000106_Node000109" title=" " alt="" coords="1542,8418,1617,8415,1612,8416,1543,8424"/>
+<area shape="rect" id="Node000110" href="$d9/dd1/classBankable_1_1NoteCCKPRange.html" title="Generic base class for classes that listen for MIDI Note, Control Change and Key Pressure events on a..." alt="" coords="1642,8308,1820,8352"/>
+<area shape="poly" id="edge38_Node000106_Node000110" title=" " alt="" coords="1538,8393,1556,8386,1604,8362,1645,8351,1640,8353,1606,8367,1558,8391,1540,8398"/>
+<area shape="rect" id="Node000111" href="$df/ddd/classBankable_1_1NoteCCKPRangeFastLED.html" title=" " alt="" coords="1905,8043,2169,8105"/>
+<area shape="poly" id="edge39_Node000110_Node000111" title=" " alt="" coords="1751,8292,1776,8252,1812,8204,1854,8156,1904,8114,1922,8107,1927,8104,1907,8119,1858,8160,1816,8207,1781,8255,1754,8296"/>
+<area shape="rect" id="Node000112" href="$df/ddd/classBankable_1_1NoteCCKPRangeFastLED.html" title=" " alt="" coords="1905,8128,2169,8190"/>
+<area shape="poly" id="edge40_Node000110_Node000112" title=" " alt="" coords="1768,8295,1829,8247,1904,8200,1927,8192,1932,8190,1907,8204,1832,8251,1771,8300"/>
+<area shape="rect" id="Node000113" href="$df/ddd/classBankable_1_1NoteCCKPRangeFastLED.html" title=" " alt="" coords="1905,8214,2169,8276"/>
+<area shape="poly" id="edge41_Node000110_Node000113" title=" " alt="" coords="1828,8300,1927,8275,1922,8277,1830,8305"/>
+<area shape="rect" id="Node000114" href="$d6/d56/classBankable_1_1NoteCCKPRangeLEDs.html" title=" " alt="" coords="1935,8299,2139,8361"/>
+<area shape="poly" id="edge42_Node000110_Node000114" title=" " alt="" coords="1835,8327,1937,8329,1932,8331,1836,8333"/>
+<area shape="rect" id="Node000115" href="$d6/d56/classBankable_1_1NoteCCKPRangeLEDs.html" title=" " alt="" coords="1911,8384,2163,8446"/>
+<area shape="poly" id="edge43_Node000110_Node000115" title=" " alt="" coords="1830,8354,1858,8362,1928,8384,1923,8384,1857,8367,1830,8360"/>
+<area shape="rect" id="Node000116" href="$d6/d56/classBankable_1_1NoteCCKPRangeLEDs.html" title=" " alt="" coords="1919,8470,2155,8532"/>
+<area shape="poly" id="edge44_Node000110_Node000116" title=" " alt="" coords="1835,8348,1859,8363,1877,8386,1884,8410,1890,8434,1907,8456,1924,8470,1918,8469,1903,8460,1886,8436,1879,8412,1873,8389,1856,8367,1834,8353"/>
+<area shape="rect" id="Node000117" href="$df/ddd/classBankable_1_1NoteCCKPRangeFastLED.html" title="Generic base class for classes that listen for MIDI Note, Control Change and Key Pressure events on a..." alt="" coords="1932,8555,2142,8617"/>
+<area shape="poly" id="edge45_Node000110_Node000117" title=" " alt="" coords="1834,8345,1859,8363,1876,8385,1884,8408,1885,8453,1885,8498,1892,8520,1907,8541,1934,8564,1929,8563,1903,8545,1887,8522,1879,8499,1879,8454,1879,8409,1871,8388,1855,8367,1834,8351"/>
+<area shape="rect" id="Node000118" href="$d6/d56/classBankable_1_1NoteCCKPRangeLEDs.html" title="Generic base class for classes that listen for MIDI Note, Control Change and Key Pressure events on a..." alt="" coords="1932,8641,2142,8686"/>
+<area shape="poly" id="edge46_Node000110_Node000118" title=" " alt="" coords="1834,8344,1859,8363,1882,8397,1890,8430,1889,8464,1884,8497,1878,8530,1878,8563,1886,8595,1907,8627,1934,8648,1929,8647,1903,8631,1881,8597,1872,8563,1873,8530,1879,8496,1884,8464,1885,8431,1877,8399,1855,8366,1833,8349"/>
+<area shape="rect" id="Node000126" href="$d5/dcd/classBankable_1_1NoteCCKPValue.html" title=" " alt="" coords="1618,7690,1844,7735"/>
+<area shape="poly" id="edge48_Node000125_Node000126" title=" " alt="" coords="1536,8318,1555,8300,1567,8280,1576,8254,1584,8188,1583,8110,1578,8025,1573,7940,1573,7861,1581,7794,1590,7767,1603,7746,1616,7737,1620,7734,1607,7749,1595,7769,1586,7795,1578,7861,1578,7939,1584,8024,1589,8110,1589,8189,1581,8255,1572,8282,1559,8304,1539,8322"/>
+<area shape="rect" id="Node000128" href="$d5/dcd/classBankable_1_1NoteCCKPValue.html" title=" " alt="" coords="1612,7760,1850,7804"/>
+<area shape="poly" id="edge49_Node000125_Node000128" title=" " alt="" coords="1536,8318,1555,8300,1577,8270,1591,8239,1598,8209,1601,8179,1594,8120,1578,8060,1562,8000,1556,7939,1558,7908,1566,7877,1581,7846,1603,7815,1616,7807,1620,7803,1607,7818,1585,7849,1571,7879,1563,7909,1561,7939,1568,7999,1583,8058,1599,8119,1606,8179,1604,8210,1596,8241,1581,8272,1559,8304,1539,8322"/>
+<area shape="rect" id="Node000129" href="$d5/dcd/classBankable_1_1NoteCCKPValue.html" title=" " alt="" coords="1618,7829,1844,7874"/>
+<area shape="poly" id="edge50_Node000125_Node000129" title=" " alt="" coords="1535,8317,1555,8300,1574,8274,1586,8248,1593,8223,1596,8197,1591,8146,1578,8094,1566,8043,1561,7991,1563,7964,1571,7938,1584,7911,1603,7884,1616,7876,1620,7873,1607,7888,1588,7914,1576,7940,1569,7965,1566,7991,1571,8042,1583,8093,1596,8145,1601,8197,1598,8224,1591,8250,1578,8277,1559,8304,1538,8322"/>
+<area shape="rect" id="Node000138" href="$d5/dcd/classBankable_1_1NoteCCKPValue.html" title="Generic base class for classes that listen for MIDI Note, Control Change and Key Pressure events on a..." alt="" coords="1645,7898,1817,7943"/>
+<area shape="poly" id="edge51_Node000125_Node000138" title=" " alt="" coords="1536,8314,1555,8300,1595,8259,1628,8212,1656,8161,1678,8109,1709,8013,1725,7946,1728,7941,1714,8014,1683,8111,1661,8163,1633,8215,1599,8262,1559,8304,1538,8318"/>
+<area shape="rect" id="Node000139" href="$d5/d3a/classBankable_1_1NoteCCKPLED.html" title=" " alt="" coords="1929,7974,2145,8019"/>
+<area shape="poly" id="edge52_Node000138_Node000139" title=" " alt="" coords="1832,7943,1947,7973,1942,7974,1833,7948"/>
+<area shape="rect" id="Node000140" href="$d5/d3a/classBankable_1_1NoteCCKPLED.html" title=" " alt="" coords="1918,7489,2156,7534"/>
+<area shape="poly" id="edge53_Node000138_Node000140" title=" " alt="" coords="1830,7903,1855,7884,1871,7863,1882,7842,1890,7800,1887,7758,1878,7716,1870,7674,1867,7631,1876,7588,1887,7566,1903,7544,1917,7536,1921,7532,1907,7548,1891,7569,1881,7590,1872,7631,1875,7673,1884,7715,1893,7758,1896,7801,1887,7844,1876,7866,1859,7888,1833,7908"/>
+<area shape="rect" id="Node000141" href="$d5/d3a/classBankable_1_1NoteCCKPLED.html" title=" " alt="" coords="1926,7558,2148,7603"/>
+<area shape="poly" id="edge54_Node000138_Node000141" title=" " alt="" coords="1830,7903,1855,7884,1877,7851,1885,7818,1884,7785,1879,7751,1873,7717,1872,7683,1880,7648,1903,7614,1923,7601,1928,7598,1907,7617,1885,7650,1877,7683,1878,7716,1884,7750,1889,7784,1891,7818,1882,7853,1859,7888,1833,7907"/>
+<area shape="rect" id="Node000137" href="$d2/d0a/classBankable_1_1NoteCCKPLEDBar.html" title=" " alt="" coords="1918,7127,2156,7189"/>
+<area shape="poly" id="edge55_Node000138_Node000137" title=" " alt="" coords="1830,7904,1855,7884,1867,7866,1876,7843,1888,7784,1893,7714,1893,7638,1890,7487,1893,7423,1903,7373,1925,7319,1953,7269,2009,7191,2012,7187,1957,7271,1930,7322,1908,7375,1899,7424,1896,7488,1898,7638,1898,7714,1893,7785,1882,7844,1872,7868,1859,7888,1833,7908"/>
+<area shape="rect" id="Node000142" href="$d2/d0a/classBankable_1_1NoteCCKPLEDBar.html" title=" " alt="" coords="1918,7386,2156,7448"/>
+<area shape="poly" id="edge56_Node000138_Node000142" title=" " alt="" coords="1830,7903,1855,7884,1874,7859,1887,7834,1894,7809,1897,7784,1894,7735,1883,7685,1872,7635,1867,7584,1869,7557,1875,7530,1886,7503,1903,7475,1918,7459,1940,7446,1936,7449,1922,7463,1907,7478,1891,7505,1880,7532,1874,7558,1872,7584,1877,7634,1888,7684,1899,7734,1903,7784,1899,7810,1892,7836,1879,7861,1859,7888,1833,7908"/>
+<area shape="rect" id="Node000143" href="$d2/d0a/classBankable_1_1NoteCCKPLEDBar.html" title=" " alt="" coords="1918,6843,2156,6905"/>
+<area shape="poly" id="edge57_Node000138_Node000143" title=" " alt="" coords="1830,7904,1855,7884,1876,7850,1890,7807,1898,7756,1902,7698,1899,7569,1889,7430,1876,7289,1870,7157,1871,7097,1876,7043,1887,6997,1903,6958,1929,6927,1965,6904,1961,6907,1932,6931,1908,6961,1892,6998,1882,7044,1876,7098,1875,7157,1882,7289,1894,7429,1905,7569,1907,7699,1904,7756,1895,7808,1880,7852,1859,7888,1833,7909"/>
+<area shape="rect" id="Node000144" href="$df/d8a/classBankable_1_1NoteCCKPLEDPWM.html" title=" " alt="" coords="1913,7628,2161,7672"/>
+<area shape="poly" id="edge58_Node000138_Node000144" title=" " alt="" coords="1830,7902,1855,7884,1873,7860,1880,7835,1881,7811,1879,7785,1876,7760,1877,7734,1885,7708,1903,7683,1918,7674,1922,7671,1907,7686,1890,7711,1882,7735,1881,7760,1884,7785,1886,7810,1885,7836,1877,7862,1859,7888,1833,7907"/>
+<area shape="rect" id="Node000145" href="$df/d8a/classBankable_1_1NoteCCKPLEDPWM.html" title=" " alt="" coords="1913,7697,2161,7742"/>
+<area shape="poly" id="edge59_Node000138_Node000145" title=" " alt="" coords="1830,7901,1856,7884,1868,7868,1875,7853,1879,7820,1882,7786,1890,7769,1904,7752,1919,7744,1923,7741,1907,7756,1894,7771,1887,7787,1884,7820,1880,7854,1873,7871,1859,7888,1833,7905"/>
+<area shape="rect" id="Node000146" href="$df/d8a/classBankable_1_1NoteCCKPLEDPWM.html" title=" " alt="" coords="1913,7766,2161,7811"/>
+<area shape="poly" id="edge60_Node000138_Node000146" title=" " alt="" coords="1831,7897,1856,7884,1871,7869,1879,7853,1887,7837,1904,7821,1930,7810,1925,7813,1907,7825,1892,7840,1884,7856,1875,7872,1859,7888,1833,7902"/>
+<area shape="rect" id="Node000147" href="$d5/d3a/classBankable_1_1NoteCCKPLED.html" title="Generic base class for classes that listen for MIDI Note, Control Change and Key Pressure events on a..." alt="" coords="1956,7905,2118,7950"/>
+<area shape="poly" id="edge61_Node000138_Node000147" title=" " alt="" coords="1832,7920,1958,7925,1953,7926,1833,7925"/>
+<area shape="rect" id="Node000148" href="$d2/d0a/classBankable_1_1NoteCCKPLEDBar.html" title="Class that turns on a different number of LEDs depending on the received MIDI velocity,..." alt="" coords="1945,6972,2129,7016"/>
+<area shape="poly" id="edge62_Node000138_Node000148" title=" " alt="" coords="1830,7904,1855,7884,1872,7856,1885,7820,1893,7778,1897,7731,1898,7625,1892,7509,1884,7392,1879,7282,1884,7187,1891,7147,1903,7114,1922,7083,1946,7056,2001,7015,1997,7019,1950,7060,1926,7087,1908,7116,1896,7149,1889,7188,1885,7282,1889,7392,1897,7509,1903,7624,1903,7731,1898,7779,1890,7822,1877,7858,1859,7888,1833,7908"/>
+<area shape="rect" id="Node000149" href="$df/d8a/classBankable_1_1NoteCCKPLEDPWM.html" title="Generic base class for classes that listen for MIDI Note, Control Change and Key Pressure events on a..." alt="" coords="1940,7836,2134,7880"/>
+<area shape="poly" id="edge63_Node000138_Node000149" title=" " alt="" coords="1832,7897,1942,7877,1937,7879,1834,7902"/>
+<area shape="rect" id="Node000181" href="$d1/d78/classBankable_1_1PBValue.html" title="Class that listens for MIDI Pitch Bend events on a single address and saves their value." alt="" coords="1649,7452,1813,7480"/>
+<area shape="poly" id="edge65_Node000180_Node000181" title=" " alt="" coords="1556,6961,1559,6963,1570,6982,1578,7005,1585,7063,1585,7131,1582,7204,1579,7276,1580,7343,1588,7399,1596,7421,1607,7438,1626,7452,1651,7463,1646,7464,1624,7457,1603,7441,1591,7423,1583,7400,1574,7344,1573,7276,1577,7203,1580,7130,1580,7063,1573,7006,1565,6984,1555,6966,1556,6966"/>
+<area shape="rect" id="Node000187" href="$da/d93/classMCU_1_1Bankable_1_1VPotRing.html" title="A MIDI input element that represents a Mackie Control Universal VPot ring." alt="" coords="1646,8634,1816,8661"/>
+<area shape="poly" id="edge67_Node000186_Node000187" title=" " alt="" coords="1548,8570,1558,8576,1573,8587,1583,8598,1592,8609,1606,8618,1649,8636,1643,8636,1604,8623,1588,8613,1579,8602,1569,8591,1556,8580,1547,8575"/>
+<area shape="rect" id="Node000188" href="$d2/d89/classMCU_1_1Bankable_1_1VPotRingLEDs.html" title="A MIDI input element that represents a Mackie Control Universal VPot ring and displays its value usin..." alt="" coords="1936,8710,2138,8737"/>
+<area shape="poly" id="edge68_Node000187_Node000188" title=" " alt="" coords="1792,8664,1906,8695,1958,8709,1952,8709,1905,8701,1792,8669"/>
+<area shape="rect" id="Node000156" href="$d0/d43/classMCU_1_1Bankable_1_1VU.html" title="A MIDI input element that represents a Mackie Control Universal VU meter." alt="" coords="1666,6284,1796,6312"/>
+<area shape="poly" id="edge70_Node000157_Node000156" title=" " alt="" coords="1555,6303,1668,6299,1663,6302,1558,6307"/>
+<area shape="rect" id="Node000155" href="$db/d17/classMCU_1_1Bankable_1_1VULEDs.html" title="A MIDI input element that represents a Mackie Control Universal VU meter and displays its value using..." alt="" coords="1920,6320,2154,6348"/>
+<area shape="poly" id="edge71_Node000156_Node000155" title=" " alt="" coords="1811,6305,1922,6319,1918,6321,1813,6310"/>
+<area shape="rect" id="Node000231" href="$d4/d23/classDoublyLinkable.html" title=" " alt="" coords="7,8709,207,8754"/>
+<area shape="rect" id="Node000221" href="$d8/d1a/classAH_1_1UpdatableCRTP.html" title=" " alt="" coords="259,8709,458,8754"/>
+<area shape="poly" id="edge73_Node000231_Node000221" title=" " alt="" coords="221,8729,261,8730,256,8733,223,8734"/>
+<area shape="rect" id="Node000222" href="$d9/db1/classMIDIInputElement.html" title=" " alt="" coords="552,8674,793,8719"/>
+<area shape="poly" id="edge74_Node000221_Node000222" title=" " alt="" coords="473,8716,554,8709,549,8711,474,8721"/>
+<area shape="rect" id="Node000223" href="$d9/db1/classMIDIInputElement.html" title=" " alt="" coords="552,8744,793,8788"/>
+<area shape="poly" id="edge75_Node000221_Node000223" title=" " alt="" coords="473,8741,554,8752,549,8753,474,8747"/>
+<area shape="rect" id="Node000224" href="$d9/db1/classMIDIInputElement.html" title=" " alt="" coords="552,8933,793,8978"/>
+<area shape="poly" id="edge76_Node000221_Node000224" title=" " alt="" coords="378,8765,402,8803,431,8844,467,8885,509,8918,554,8940,549,8940,507,8923,464,8889,427,8848,397,8806,377,8770"/>
+<area shape="rect" id="Node000225" href="$d9/db1/classMIDIInputElement.html" title=" " alt="" coords="552,9002,793,9047"/>
+<area shape="poly" id="edge77_Node000221_Node000225" title=" " alt="" coords="371,8766,391,8818,420,8878,459,8938,483,8965,510,8988,530,9000,554,9012,549,9011,528,9005,506,8992,479,8969,455,8942,415,8881,386,8820,369,8771"/>
+<area shape="rect" id="Node000226" href="$d9/db1/classMIDIInputElement.html" title=" " alt="" coords="552,8536,793,8580"/>
+<area shape="poly" id="edge78_Node000221_Node000226" title=" " alt="" coords="385,8695,437,8641,470,8613,507,8590,554,8574,549,8577,509,8595,474,8617,441,8644,388,8699"/>
+<area shape="rect" id="Node000227" href="$d9/db1/classMIDIInputElement.html" title=" " alt="" coords="552,8605,793,8650"/>
+<area shape="poly" id="edge79_Node000221_Node000227" title=" " alt="" coords="414,8699,459,8678,507,8659,554,8648,549,8651,509,8665,461,8683,417,8704"/>
+<area shape="rect" id="Node000228" href="$d9/db1/classMIDIInputElement.html" title=" " alt="" coords="552,8864,793,8908"/>
+<area shape="poly" id="edge80_Node000221_Node000228" title=" " alt="" coords="392,8762,445,8808,476,8830,509,8849,554,8867,549,8867,507,8854,473,8835,442,8812,391,8767"/>
+<area shape="rect" id="Node000101" href="$d9/db1/classMIDIInputElement.html" title="A class for objects that listen for incoming MIDI events." alt="" coords="574,7714,772,7741"/>
+<area shape="poly" id="edge82_Node000221_Node000101" title=" " alt="" coords="369,8693,664,7741,670,7742,374,8695"/>
+<area shape="rect" id="Node000229" href="$d5/d2e/classMCU_1_1LCD.html" title="A class that represents the Mackie Control Universal LCD display and saves the text it receives." alt="" coords="970,8872,1114,8900"/>
+<area shape="poly" id="edge81_Node000228_Node000229" title=" " alt="" coords="809,8883,973,8886,967,8886,809,8889"/>
+<area shape="rect" id="Node000102" href="$d5/dae/classMatchingMIDIInputElement.html" title=" " alt="" coords="911,7952,1173,8014"/>
+<area shape="poly" id="edge83_Node000101_Node000102" title=" " alt="" coords="693,7751,727,7793,772,7844,826,7895,887,7938,913,7953,908,7954,884,7943,822,7899,768,7847,723,7797,693,7756"/>
+<area shape="rect" id="Node000103" href="$d5/dae/classMatchingMIDIInputElement.html" title=" " alt="" coords="904,8123,1180,8185"/>
+<area shape="poly" id="edge84_Node000101_Node000103" title=" " alt="" coords="682,7754,707,7828,748,7924,775,7974,807,8024,844,8070,887,8109,907,8123,901,8124,884,8113,840,8073,803,8027,770,7977,743,7926,702,7830,681,7759"/>
+<area shape="rect" id="Node000104" href="$d5/dae/classMatchingMIDIInputElement.html" title=" " alt="" coords="907,8718,1177,8780"/>
+<area shape="poly" id="edge85_Node000101_Node000104" title=" " alt="" coords="681,7754,791,8284,853,8572,875,8666,888,8704,909,8723,904,8723,883,8708,870,8667,848,8573,786,8285,678,7759"/>
+<area shape="rect" id="Node000105" href="$d5/dae/classMatchingMIDIInputElement.html" title=" " alt="" coords="885,7782,1199,7844"/>
+<area shape="poly" id="edge86_Node000101_Node000105" title=" " alt="" coords="750,7743,908,7780,903,7782,752,7748"/>
+<area shape="rect" id="Node000179" href="$d5/dae/classMatchingMIDIInputElement.html" title=" " alt="" coords="906,7696,1178,7758"/>
+<area shape="poly" id="edge88_Node000101_Node000179" title=" " alt="" coords="786,7725,908,7726,903,7729,789,7730"/>
+<area shape="rect" id="Node000185" href="$d5/dae/classMatchingMIDIInputElement.html" title=" " alt="" coords="901,6878,1183,6940"/>
+<area shape="poly" id="edge90_Node000101_Node000185" title=" " alt="" coords="676,7697,700,7542,745,7317,774,7202,807,7096,843,7009,863,6975,883,6949,902,6937,899,6941,887,6953,867,6978,848,7011,812,7097,779,7203,750,7318,705,7543,681,7699"/>
+<area shape="rect" id="Node000089" href="$d5/dae/classMatchingMIDIInputElement.html" title=" " alt="" coords="907,6023,1177,6085"/>
+<area shape="poly" id="edge92_Node000101_Node000089" title=" " alt="" coords="676,7697,743,7292,790,6987,835,6672,841,6605,842,6547,839,6448,840,6400,846,6351,859,6296,883,6233,907,6188,938,6148,1004,6083,1001,6088,942,6151,912,6191,888,6235,864,6297,851,6352,845,6401,844,6448,847,6547,846,6606,840,6673,795,6988,749,7292,682,7699"/>
+<area shape="rect" id="Node000197" href="$d5/dae/classMatchingMIDIInputElement.html" title=" " alt="" coords="911,8632,1173,8694"/>
+<area shape="poly" id="edge97_Node000101_Node000197" title=" " alt="" coords="687,7754,1031,8632,1026,8632,683,7758"/>
+<area shape="rect" id="Node000195" href="$d5/dae/classMatchingMIDIInputElement.html" title=" " alt="" coords="933,7867,1151,7929"/>
+<area shape="poly" id="edge103_Node000101_Node000195" title=" " alt="" coords="705,7748,787,7800,836,7828,886,7853,935,7872,930,7873,884,7858,833,7833,784,7805,706,7753"/>
+<area shape="rect" id="Node000158" href="$d5/dae/classMatchingMIDIInputElement.html" title=" " alt="" coords="939,6416,1145,6478"/>
+<area shape="poly" id="edge105_Node000101_Node000158" title=" " alt="" coords="675,7698,707,7457,761,7088,792,6900,824,6733,855,6605,869,6560,883,6532,915,6500,955,6477,952,6481,918,6504,888,6536,874,6563,860,6606,829,6734,797,6901,766,7089,712,7458,680,7699"/>
+<area shape="rect" id="Node000192" href="$d5/dae/classMatchingMIDIInputElement.html" title=" " alt="" coords="911,8038,1173,8100"/>
+<area shape="poly" id="edge107_Node000101_Node000192" title=" " alt="" coords="686,7753,716,7812,759,7885,817,7960,850,7994,887,8024,913,8040,908,8041,884,8028,847,7998,813,7964,755,7888,712,7814,686,7758"/>
+<area shape="rect" id="Node000167" href="$d5/dae/classMatchingMIDIInputElement.html" title=" " alt="" coords="904,6246,1180,6308"/>
+<area shape="poly" id="edge110_Node000101_Node000167" title=" " alt="" coords="676,7697,787,6984,851,6585,883,6404,904,6374,929,6347,987,6306,984,6310,933,6351,908,6377,888,6406,856,6586,793,6985,681,7699"/>
+<area shape="rect" id="Node000131" href="$d5/dae/classMatchingMIDIInputElement.html" title=" " alt="" coords="1288,6805,1516,6850"/>
+<area shape="poly" id="edge113_Node000101_Node000131" title=" " alt="" coords="674,7697,694,7525,711,7403,734,7272,762,7142,796,7023,816,6972,837,6927,859,6891,884,6864,931,6832,984,6809,1039,6795,1097,6787,1154,6786,1209,6788,1308,6803,1304,6806,1209,6794,1154,6791,1097,6793,1040,6800,985,6814,934,6836,887,6868,863,6894,841,6930,820,6974,801,7025,767,7143,739,7273,716,7404,699,7526,679,7699"/>
+<area shape="rect" id="Node000205" href="$d5/dae/classMatchingMIDIInputElement.html" title=" " alt="" coords="908,7628,1176,7672"/>
+<area shape="poly" id="edge130_Node000101_Node000205" title=" " alt="" coords="756,7707,934,7671,930,7675,759,7712"/>
+<area shape="rect" id="Node000184" href="$d5/dae/classMatchingMIDIInputElement.html" title=" " alt="" coords="926,6963,1158,7025"/>
+<area shape="poly" id="edge146_Node000101_Node000184" title=" " alt="" coords="671,7697,677,7577,687,7493,704,7399,731,7302,768,7206,791,7159,818,7115,849,7074,884,7036,903,7021,928,7010,924,7014,906,7025,887,7040,853,7077,823,7118,796,7162,773,7208,736,7303,709,7400,692,7493,682,7577,676,7699"/>
+<area shape="rect" id="Node000121" href="$d5/dae/classMatchingMIDIInputElement.html" title="The MIDIInputElement base class is very general: you give it a MIDI message, and it calls the updateW..." alt="" coords="943,6546,1141,6591"/>
+<area shape="poly" id="edge148_Node000101_Node000121" title=" " alt="" coords="673,7698,688,7485,703,7328,724,7158,752,6987,787,6829,808,6760,831,6699,856,6649,883,6611,910,6590,944,6577,941,6581,913,6595,887,6615,860,6652,835,6702,813,6762,792,6831,757,6988,729,7159,708,7329,693,7485,678,7699"/>
+<area shape="poly" id="edge87_Node000105_Node000106" title=" " alt="" coords="1198,7851,1201,7854,1213,7874,1222,7900,1230,7964,1230,8040,1225,8122,1221,8204,1220,8279,1228,8343,1237,8367,1249,8387,1279,8412,1274,8412,1245,8390,1232,8370,1223,8344,1215,8280,1215,8204,1220,8122,1225,8040,1225,7964,1217,7901,1209,7876,1197,7857,1198,7857"/>
+<area shape="poly" id="edge89_Node000179_Node000125" title=" " alt="" coords="1191,7759,1201,7768,1213,7789,1222,7815,1230,7879,1230,7954,1226,8036,1221,8118,1221,8193,1229,8256,1237,8281,1249,8300,1263,8314,1282,8327,1277,8327,1260,8318,1245,8304,1232,8283,1223,8257,1215,8193,1216,8117,1220,8036,1225,7954,1225,7879,1217,7816,1209,7791,1197,7772,1191,7764"/>
+<area shape="poly" id="edge91_Node000185_Node000180" title=" " alt="" coords="1197,6908,1248,6910,1244,6912,1200,6913"/>
+<area shape="rect" id="Node000087" href="$d1/d0b/classGenericProgramChangeSelector.html" title=" " alt="" coords="1277,6032,1527,6076"/>
+<area shape="poly" id="edge93_Node000089_Node000087" title=" " alt="" coords="1191,6052,1279,6052,1274,6056,1194,6056"/>
+<area shape="rect" id="Node000090" href="$d1/d0b/classGenericProgramChangeSelector.html" title=" " alt="" coords="1288,5962,1516,6007"/>
+<area shape="poly" id="edge95_Node000089_Node000090" title=" " alt="" coords="1191,6023,1289,6005,1285,6008,1194,6027"/>
+<area shape="rect" id="Node000088" href="$d9/dee/classProgramChangeSelectorLEDs.html" title="Selector that listens for MIDI Program Change events on a given MIDI Channel, and uses the program nu..." alt="" coords="1606,6040,1856,6068"/>
+<area shape="poly" id="edge94_Node000087_Node000088" title=" " alt="" coords="1541,6052,1608,6053,1603,6055,1544,6056"/>
+<area shape="rect" id="Node000091" href="$dd/dd4/classProgramChangeSelector.html" title="Selector that listens for MIDI Program Change events on a given MIDI Channel, and uses the program nu..." alt="" coords="1622,5971,1840,5998"/>
+<area shape="poly" id="edge96_Node000090_Node000091" title=" " alt="" coords="1530,5982,1624,5983,1619,5986,1533,5987"/>
+<area shape="rect" id="Node000198" href="$d5/d54/classMCU_1_1SevenSegmentDisplay.html" title=" " alt="" coords="1291,8881,1512,8926"/>
+<area shape="poly" id="edge98_Node000197_Node000198" title=" " alt="" coords="1187,8693,1201,8704,1216,8725,1224,8746,1225,8788,1226,8828,1233,8848,1249,8867,1269,8881,1293,8894,1288,8893,1266,8886,1245,8871,1229,8850,1221,8829,1220,8788,1219,8747,1212,8727,1197,8708,1186,8698"/>
+<area shape="rect" id="Node000201" href="$d5/d54/classMCU_1_1SevenSegmentDisplay.html" title=" " alt="" coords="1313,8812,1490,8856"/>
+<area shape="poly" id="edge100_Node000197_Node000201" title=" " alt="" coords="1187,8695,1200,8704,1218,8726,1225,8749,1232,8770,1248,8791,1279,8809,1315,8823,1310,8823,1277,8814,1245,8795,1227,8773,1220,8750,1214,8728,1197,8708,1186,8700"/>
+<area shape="rect" id="Node000204" href="$d5/d54/classMCU_1_1SevenSegmentDisplay.html" title="Class that receives and saves the text of a Mackie Control Universal 7&#45;segment display like the assig..." alt="" coords="1318,8641,1486,8686"/>
+<area shape="poly" id="edge102_Node000197_Node000204" title=" " alt="" coords="1189,8661,1320,8663,1314,8664,1189,8666"/>
+<area shape="rect" id="Node000199" href="$d1/d08/classMCU_1_1AssignmentDisplay.html" title="Class that receives and stores the text for the Mackie Control Universal 7&#45;segment assignment display..." alt="" coords="1658,8890,1805,8917"/>
+<area shape="poly" id="edge99_Node000198_Node000199" title=" " alt="" coords="1528,8901,1660,8903,1654,8903,1528,8906"/>
+<area shape="rect" id="Node000202" href="$df/d69/classMCU_1_1TimeDisplay.html" title="Class that receives and stores the text of the Mackie Control Universal 7&#45;segment time display." alt="" coords="1680,8820,1783,8848"/>
+<area shape="poly" id="edge101_Node000201_Node000202" title=" " alt="" coords="1506,8831,1682,8834,1676,8834,1506,8837"/>
+<area shape="poly" id="edge104_Node000195_Node000186" title=" " alt="" coords="1165,7912,1185,7924,1201,7939,1213,7960,1222,7985,1231,8049,1231,8125,1226,8207,1222,8288,1221,8364,1229,8427,1237,8453,1249,8472,1266,8491,1261,8490,1245,8476,1232,8455,1224,8429,1216,8364,1217,8288,1221,8206,1225,8125,1225,8050,1217,7987,1209,7962,1197,7942,1182,7928,1165,7918"/>
+<area shape="poly" id="edge106_Node000158_Node000157" title=" " alt="" coords="1128,6408,1246,6361,1282,6350,1278,6353,1248,6366,1132,6412"/>
+<area shape="rect" id="Node000191" href="$d5/ddb/classMCU_1_1VPotRing.html" title="A MIDI input element that represents a Mackie Control Universal VPot ring." alt="" coords="1691,8762,1771,8789"/>
+<area shape="poly" id="edge108_Node000192_Node000191" title=" " alt="" coords="1186,8096,1201,8110,1215,8134,1225,8166,1231,8202,1233,8243,1229,8335,1221,8434,1213,8532,1212,8622,1215,8662,1222,8696,1233,8725,1248,8747,1280,8765,1328,8778,1387,8785,1453,8788,1586,8785,1693,8779,1688,8780,1586,8790,1453,8793,1387,8790,1327,8783,1278,8770,1245,8751,1228,8728,1217,8698,1210,8663,1206,8623,1208,8532,1216,8434,1224,8335,1227,8243,1225,8203,1220,8167,1211,8137,1197,8113,1186,8101"/>
+<area shape="rect" id="Node000190" href="$d6/d0d/classMCU_1_1VPotRingLEDs.html" title="A MIDI input element that represents a Mackie Control Universal VPot ring and displays it using LEDs." alt="" coords="1981,8762,2093,8789"/>
+<area shape="poly" id="edge109_Node000191_Node000190" title=" " alt="" coords="1787,8773,1983,8775,1978,8776,1787,8778"/>
+<area shape="rect" id="Node000165" href="$d8/d4c/classMCU_1_1VU.html" title="A MIDI input element that represents a Mackie Control Universal VU meter." alt="" coords="1711,6220,1751,6248"/>
+<area shape="poly" id="edge111_Node000167_Node000165" title=" " alt="" coords="1194,6262,1246,6258,1713,6233,1708,6237,1247,6263,1197,6267"/>
+<area shape="rect" id="Node000166" href="$df/d36/classMCU_1_1VULEDs.html" title="A MIDI input element that represents a Mackie Control Universal VU meter and displays its value using..." alt="" coords="1954,6252,2120,6280"/>
+<area shape="poly" id="edge112_Node000165_Node000166" title=" " alt="" coords="1766,6235,1956,6256,1952,6259,1768,6240"/>
+<area shape="rect" id="Node000132" href="$d9/d55/classNoteCCKPLED.html" title=" " alt="" coords="1624,6865,1839,6910"/>
+<area shape="poly" id="edge114_Node000131_Node000132" title=" " alt="" coords="1530,6848,1625,6867,1621,6869,1532,6853"/>
+<area shape="rect" id="Node000133" href="$d9/d55/classNoteCCKPLED.html" title=" " alt="" coords="1624,6934,1839,6979"/>
+<area shape="poly" id="edge115_Node000131_Node000133" title=" " alt="" coords="1529,6846,1559,6860,1575,6875,1584,6890,1592,6906,1607,6920,1629,6933,1624,6934,1603,6924,1587,6909,1579,6893,1571,6878,1555,6864,1531,6851"/>
+<area shape="rect" id="Node000134" href="$d9/d55/classNoteCCKPLED.html" title=" " alt="" coords="1624,7004,1839,7048"/>
+<area shape="poly" id="edge116_Node000131_Node000134" title=" " alt="" coords="1529,6842,1559,6860,1573,6876,1580,6893,1584,6926,1588,6959,1594,6974,1607,6989,1626,7004,1620,7005,1603,6993,1590,6977,1582,6960,1579,6927,1575,6894,1568,6879,1555,6864,1530,6847"/>
+<area shape="rect" id="Node000135" href="$d2/daa/classNoteCCKPLEDBar.html" title=" " alt="" coords="1918,6610,2156,6655"/>
+<area shape="poly" id="edge117_Node000131_Node000135" title=" " alt="" coords="1528,6808,1555,6791,1569,6774,1575,6758,1577,6722,1580,6685,1588,6668,1603,6652,1642,6628,1685,6611,1729,6601,1775,6595,1864,6596,1945,6609,1940,6611,1864,6602,1775,6601,1730,6606,1686,6616,1645,6633,1607,6656,1592,6671,1585,6687,1582,6722,1580,6759,1573,6777,1559,6795,1532,6812"/>
+<area shape="rect" id="Node000150" href="$d2/daa/classNoteCCKPLEDBar.html" title=" " alt="" coords="1916,6681,2158,6726"/>
+<area shape="poly" id="edge118_Node000131_Node000150" title=" " alt="" coords="1528,6808,1555,6791,1567,6778,1573,6764,1577,6735,1582,6706,1590,6692,1604,6680,1627,6669,1659,6663,1738,6661,1828,6668,1918,6681,1913,6683,1828,6673,1738,6666,1659,6669,1629,6675,1606,6684,1594,6695,1587,6708,1582,6736,1578,6766,1571,6781,1559,6795,1532,6811"/>
+<area shape="rect" id="Node000151" href="$d2/daa/classNoteCCKPLEDBar.html" title=" " alt="" coords="1918,6753,2156,6798"/>
+<area shape="poly" id="edge119_Node000131_Node000151" title=" " alt="" coords="1529,6808,1605,6799,1769,6787,1920,6779,1916,6782,1769,6792,1605,6805,1532,6812"/>
+<area shape="rect" id="Node000171" href="$d3/d99/classNoteCCKPLEDPWM.html" title=" " alt="" coords="1607,7073,1855,7118"/>
+<area shape="poly" id="edge120_Node000131_Node000171" title=" " alt="" coords="1529,6840,1559,6860,1577,6885,1586,6910,1587,6936,1584,6961,1582,6986,1583,7011,1590,7035,1607,7059,1622,7072,1617,7073,1603,7062,1585,7037,1577,7011,1576,6986,1579,6960,1581,6936,1580,6911,1573,6887,1555,6864,1530,6846"/>
+<area shape="rect" id="Node000172" href="$d3/d99/classNoteCCKPLEDPWM.html" title=" " alt="" coords="1607,7142,1855,7187"/>
+<area shape="poly" id="edge121_Node000131_Node000172" title=" " alt="" coords="1530,6840,1559,6860,1582,6894,1591,6928,1590,6962,1584,6996,1579,7029,1578,7062,1585,7095,1607,7128,1621,7142,1616,7142,1603,7132,1581,7097,1572,7063,1573,7029,1579,6995,1585,6961,1586,6928,1577,6896,1555,6864,1530,6845"/>
+<area shape="rect" id="Node000173" href="$d3/d99/classNoteCCKPLEDPWM.html" title=" " alt="" coords="1607,7212,1855,7256"/>
+<area shape="poly" id="edge122_Node000131_Node000173" title=" " alt="" coords="1529,6839,1559,6860,1576,6881,1587,6903,1596,6945,1594,6988,1585,7030,1576,7072,1572,7114,1581,7156,1591,7177,1607,7198,1621,7211,1616,7212,1603,7201,1587,7179,1576,7158,1567,7114,1570,7072,1579,7029,1588,6987,1591,6946,1582,6905,1571,6884,1555,6864,1530,6845"/>
+<area shape="rect" id="Node000130" href="$d6/d45/classNoteCCKPValue.html" title=" " alt="" coords="1618,7517,1844,7562"/>
+<area shape="poly" id="edge123_Node000131_Node000130" title=" " alt="" coords="1529,6838,1559,6860,1574,6884,1585,6914,1591,6950,1594,6989,1593,7078,1587,7174,1580,7271,1578,7360,1585,7436,1594,7466,1607,7490,1620,7504,1638,7516,1632,7517,1617,7508,1603,7493,1589,7468,1580,7437,1572,7361,1575,7271,1581,7174,1588,7078,1589,6989,1586,6950,1579,6916,1569,6886,1555,6864,1530,6844"/>
+<area shape="rect" id="Node000174" href="$d6/d45/classNoteCCKPValue.html" title=" " alt="" coords="1618,7613,1844,7658"/>
+<area shape="poly" id="edge124_Node000131_Node000174" title=" " alt="" coords="1530,6838,1559,6860,1576,6887,1588,6921,1595,6961,1598,7005,1597,7106,1589,7214,1581,7323,1577,7424,1584,7510,1594,7545,1607,7572,1628,7594,1655,7612,1650,7613,1624,7598,1603,7576,1589,7547,1579,7511,1572,7424,1576,7322,1584,7214,1592,7105,1593,7006,1590,6961,1582,6922,1571,6890,1555,6864,1530,6844"/>
+<area shape="rect" id="Node000175" href="$d6/d45/classNoteCCKPValue.html" title=" " alt="" coords="1618,7332,1844,7376"/>
+<area shape="poly" id="edge125_Node000131_Node000175" title=" " alt="" coords="1529,6839,1559,6860,1581,6889,1595,6918,1603,6947,1606,6976,1600,7033,1585,7090,1570,7147,1564,7204,1566,7232,1573,7260,1587,7289,1607,7318,1620,7331,1615,7331,1603,7321,1582,7292,1568,7262,1561,7233,1558,7203,1565,7146,1580,7089,1594,7032,1601,6976,1598,6948,1590,6920,1576,6892,1555,6864,1530,6844"/>
+<area shape="rect" id="Node000176" href="$d9/d55/classNoteCCKPLED.html" title="Generic base class for classes that listen for MIDI Note, Control Change and Key Pressure events on a..." alt="" coords="1645,7280,1817,7308"/>
+<area shape="poly" id="edge126_Node000131_Node000176" title=" " alt="" coords="1529,6839,1559,6860,1579,6886,1591,6912,1599,6938,1601,6964,1596,7015,1583,7066,1570,7117,1565,7168,1568,7192,1575,7217,1588,7242,1607,7267,1624,7280,1647,7291,1642,7292,1622,7285,1603,7271,1583,7245,1570,7219,1563,7194,1560,7168,1565,7116,1578,7065,1591,7014,1596,6964,1593,6939,1586,6914,1574,6889,1555,6864,1530,6844"/>
+<area shape="rect" id="Node000152" href="$d2/daa/classNoteCCKPLEDBar.html" title="Class that turns on a different number of LEDs depending on the received MIDI velocity,..." alt="" coords="1945,6540,2129,6584"/>
+<area shape="poly" id="edge127_Node000131_Node000152" title=" " alt="" coords="1528,6809,1555,6791,1572,6769,1579,6746,1579,6723,1577,6699,1575,6675,1576,6651,1585,6627,1603,6605,1641,6579,1683,6559,1728,6546,1774,6538,1865,6534,1947,6543,1943,6545,1864,6540,1774,6543,1729,6551,1685,6564,1644,6583,1607,6609,1589,6630,1582,6652,1580,6675,1582,6698,1585,6723,1584,6747,1576,6771,1559,6795,1532,6813"/>
+<area shape="rect" id="Node000177" href="$d3/d99/classNoteCCKPLEDPWM.html" title="Generic base class for classes that listen for MIDI Note, Control Change and Key Pressure events on a..." alt="" coords="1628,6814,1834,6841"/>
+<area shape="poly" id="edge128_Node000131_Node000177" title=" " alt="" coords="1530,6825,1630,6826,1626,6829,1532,6830"/>
+<area shape="rect" id="Node000178" href="$d6/d45/classNoteCCKPValue.html" title="Generic base class for classes that listen for MIDI Note, Control Change and Key Pressure events on a..." alt="" coords="1640,7400,1823,7428"/>
+<area shape="poly" id="edge129_Node000131_Node000178" title=" " alt="" coords="1529,6839,1559,6860,1572,6880,1581,6906,1589,6969,1588,7044,1583,7126,1578,7207,1578,7282,1586,7344,1595,7368,1607,7387,1622,7399,1642,7409,1637,7410,1619,7404,1603,7390,1590,7370,1581,7345,1573,7282,1573,7207,1578,7125,1583,7044,1584,6969,1575,6907,1567,6883,1555,6864,1530,6844"/>
+<area shape="rect" id="Node000206" href="$da/def/classNoteCCKPRange.html" title=" " alt="" coords="1286,7628,1518,7672"/>
+<area shape="poly" id="edge131_Node000205_Node000206" title=" " alt="" coords="1191,7648,1288,7649,1283,7651,1193,7652"/>
+<area shape="rect" id="Node000207" href="$da/def/classNoteCCKPRange.html" title=" " alt="" coords="1281,7697,1523,7742"/>
+<area shape="poly" id="edge132_Node000205_Node000207" title=" " alt="" coords="1176,7673,1285,7695,1280,7697,1177,7678"/>
+<area shape="rect" id="Node000208" href="$da/def/classNoteCCKPRange.html" title=" " alt="" coords="1286,7766,1518,7811"/>
+<area shape="poly" id="edge133_Node000205_Node000208" title=" " alt="" coords="1190,7677,1200,7683,1217,7700,1225,7718,1233,7736,1248,7752,1288,7772,1283,7773,1245,7756,1228,7739,1220,7720,1213,7703,1197,7687,1190,7682"/>
+<area shape="rect" id="Node000209" href="$d3/d98/classNoteCCKPRangeFastLED.html" title=" " alt="" coords="1294,7835,1510,7897"/>
+<area shape="poly" id="edge134_Node000205_Node000209" title=" " alt="" coords="1189,7675,1201,7683,1215,7700,1223,7718,1226,7753,1229,7788,1235,7805,1249,7821,1270,7837,1296,7850,1291,7851,1267,7842,1245,7825,1231,7808,1223,7790,1220,7754,1217,7719,1210,7703,1197,7687,1190,7680"/>
+<area shape="rect" id="Node000210" href="$d3/d98/classNoteCCKPRangeFastLED.html" title=" " alt="" coords="1294,7920,1510,7982"/>
+<area shape="poly" id="edge135_Node000205_Node000210" title=" " alt="" coords="1189,7674,1201,7683,1221,7711,1229,7739,1230,7768,1226,7796,1222,7824,1222,7852,1230,7880,1249,7907,1270,7924,1296,7938,1291,7938,1267,7928,1245,7910,1225,7882,1217,7853,1217,7824,1221,7796,1224,7768,1224,7740,1216,7713,1197,7686,1189,7679"/>
+<area shape="rect" id="Node000211" href="$d3/d98/classNoteCCKPRangeFastLED.html" title=" " alt="" coords="1271,8006,1533,8068"/>
+<area shape="poly" id="edge136_Node000205_Node000211" title=" " alt="" coords="1189,7673,1201,7683,1216,7702,1227,7722,1236,7761,1234,7800,1226,7839,1219,7878,1216,7916,1224,7954,1234,7973,1249,7992,1273,8013,1268,8013,1245,7996,1230,7976,1219,7956,1211,7916,1213,7877,1221,7838,1229,7799,1231,7761,1222,7724,1212,7705,1197,7686,1189,7679"/>
+<area shape="rect" id="Node000212" href="$d3/d98/classNoteCCKPRangeFastLED.html" title=" " alt="" coords="1271,8091,1533,8153"/>
+<area shape="poly" id="edge137_Node000205_Node000212" title=" " alt="" coords="1189,7673,1201,7683,1220,7708,1233,7733,1240,7758,1243,7783,1238,7832,1227,7882,1215,7931,1210,7980,1212,8004,1219,8028,1231,8053,1249,8078,1273,8099,1267,8099,1245,8081,1226,8056,1214,8030,1207,8005,1205,7980,1209,7930,1221,7880,1233,7831,1237,7783,1235,7759,1228,7735,1215,7711,1197,7686,1189,7678"/>
+<area shape="rect" id="Node000213" href="$d3/d98/classNoteCCKPRangeFastLED.html" title=" " alt="" coords="1279,8176,1525,8238"/>
+<area shape="poly" id="edge138_Node000205_Node000213" title=" " alt="" coords="1189,7673,1201,7683,1213,7701,1221,7724,1229,7782,1230,7850,1226,7924,1223,7998,1223,8066,1230,8123,1238,8146,1249,8163,1263,8176,1281,8189,1276,8189,1260,8180,1245,8166,1233,8148,1225,8124,1217,8067,1217,7998,1221,7924,1224,7850,1224,7782,1216,7726,1208,7704,1197,7686,1189,7678"/>
+<area shape="rect" id="Node000214" href="$d3/d98/classNoteCCKPRangeFastLED.html" title=" " alt="" coords="1279,7078,1525,7140"/>
+<area shape="poly" id="edge139_Node000205_Node000214" title=" " alt="" coords="1045,7611,1061,7518,1076,7458,1096,7393,1122,7327,1155,7262,1196,7202,1245,7149,1280,7129,1276,7133,1248,7153,1200,7205,1160,7265,1127,7329,1101,7395,1081,7459,1066,7519,1050,7613"/>
+<area shape="rect" id="Node000215" href="$d7/d5f/classNoteCCKPRangeLEDs.html" title=" " alt="" coords="1300,7163,1504,7225"/>
+<area shape="poly" id="edge140_Node000205_Node000215" title=" " alt="" coords="1049,7611,1070,7533,1107,7431,1133,7377,1165,7325,1202,7277,1245,7235,1270,7218,1301,7207,1297,7211,1273,7223,1248,7239,1206,7280,1169,7328,1138,7380,1112,7433,1075,7535,1053,7614"/>
+<area shape="rect" id="Node000216" href="$d7/d5f/classNoteCCKPRangeLEDs.html" title=" " alt="" coords="1276,7248,1528,7310"/>
+<area shape="poly" id="edge141_Node000205_Node000216" title=" " alt="" coords="1053,7612,1079,7549,1120,7470,1145,7429,1175,7389,1208,7352,1245,7320,1278,7303,1274,7307,1248,7324,1212,7356,1179,7392,1150,7432,1124,7472,1084,7551,1058,7614"/>
+<area shape="rect" id="Node000217" href="$d7/d5f/classNoteCCKPRangeLEDs.html" title=" " alt="" coords="1284,7334,1520,7396"/>
+<area shape="poly" id="edge142_Node000205_Node000217" title=" " alt="" coords="1061,7613,1092,7566,1134,7509,1185,7453,1245,7405,1286,7387,1282,7391,1248,7410,1189,7457,1138,7513,1096,7569,1066,7616"/>
+<area shape="rect" id="Node000218" href="$da/def/classNoteCCKPRange.html" title="Generic base class for classes that listen for MIDI Note, Control Change and Key Pressure events on a..." alt="" coords="1313,7420,1490,7464"/>
+<area shape="poly" id="edge143_Node000205_Node000218" title=" " alt="" coords="1071,7615,1145,7543,1193,7506,1245,7474,1278,7461,1315,7453,1310,7456,1280,7466,1248,7479,1196,7510,1149,7547,1075,7618"/>
+<area shape="rect" id="Node000219" href="$d3/d98/classNoteCCKPRangeFastLED.html" title="Generic base class for classes that listen for MIDI Note, Control Change and Key Pressure events on a..." alt="" coords="1280,7489,1524,7534"/>
+<area shape="poly" id="edge144_Node000205_Node000219" title=" " alt="" coords="1092,7618,1164,7579,1246,7544,1286,7533,1282,7536,1248,7548,1166,7584,1096,7622"/>
+<area shape="rect" id="Node000220" href="$d7/d5f/classNoteCCKPRangeLEDs.html" title="Generic base class for classes that listen for MIDI Note, Control Change and Key Pressure events on a..." alt="" coords="1316,7558,1488,7603"/>
+<area shape="poly" id="edge145_Node000205_Node000220" title=" " alt="" coords="1175,7622,1318,7596,1313,7599,1178,7626"/>
+<area shape="rect" id="Node000183" href="$d2/d47/classPBValue.html" title="Class that listens for MIDI Pitch Bend events on a single address and saves their value." alt="" coords="1365,6976,1439,7004"/>
+<area shape="poly" id="edge147_Node000184_Node000183" title=" " alt="" coords="1172,6990,1366,6989,1362,6992,1175,6995"/>
+<area shape="poly" id="edge149_Node000121_Node000120" title=" " alt="" coords="1108,6537,1153,6514,1197,6488,1220,6466,1245,6446,1299,6426,1295,6430,1248,6451,1224,6470,1200,6492,1156,6519,1112,6541"/>
+<area shape="poly" id="edge150_Node000121_Node000122" title=" " alt="" coords="1155,6542,1297,6513,1292,6516,1158,6546"/>
+<area shape="poly" id="edge151_Node000121_Node000123" title=" " alt="" coords="1155,6566,1277,6567,1272,6570,1158,6571"/>
+<area shape="poly" id="edge152_Node000121_Node000124" title=" " alt="" coords="1155,6588,1302,6617,1297,6620,1157,6593"/>
+<area shape="rect" id="Node000164" href="$d4/d23/classDoublyLinkable.html" title=" " alt="" coords="940,4441,1144,4486"/>
+<area shape="rect" id="Node000163" href="$d8/d1a/classAH_1_1UpdatableCRTP.html" title=" " alt="" coords="1300,4501,1504,4546"/>
+<area shape="poly" id="edge153_Node000164_Node000163" title=" " alt="" coords="1158,4481,1302,4505,1298,4508,1161,4485"/>
+<area shape="rect" id="Node000162" href="$d1/d55/classAH_1_1Updatable.html" title=" " alt="" coords="1644,4864,1818,4892"/>
+<area shape="poly" id="edge154_Node000163_Node000162" title=" " alt="" coords="1463,4551,1513,4581,1559,4617,1617,4683,1665,4754,1702,4818,1726,4863,1720,4864,1698,4820,1661,4757,1612,4687,1555,4621,1510,4585,1465,4556"/>
+<area shape="rect" id="Node000161" href="$d9/dbf/classAudioVULEDs.html" title="A VU meter that reads from an Audio stream using the AudioAnalyzePeak class, and displays it on an LE..." alt="" coords="1962,5515,2112,5542"/>
+<area shape="poly" id="edge155_Node000162_Node000161" title=" " alt="" coords="1746,4903,2032,5514,2026,5515,1745,4909"/>
+<area shape="rect" id="Node000296" href="$d4/d23/classDoublyLinkable.html" title=" " alt="" coords="5,4348,209,4392"/>
+<area shape="rect" id="Node000294" href="$d8/d1a/classAH_1_1UpdatableCRTP.html" title=" " alt="" coords="257,4348,460,4392"/>
+<area shape="poly" id="edge156_Node000296_Node000294" title=" " alt="" coords="222,4368,258,4368,254,4372,226,4372"/>
+<area shape="rect" id="Node000295" href="$d1/d55/classAH_1_1Updatable.html" title=" " alt="" coords="556,5614,789,5641"/>
+<area shape="poly" id="edge157_Node000294_Node000295" title=" " alt="" coords="362,4405,379,4664,409,5044,430,5236,453,5404,480,5531,495,5574,510,5599,531,5615,558,5626,553,5629,529,5619,506,5602,490,5576,475,5533,448,5405,424,5236,404,5045,374,4665,361,4410"/>
+<area shape="rect" id="Node000002" href="$d1/d55/classAH_1_1Updatable.html" title="A super class for object that have to be updated regularly." alt="" coords="610,3098,736,3125"/>
+<area shape="poly" id="edge158_Node000294_Node000002" title=" " alt="" coords="366,4332,668,3123,667,3128,372,4333"/>
+<area shape="poly" id="edge284_Node000002_Node000001" title=" " alt="" coords="674,3082,835,847,844,489,857,268,868,187,875,159,883,140,913,111,952,91,949,95,916,115,888,144,880,161,873,188,862,269,849,490,840,847,679,3082"/>
+<area shape="poly" id="edge265_Node000002_Node000254" title=" " alt="" coords="673,3082,784,1543,883,226,900,209,923,197,920,201,903,213,888,228,789,1544,679,3082"/>
+<area shape="poly" id="edge266_Node000002_Node000257" title=" " alt="" coords="673,3082,782,1591,848,709,883,312,899,295,921,283,918,287,903,299,888,314,854,710,787,1591,679,3082"/>
+<area shape="poly" id="edge190_Node000002_Node000036" title=" " alt="" coords="673,3082,778,1654,844,809,868,533,883,422,917,394,914,399,888,425,874,534,849,810,783,1654,679,3082"/>
+<area shape="poly" id="edge191_Node000002_Node000039" title=" " alt="" coords="673,3082,708,2571,769,1718,835,908,862,639,874,560,883,525,917,498,914,503,888,527,879,561,868,640,840,908,775,1718,713,2571,679,3082"/>
+<area shape="poly" id="edge189_Node000002_Node000033" title=" " alt="" coords="673,3082,701,2598,753,1791,785,1378,818,1016,851,752,867,669,883,627,903,608,929,595,926,600,906,613,888,630,872,671,856,752,823,1017,790,1378,758,1792,706,2599,678,3082"/>
+<area shape="poly" id="edge192_Node000002_Node000042" title=" " alt="" coords="672,3082,686,2632,701,2275,722,1881,750,1491,786,1143,807,997,830,877,855,786,869,753,883,730,900,713,922,701,920,705,903,717,887,733,874,756,860,788,835,878,812,998,791,1144,755,1492,727,1882,706,2275,691,2632,677,3082"/>
+<area shape="poly" id="edge297_Node000002_Node000287" title=" " alt="" coords="672,3082,685,2643,699,2296,720,1913,748,1534,784,1197,805,1056,828,939,854,852,868,821,883,799,909,779,943,767,940,771,912,783,887,802,873,824,859,854,834,941,810,1057,789,1198,753,1535,725,1914,705,2296,690,2644,677,3082"/>
+<area shape="rect" id="Node000003" href="$df/db5/classBankable_1_1GenericMIDIAbsoluteEncoder.html" title=" " alt="" coords="900,1930,1184,1992"/>
+<area shape="poly" id="edge159_Node000002_Node000003" title=" " alt="" coords="673,3082,688,2870,703,2714,724,2545,752,2375,787,2218,808,2150,831,2089,856,2039,883,2002,901,1988,898,1993,887,2005,860,2042,835,2092,813,2151,792,2220,757,2376,729,2546,708,2715,693,2870,678,3083"/>
+<area shape="rect" id="Node000008" href="$df/db5/classBankable_1_1GenericMIDIAbsoluteEncoder.html" title=" " alt="" coords="937,1690,1147,1752"/>
+<area shape="poly" id="edge164_Node000002_Node000008" title=" " alt="" coords="672,3082,680,2829,692,2640,710,2432,737,2223,754,2123,773,2030,796,1945,822,1870,851,1809,883,1762,907,1742,938,1730,935,1734,910,1747,887,1765,855,1811,826,1872,801,1946,778,2031,759,2124,742,2224,715,2432,697,2640,686,2829,677,3082"/>
+<area shape="rect" id="Node000009" href="$d6/dcd/classBankable_1_1GenericMIDIRotaryEncoder.html" title=" " alt="" coords="940,2015,1144,2077"/>
+<area shape="poly" id="edge165_Node000002_Node000009" title=" " alt="" coords="673,3082,691,2884,707,2741,729,2585,757,2429,792,2285,812,2222,834,2167,858,2122,883,2087,909,2067,941,2055,938,2059,912,2072,887,2091,862,2124,839,2170,817,2224,797,2287,763,2430,734,2586,712,2741,696,2885,679,3082"/>
+<area shape="rect" id="Node000012" href="$d6/dcd/classBankable_1_1GenericMIDIRotaryEncoder.html" title=" " alt="" coords="933,1775,1151,1837"/>
+<area shape="poly" id="edge168_Node000002_Node000012" title=" " alt="" coords="672,3082,683,2844,696,2666,715,2472,742,2277,778,2097,800,2018,825,1948,852,1891,883,1847,905,1829,934,1817,931,1821,908,1833,887,1850,857,1893,830,1950,805,2019,783,2098,747,2278,720,2473,701,2667,688,2844,677,3082"/>
+<area shape="rect" id="Node000013" href="$d9/df9/classBankable_1_1MIDIButton.html" title=" " alt="" coords="939,2101,1145,2146"/>
+<area shape="poly" id="edge169_Node000002_Node000013" title=" " alt="" coords="674,3081,692,2895,709,2761,732,2616,760,2471,795,2338,814,2280,835,2230,859,2188,883,2156,909,2138,940,2127,937,2131,911,2142,887,2160,863,2191,840,2232,819,2282,800,2340,765,2472,737,2617,715,2762,698,2895,679,3082"/>
+<area shape="rect" id="Node000015" href="$d9/df9/classBankable_1_1MIDIButton.html" title=" " alt="" coords="916,2170,1168,2215"/>
+<area shape="poly" id="edge171_Node000002_Node000015" title=" " alt="" coords="674,3082,695,2907,713,2783,736,2649,765,2515,799,2393,838,2293,860,2254,884,2225,917,2205,914,2209,887,2229,864,2257,843,2295,804,2395,770,2517,742,2650,718,2784,700,2908,680,3082"/>
+<area shape="rect" id="Node000017" href="$d9/df9/classBankable_1_1MIDIButton.html" title=" " alt="" coords="910,2240,1174,2284"/>
+<area shape="poly" id="edge173_Node000002_Node000017" title=" " alt="" coords="675,3082,698,2919,741,2682,770,2560,803,2448,841,2356,862,2321,884,2295,911,2277,908,2282,887,2299,866,2324,846,2359,808,2450,775,2561,746,2683,703,2920,680,3082"/>
+<area shape="rect" id="Node000019" href="$d9/df9/classBankable_1_1MIDIButton.html" title=" " alt="" coords="895,2309,1189,2354"/>
+<area shape="poly" id="edge175_Node000002_Node000019" title=" " alt="" coords="676,3082,701,2931,745,2715,774,2604,807,2503,844,2420,863,2388,883,2364,902,2352,899,2356,887,2368,867,2391,848,2422,812,2505,779,2606,751,2716,706,2932,681,3082"/>
+<area shape="rect" id="Node000021" href="$d9/df9/classBankable_1_1MIDIButton.html" title=" " alt="" coords="939,2378,1145,2423"/>
+<area shape="poly" id="edge177_Node000002_Node000021" title=" " alt="" coords="671,3082,676,2962,686,2879,703,2787,729,2691,767,2597,790,2552,818,2509,849,2470,884,2433,909,2416,940,2405,937,2410,912,2421,887,2437,853,2473,822,2512,795,2555,772,2599,734,2693,708,2788,691,2880,682,2963,676,3082"/>
+<area shape="rect" id="Node000023" href="$d9/df9/classBankable_1_1MIDIButton.html" title=" " alt="" coords="939,2448,1145,2492"/>
+<area shape="poly" id="edge179_Node000002_Node000023" title=" " alt="" coords="672,3082,682,2973,693,2898,712,2816,739,2731,775,2647,823,2570,852,2535,884,2503,909,2486,940,2475,937,2479,912,2490,887,2507,855,2538,827,2573,780,2650,744,2733,717,2817,699,2899,687,2973,677,3082"/>
+<area shape="rect" id="Node000025" href="$df/dca/classBankable_1_1MIDIButtonLatched.html" title=" " alt="" coords="942,2516,1142,2578"/>
+<area shape="poly" id="edge181_Node000002_Node000025" title=" " alt="" coords="674,3082,690,2986,704,2923,725,2853,752,2782,787,2711,830,2645,884,2588,910,2570,943,2558,940,2562,913,2575,887,2592,835,2649,791,2714,757,2784,730,2855,709,2924,695,2987,680,3082"/>
+<area shape="rect" id="Node000027" href="$df/dca/classBankable_1_1MIDIButtonLatched.html" title=" " alt="" coords="942,2602,1142,2664"/>
+<area shape="poly" id="edge183_Node000002_Node000027" title=" " alt="" coords="677,3082,697,3000,736,2890,763,2831,797,2773,837,2720,884,2673,911,2656,943,2644,940,2649,913,2661,887,2677,841,2723,801,2776,768,2834,741,2892,702,3002,682,3083"/>
+<area shape="rect" id="Node000029" href="$d3/d0b/classBankable_1_1MIDIButtonLatching.html" title=" " alt="" coords="913,2688,1171,2732"/>
+<area shape="poly" id="edge185_Node000002_Node000029" title=" " alt="" coords="679,3082,703,3011,744,2919,771,2870,804,2823,841,2780,884,2742,914,2727,911,2731,887,2747,845,2784,808,2826,776,2873,749,2922,708,3013,685,3083"/>
+<area shape="rect" id="Node000031" href="$d3/d0b/classBankable_1_1MIDIButtonLatching.html" title=" " alt="" coords="937,2826,1147,2888"/>
+<area shape="poly" id="edge187_Node000002_Node000031" title=" " alt="" coords="690,3084,723,3042,768,2992,823,2941,884,2897,938,2875,935,2879,887,2902,826,2945,772,2996,727,3046,695,3086"/>
+<area shape="rect" id="Node000045" href="$dc/d22/classBankable_1_1MIDIButtons.html" title=" " alt="" coords="924,2912,1160,2956"/>
+<area shape="poly" id="edge193_Node000002_Node000045" title=" " alt="" coords="700,3086,780,3025,831,2993,884,2966,925,2953,922,2957,886,2971,833,2998,783,3030,704,3089"/>
+<area shape="rect" id="Node000047" href="$dc/d22/classBankable_1_1MIDIButtons.html" title=" " alt="" coords="918,2981,1166,3026"/>
+<area shape="poly" id="edge195_Node000002_Node000047" title=" " alt="" coords="723,3090,800,3062,885,3035,932,3024,929,3028,886,3041,801,3067,728,3093"/>
+<area shape="rect" id="Node000049" href="$da/d96/classBankable_1_1MIDIChordButton.html" title=" " alt="" coords="947,3050,1137,3095"/>
+<area shape="poly" id="edge197_Node000002_Node000049" title=" " alt="" coords="749,3101,948,3081,945,3085,753,3105"/>
+<area shape="rect" id="Node000051" href="$db/ddc/classBankable_1_1MIDIFilteredAnalog.html" title=" " alt="" coords="937,3119,1147,3181"/>
+<area shape="poly" id="edge199_Node000002_Node000051" title=" " alt="" coords="750,3117,939,3137,935,3141,753,3122"/>
+<area shape="rect" id="Node000053" href="$db/ddc/classBankable_1_1MIDIFilteredAnalog.html" title=" " alt="" coords="929,3395,1155,3457"/>
+<area shape="poly" id="edge201_Node000002_Node000053" title=" " alt="" coords="687,3137,719,3190,763,3256,820,3324,852,3354,887,3381,931,3404,927,3406,884,3386,848,3359,816,3327,759,3259,715,3193,688,3142"/>
+<area shape="rect" id="Node000055" href="$db/ddc/classBankable_1_1MIDIFilteredAnalog.html" title=" " alt="" coords="929,3480,1155,3542"/>
+<area shape="poly" id="edge203_Node000002_Node000055" title=" " alt="" coords="682,3138,710,3207,751,3296,778,3342,810,3388,846,3430,887,3466,931,3491,926,3493,884,3471,842,3434,806,3391,774,3345,746,3298,705,3209,683,3143"/>
+<area shape="rect" id="Node000057" href="$db/ddc/classBankable_1_1MIDIFilteredAnalog.html" title=" " alt="" coords="941,3566,1143,3628"/>
+<area shape="poly" id="edge205_Node000002_Node000057" title=" " alt="" coords="679,3138,702,3222,740,3333,767,3393,800,3451,840,3505,887,3552,913,3569,943,3581,939,3584,910,3573,884,3556,836,3509,796,3454,762,3395,735,3335,696,3223,679,3143"/>
+<area shape="rect" id="Node000059" href="$d1/d2f/classBankable_1_1MIDIIncrementDecrementButtons.html" title=" " alt="" coords="911,3651,1173,3713"/>
+<area shape="poly" id="edge207_Node000002_Node000059" title=" " alt="" coords="677,3138,694,3236,709,3300,729,3370,756,3443,791,3514,834,3580,887,3637,913,3655,908,3658,884,3641,830,3583,786,3516,751,3445,724,3372,703,3301,689,3237,677,3143"/>
+<area shape="rect" id="Node000061" href="$d1/d2f/classBankable_1_1MIDIIncrementDecrementButtons.html" title=" " alt="" coords="890,3736,1194,3798"/>
+<area shape="poly" id="edge209_Node000002_Node000061" title=" " alt="" coords="675,3138,688,3250,700,3324,718,3407,745,3492,781,3576,828,3654,856,3690,887,3723,902,3735,897,3737,884,3727,852,3694,824,3658,776,3578,740,3494,713,3408,694,3325,682,3250,675,3143"/>
+<area shape="rect" id="Node000063" href="$d2/db7/classBankable_1_1SmartMIDIFilteredAnalog.html" title=" " alt="" coords="936,3822,1148,3884"/>
+<area shape="poly" id="edge211_Node000002_Node000063" title=" " alt="" coords="674,3138,681,3263,691,3348,708,3442,734,3541,771,3638,795,3684,822,3729,852,3770,887,3808,910,3825,938,3838,934,3841,908,3830,884,3812,848,3774,817,3732,790,3687,766,3640,729,3542,703,3443,686,3349,676,3263,673,3143"/>
+<area shape="rect" id="Node000065" href="$d2/db7/classBankable_1_1SmartMIDIFilteredAnalog.html" title=" " alt="" coords="936,3907,1148,3969"/>
+<area shape="poly" id="edge213_Node000002_Node000065" title=" " alt="" coords="678,3138,705,3297,749,3524,778,3641,811,3748,848,3835,867,3868,887,3893,910,3911,938,3924,933,3926,907,3915,883,3897,863,3871,843,3837,806,3749,773,3642,744,3525,700,3298,678,3143"/>
+<area shape="rect" id="Node000067" href="$df/d5d/classGenericMIDIAbsoluteEncoder.html" title=" " alt="" coords="937,3993,1147,4038"/>
+<area shape="poly" id="edge215_Node000002_Node000067" title=" " alt="" coords="677,3138,701,3312,719,3434,742,3566,771,3696,805,3816,844,3914,865,3951,887,3979,910,3995,939,4007,934,4010,908,4000,884,3983,860,3954,839,3916,800,3818,766,3698,737,3567,714,3435,696,3313,677,3143"/>
+<area shape="rect" id="Node000070" href="$df/d5d/classGenericMIDIAbsoluteEncoder.html" title=" " alt="" coords="937,2757,1147,2802"/>
+<area shape="poly" id="edge218_Node000002_Node000070" title=" " alt="" coords="683,3082,711,3024,754,2951,812,2875,846,2841,884,2812,909,2798,938,2789,935,2794,911,2803,887,2816,850,2845,816,2879,758,2953,716,3027,688,3084"/>
+<area shape="rect" id="Node000071" href="$d0/d9e/classGenericMIDIRotaryEncoder.html" title=" " alt="" coords="944,4062,1140,4107"/>
+<area shape="poly" id="edge219_Node000002_Node000071" title=" " alt="" coords="677,3138,698,3325,715,3457,738,3599,766,3741,801,3871,820,3928,841,3977,863,4018,887,4048,913,4067,946,4079,941,4082,911,4071,884,4052,859,4021,836,3980,815,3930,795,3873,761,3742,733,3600,710,3457,693,3325,676,3144"/>
+<area shape="rect" id="Node000073" href="$d0/d9e/classGenericMIDIRotaryEncoder.html" title=" " alt="" coords="944,4132,1140,4176"/>
+<area shape="poly" id="edge221_Node000002_Node000073" title=" " alt="" coords="676,3138,696,3336,712,3478,734,3632,762,3785,796,3926,816,3987,838,4041,862,4085,887,4117,913,4136,946,4148,941,4151,911,4141,883,4121,857,4088,833,4043,811,3989,791,3927,757,3786,728,3633,707,3479,690,3337,676,3143"/>
+<area shape="rect" id="Node000075" href="$d0/d04/classGenericSelector.html" title=" " alt="" coords="965,5445,1119,5490"/>
+<area shape="poly" id="edge223_Node000002_Node000075" title=" " alt="" coords="675,3138,690,3581,704,3930,725,4315,753,4695,789,5034,810,5175,833,5292,859,5379,873,5410,887,5431,903,5445,923,5455,967,5467,962,5470,921,5460,900,5449,883,5434,868,5412,854,5381,828,5293,805,5176,783,5034,748,4696,720,4315,699,3931,685,3581,674,3143"/>
+<area shape="rect" id="Node000077" href="$d0/d04/classGenericSelector.html" title=" " alt="" coords="966,5738,1118,5783"/>
+<area shape="poly" id="edge224_Node000002_Node000077" title=" " alt="" coords="675,3138,704,3648,754,4499,786,4936,819,5318,836,5473,854,5596,871,5682,879,5709,887,5724,904,5739,923,5749,968,5761,963,5763,921,5754,901,5743,883,5728,874,5711,866,5684,849,5597,831,5473,814,5318,780,4937,749,4500,699,3648,675,3143"/>
+<area shape="rect" id="Node000078" href="$d0/d04/classGenericSelector.html" title=" " alt="" coords="959,5583,1125,5645"/>
+<area shape="poly" id="edge225_Node000002_Node000078" title=" " alt="" coords="675,3138,689,3605,703,3975,723,4382,751,4786,768,4974,787,5146,808,5296,832,5421,859,5514,873,5547,887,5570,902,5584,919,5594,961,5609,956,5611,917,5599,899,5588,883,5573,868,5549,854,5515,827,5422,803,5297,781,5146,762,4974,745,4786,718,4382,698,3975,684,3605,674,3144"/>
+<area shape="rect" id="Node000092" href="$d0/d04/classGenericSelector.html" title=" " alt="" coords="946,5514,1138,5559"/>
+<area shape="poly" id="edge235_Node000002_Node000092" title=" " alt="" coords="675,3138,689,3593,703,3953,723,4349,751,4741,768,4924,787,5091,808,5237,832,5357,859,5447,873,5478,887,5500,914,5521,948,5533,944,5536,912,5525,883,5504,868,5481,854,5448,827,5358,803,5237,781,5091,762,4924,745,4742,718,4349,698,3953,684,3593,674,3143"/>
+<area shape="rect" id="Node000232" href="$d0/d04/classGenericSelector.html" title=" " alt="" coords="946,5669,1138,5714"/>
+<area shape="poly" id="edge245_Node000002_Node000232" title=" " alt="" coords="675,3138,687,3620,699,4003,719,4425,746,4844,763,5039,782,5217,804,5373,829,5502,857,5598,872,5631,887,5655,914,5675,948,5688,944,5691,912,5680,883,5658,867,5634,852,5599,824,5503,799,5374,777,5218,757,5039,740,4844,713,4426,694,4003,682,3620,674,3144"/>
+<area shape="rect" id="Node000235" href="$d0/d04/classGenericSelector.html" title=" " alt="" coords="935,5808,1149,5852"/>
+<area shape="poly" id="edge248_Node000002_Node000235" title=" " alt="" coords="676,3138,712,3669,773,4556,838,5398,867,5678,878,5759,888,5794,909,5811,937,5824,932,5826,906,5816,883,5797,873,5760,861,5678,833,5399,767,4556,707,3669,676,3143"/>
+<area shape="rect" id="Node000240" href="$d6/d72/classMIDIButton.html" title=" " alt="" coords="927,4200,1157,4228"/>
+<area shape="poly" id="edge251_Node000002_Node000240" title=" " alt="" coords="675,3138,692,3349,707,3501,727,3667,755,3832,790,3982,811,4048,834,4105,860,4152,887,4187,906,4200,929,4211,924,4213,903,4205,883,4191,855,4155,829,4108,806,4050,785,3984,750,3833,722,3667,701,3502,687,3350,675,3144"/>
+<area shape="rect" id="Node000242" href="$d6/d72/classMIDIButton.html" title=" " alt="" coords="920,4631,1164,4658"/>
+<area shape="poly" id="edge253_Node000002_Node000242" title=" " alt="" coords="674,3138,678,3422,686,3634,701,3868,726,4104,744,4216,764,4320,789,4415,817,4498,850,4566,887,4616,903,4629,922,4639,917,4641,900,4633,883,4620,845,4569,812,4500,784,4417,759,4322,738,4217,721,4105,696,3869,681,3634,673,3422,673,3144"/>
+<area shape="rect" id="Node000244" href="$d6/d72/classMIDIButton.html" title=" " alt="" coords="935,4682,1149,4727"/>
+<area shape="poly" id="edge255_Node000002_Node000244" title=" " alt="" coords="674,3138,678,3428,686,3648,701,3890,726,4134,743,4250,764,4359,788,4458,817,4544,850,4615,887,4668,909,4685,937,4698,933,4700,907,4690,883,4672,845,4618,812,4546,783,4459,758,4360,738,4251,721,4135,695,3890,680,3648,673,3429,673,3143"/>
+<area shape="rect" id="Node000246" href="$d3/d88/classMIDIButtonLatched.html" title=" " alt="" coords="964,4752,1120,4796"/>
+<area shape="poly" id="edge257_Node000002_Node000246" title=" " alt="" coords="676,3138,701,3462,746,3972,776,4234,810,4467,828,4563,847,4643,867,4702,887,4738,903,4751,922,4761,966,4773,961,4776,920,4766,900,4756,883,4741,862,4704,842,4645,823,4565,804,4467,770,4235,741,3973,696,3462,676,3143"/>
+<area shape="rect" id="Node000248" href="$d3/d88/classMIDIButtonLatched.html" title=" " alt="" coords="962,4821,1122,4866"/>
+<area shape="poly" id="edge259_Node000002_Node000248" title=" " alt="" coords="676,3138,700,3474,744,4007,773,4281,807,4523,826,4625,846,4708,866,4770,887,4807,903,4820,921,4830,964,4842,960,4845,919,4835,900,4825,883,4810,861,4772,841,4709,821,4626,802,4524,768,4281,738,4007,694,3474,676,3143"/>
+<area shape="rect" id="Node000250" href="$d8/de1/classMIDIButtonLatching.html" title=" " alt="" coords="963,4890,1121,4935"/>
+<area shape="poly" id="edge261_Node000002_Node000250" title=" " alt="" coords="676,3138,699,3485,717,3751,742,4041,771,4326,805,4580,824,4686,844,4773,865,4838,887,4876,903,4890,922,4900,965,4912,961,4915,920,4905,900,4894,883,4880,861,4840,839,4774,819,4687,800,4581,766,4327,736,4041,712,3751,693,3486,675,3143"/>
+<area shape="rect" id="Node000252" href="$d8/de1/classMIDIButtonLatching.html" title=" " alt="" coords="957,4960,1127,5004"/>
+<area shape="poly" id="edge263_Node000002_Node000252" title=" " alt="" coords="675,3138,697,3498,716,3774,739,4075,769,4373,803,4637,822,4747,843,4838,865,4905,887,4946,902,4958,919,4968,959,4980,954,4983,917,4973,899,4963,883,4949,860,4907,838,4839,817,4748,798,4638,763,4373,734,4076,710,3774,692,3498,675,3143"/>
+<area shape="rect" id="Node000260" href="$d2/d87/classMIDIButtons.html" title=" " alt="" coords="929,5029,1155,5074"/>
+<area shape="poly" id="edge267_Node000002_Node000260" title=" " alt="" coords="675,3138,696,3510,714,3796,737,4110,766,4419,801,4694,821,4808,842,4903,864,4973,876,4998,887,5015,906,5031,931,5043,926,5045,904,5035,883,5018,871,5000,859,4975,836,4904,815,4809,796,4694,761,4420,732,4110,709,3797,691,3510,675,3143"/>
+<area shape="rect" id="Node000262" href="$d2/d87/classMIDIButtons.html" title=" " alt="" coords="947,5098,1137,5143"/>
+<area shape="poly" id="edge269_Node000002_Node000262" title=" " alt="" coords="675,3138,695,3522,712,3819,735,4144,764,4465,799,4750,819,4870,840,4968,863,5041,875,5066,887,5084,914,5104,949,5117,944,5120,912,5109,883,5088,870,5069,858,5043,835,4969,814,4871,794,4751,759,4466,730,4144,707,3819,690,3522,675,3143"/>
+<area shape="rect" id="Node000264" href="$dd/d29/classMIDIChordButton.html" title=" " alt="" coords="947,5168,1137,5212"/>
+<area shape="poly" id="edge271_Node000002_Node000264" title=" " alt="" coords="675,3138,694,3534,711,3841,733,4178,762,4511,797,4807,817,4931,839,5033,862,5108,875,5135,887,5153,914,5174,949,5186,944,5189,912,5179,883,5157,870,5138,857,5110,834,5034,812,4932,792,4808,757,4512,728,4178,705,3841,689,3534,675,3143"/>
+<area shape="rect" id="Node000266" href="$d5/d8e/classMIDIFilteredAnalog.html" title=" " alt="" coords="948,5237,1136,5282"/>
+<area shape="poly" id="edge273_Node000002_Node000266" title=" " alt="" coords="675,3138,693,3546,709,3864,731,4213,760,4557,795,4864,815,4992,838,5097,862,5176,874,5204,887,5223,915,5244,950,5256,945,5259,913,5248,883,5227,870,5206,857,5178,832,5099,810,4993,790,4865,754,4558,726,4213,704,3864,688,3546,675,3144"/>
+<area shape="rect" id="Node000268" href="$d5/d8e/classMIDIFilteredAnalog.html" title=" " alt="" coords="938,5306,1146,5351"/>
+<area shape="poly" id="edge275_Node000002_Node000268" title=" " alt="" coords="675,3138,692,3559,708,3887,729,4247,757,4604,793,4921,814,5053,836,5162,861,5244,874,5272,887,5292,911,5311,940,5323,935,5326,908,5315,883,5296,869,5275,856,5246,831,5164,808,5054,788,4922,752,4604,724,4248,702,3887,687,3559,675,3144"/>
+<area shape="rect" id="Node000270" href="$dc/dc2/classMIDIIncrementDecrementButtons.html" title=" " alt="" coords="894,1861,1190,1906"/>
+<area shape="poly" id="edge277_Node000002_Node000270" title=" " alt="" coords="672,3082,684,2854,697,2686,717,2503,744,2319,780,2150,802,2075,826,2010,853,1957,883,1916,900,1904,898,1909,887,1920,858,1959,831,2012,807,2077,785,2151,749,2320,722,2504,703,2687,689,2855,678,3082"/>
+<area shape="rect" id="Node000272" href="$df/db5/classBankable_1_1GenericMIDIAbsoluteEncoder.html" title="An abstract class for rotary encoders that send absolute MIDI events." alt="" coords="924,812,1160,874"/>
+<area shape="poly" id="edge279_Node000002_Node000272" title=" " alt="" coords="672,3082,687,2659,703,2324,724,1957,753,1593,788,1268,809,1132,831,1020,856,936,869,906,883,884,901,868,925,856,923,861,905,872,887,888,874,908,861,938,837,1022,814,1133,793,1269,758,1593,730,1957,708,2325,692,2659,677,3082"/>
+<area shape="rect" id="Node000273" href="$d6/dcd/classBankable_1_1GenericMIDIRotaryEncoder.html" title="An abstract class for rotary encoders that send MIDI events and that can be added to a Bank." alt="" coords="932,898,1152,943"/>
+<area shape="poly" id="edge280_Node000002_Node000273" title=" " alt="" coords="672,3082,687,2669,703,2345,725,1989,753,1637,788,1323,809,1192,832,1084,856,1003,869,974,883,954,905,936,933,925,930,929,908,940,887,957,874,977,861,1005,837,1085,814,1193,794,1324,758,1637,730,1989,708,2345,693,2669,677,3082"/>
+<area shape="rect" id="Node000274" href="$d9/df9/classBankable_1_1MIDIButton.html" title="An abstract class for momentary push buttons that send MIDI events." alt="" coords="943,968,1141,1012"/>
+<area shape="poly" id="edge281_Node000002_Node000274" title=" " alt="" coords="672,3082,688,2681,705,2367,727,2023,755,1682,790,1380,811,1253,833,1149,857,1071,870,1043,883,1023,910,1002,944,991,941,995,912,1007,887,1026,874,1045,862,1073,838,1150,816,1254,796,1381,761,1683,732,2023,710,2367,694,2681,678,3082"/>
+<area shape="rect" id="Node000275" href="$df/dca/classBankable_1_1MIDIButtonLatched.html" title="A class for momentary buttons and switches that send MIDI events." alt="" coords="945,1036,1139,1098"/>
+<area shape="poly" id="edge282_Node000002_Node000275" title=" " alt="" coords="672,3082,690,2696,708,2396,731,2067,760,1741,795,1451,814,1330,836,1230,859,1155,871,1128,883,1108,911,1086,946,1073,943,1077,914,1091,887,1112,875,1130,864,1156,841,1231,820,1331,800,1452,765,1741,736,2067,713,2396,696,2697,678,3082"/>
+<area shape="rect" id="Node000276" href="$d3/d0b/classBankable_1_1MIDIButtonLatching.html" title="A class for latching buttons and switches that send MIDI events." alt="" coords="947,1122,1137,1167"/>
+<area shape="poly" id="edge283_Node000002_Node000276" title=" " alt="" coords="673,3082,691,2708,708,2417,731,2099,760,1785,795,1506,815,1390,836,1294,859,1222,871,1196,883,1177,912,1156,948,1145,945,1149,915,1161,887,1181,875,1199,864,1224,841,1295,820,1391,800,1507,766,1786,737,2100,713,2418,696,2708,678,3082"/>
+<area shape="rect" id="Node000277" href="$dc/d22/classBankable_1_1MIDIButtons.html" title="An abstract class for momentary push buttons that send MIDI events." alt="" coords="939,1192,1145,1236"/>
+<area shape="poly" id="edge285_Node000002_Node000277" title=" " alt="" coords="673,3082,692,2720,710,2440,733,2134,763,1831,797,1563,817,1451,837,1358,859,1289,883,1247,908,1227,940,1216,937,1220,911,1232,887,1250,864,1291,842,1360,822,1452,802,1564,768,1832,739,2134,715,2440,697,2720,678,3082"/>
+<area shape="rect" id="Node000278" href="$da/d96/classBankable_1_1MIDIChordButton.html" title="An abstract class for momentary push buttons that send multiple MIDI events." alt="" coords="938,1260,1146,1288"/>
+<area shape="poly" id="edge286_Node000002_Node000278" title=" " alt="" coords="673,3081,692,2727,710,2454,733,2157,762,1863,797,1603,816,1494,837,1405,859,1338,883,1298,908,1279,940,1270,936,1274,911,1284,887,1301,864,1340,842,1406,822,1495,802,1604,768,1864,739,2157,715,2455,697,2728,678,3082"/>
+<area shape="rect" id="Node000279" href="$db/ddc/classBankable_1_1MIDIFilteredAnalog.html" title="A class for potentiometers and faders that send MIDI events and can be added to a Bank." alt="" coords="947,1312,1137,1356"/>
+<area shape="poly" id="edge287_Node000002_Node000279" title=" " alt="" coords="673,3082,694,2740,713,2479,737,2193,766,1911,801,1661,820,1557,840,1471,861,1406,883,1367,912,1346,949,1334,945,1338,915,1350,887,1370,866,1408,845,1472,825,1558,806,1662,772,1912,742,2193,718,2479,699,2741,678,3082"/>
+<area shape="rect" id="Node000280" href="$d1/d2f/classBankable_1_1MIDIIncrementDecrementButtons.html" title="An abstract class for two buttons that send incremental MIDI events." alt="" coords="922,1380,1162,1442"/>
+<area shape="poly" id="edge288_Node000002_Node000280" title=" " alt="" coords="673,3082,696,2756,741,2237,771,1970,805,1732,823,1633,842,1551,862,1490,883,1452,901,1437,923,1425,921,1430,904,1441,887,1456,867,1492,847,1553,828,1634,810,1733,776,1970,746,2237,701,2757,678,3082"/>
+<area shape="rect" id="Node000281" href="$d2/db7/classBankable_1_1SmartMIDIFilteredAnalog.html" title="A class for potentiometers and faders that send MIDI events." alt="" coords="940,1466,1144,1528"/>
+<area shape="poly" id="edge289_Node000002_Node000281" title=" " alt="" coords="671,3082,674,2793,682,2572,697,2328,723,2082,740,1965,760,1854,785,1754,813,1666,846,1593,883,1538,909,1517,941,1504,938,1509,911,1522,887,1541,850,1596,818,1668,790,1755,766,1856,745,1965,728,2083,702,2328,687,2572,679,2793,676,3082"/>
+<area shape="rect" id="Node000282" href="$df/d5d/classGenericMIDIAbsoluteEncoder.html" title="An abstract class for rotary encoders that send absolute MIDI events." alt="" coords="937,1552,1147,1596"/>
+<area shape="poly" id="edge290_Node000002_Node000282" title=" " alt="" coords="671,3082,675,2803,683,2591,699,2358,724,2123,741,2011,762,1907,786,1811,814,1728,846,1659,883,1607,907,1588,938,1577,935,1581,910,1593,887,1611,851,1662,819,1730,791,1813,767,1908,747,2012,729,2124,704,2359,688,2592,680,2803,676,3082"/>
+<area shape="rect" id="Node000283" href="$d0/d9e/classGenericMIDIRotaryEncoder.html" title="An abstract class for rotary encoders that send MIDI events." alt="" coords="944,1621,1140,1666"/>
+<area shape="poly" id="edge291_Node000002_Node000283" title=" " alt="" coords="671,3082,677,2815,686,2613,703,2391,729,2167,746,2061,766,1961,789,1870,817,1791,848,1726,883,1676,911,1656,945,1645,942,1649,913,1661,887,1680,852,1728,822,1793,795,1872,771,1962,751,2062,734,2168,708,2391,691,2613,682,2815,677,3082"/>
+<area shape="rect" id="Node000238" href="$d0/d04/classGenericSelector.html" title=" " alt="" coords="965,5376,1119,5420"/>
+<area shape="poly" id="edge292_Node000002_Node000238" title=" " alt="" coords="675,3138,691,3570,706,3909,727,4281,755,4650,791,4977,812,5114,835,5227,860,5311,873,5341,887,5362,904,5376,923,5386,967,5398,962,5400,921,5391,900,5380,883,5365,869,5344,855,5313,830,5229,806,5115,786,4978,750,4650,722,4281,701,3909,686,3570,675,3144"/>
+<area shape="rect" id="Node000284" href="$d6/d72/classMIDIButton.html" title="An abstract class for momentary push buttons that send MIDI events." alt="" coords="957,3206,1127,3233"/>
+<area shape="poly" id="edge294_Node000002_Node000284" title=" " alt="" coords="718,3130,797,3161,886,3190,959,3207,955,3210,885,3195,795,3166,721,3134"/>
+<area shape="rect" id="Node000285" href="$d3/d88/classMIDIButtonLatched.html" title="A class for momentary buttons and switches that send MIDI events." alt="" coords="964,3257,1120,3302"/>
+<area shape="poly" id="edge295_Node000002_Node000285" title=" " alt="" coords="703,3133,785,3188,834,3217,886,3242,925,3255,965,3266,961,3269,923,3260,884,3247,832,3222,782,3193,705,3138"/>
+<area shape="rect" id="Node000286" href="$d8/de1/classMIDIButtonLatching.html" title="A class for latching buttons and switches that send MIDI events." alt="" coords="967,3326,1117,3371"/>
+<area shape="poly" id="edge296_Node000002_Node000286" title=" " alt="" coords="692,3135,728,3175,772,3223,826,3271,887,3312,926,3328,969,3339,965,3342,925,3333,884,3316,823,3276,769,3227,724,3179,694,3140"/>
+<area shape="rect" id="Node000289" href="$d2/d87/classMIDIButtons.html" title="An abstract class for momentary push buttons that send MIDI events." alt="" coords="959,4252,1125,4296"/>
+<area shape="poly" id="edge298_Node000002_Node000289" title=" " alt="" coords="675,3138,692,3357,706,3515,726,3688,754,3861,789,4020,810,4090,834,4150,859,4200,887,4237,903,4250,920,4260,961,4272,957,4275,918,4264,900,4255,883,4241,855,4203,829,4153,805,4092,784,4022,749,3862,721,3689,701,3516,686,3357,675,3143"/>
+<area shape="rect" id="Node000290" href="$dd/d29/classMIDIChordButton.html" title="An abstract class for momentary push buttons that send multiple MIDI events." alt="" coords="938,4320,1146,4348"/>
+<area shape="poly" id="edge299_Node000002_Node000290" title=" " alt="" coords="675,3138,688,3370,701,3539,720,3723,747,3908,783,4077,805,4151,829,4215,857,4268,887,4307,911,4323,940,4334,935,4336,908,4328,884,4311,852,4271,824,4218,800,4153,778,4079,742,3909,715,3724,695,3539,683,3370,675,3144"/>
+<area shape="rect" id="Node000291" href="$d5/d8e/classMIDIFilteredAnalog.html" title="A class for potentiometers and faders that send MIDI events." alt="" coords="969,4372,1115,4416"/>
+<area shape="poly" id="edge300_Node000002_Node000291" title=" " alt="" coords="675,3138,688,3378,700,3553,719,3745,746,3938,782,4115,804,4193,829,4260,857,4316,887,4357,905,4372,925,4382,971,4393,967,4396,923,4387,902,4376,883,4361,852,4319,824,4262,799,4194,777,4116,741,3939,714,3746,695,3554,682,3378,675,3144"/>
+<area shape="rect" id="Node000292" href="$dc/dc2/classMIDIIncrementDecrementButtons.html" title="An abstract class for two buttons that send incremental MIDI events." alt="" coords="922,4510,1162,4555"/>
+<area shape="poly" id="edge301_Node000002_Node000292" title=" " alt="" coords="674,3138,683,3400,694,3595,711,3810,737,4025,754,4128,774,4224,797,4311,823,4387,854,4449,887,4496,904,4510,924,4521,919,4523,901,4514,883,4500,849,4452,819,4389,792,4312,769,4225,749,4129,732,4026,705,3810,688,3596,678,3401,674,3143"/>
+<area shape="rect" id="Node000293" href="$d4/de3/classVolumeControl.html" title="A class for controlling the volume of AudioMixer4 objects using a potentiometer." alt="" coords="963,4579,1121,4606"/>
+<area shape="poly" id="edge302_Node000002_Node000293" title=" " alt="" coords="674,3138,680,3413,688,3618,704,3844,729,4072,746,4180,767,4281,791,4372,819,4452,851,4517,887,4565,903,4578,922,4587,965,4596,961,4599,920,4592,901,4583,883,4569,846,4520,814,4454,786,4374,762,4282,741,4181,724,4072,698,3845,683,3618,674,3413,674,3143"/>
+<area shape="rect" id="Node000004" href="$d7/d2c/classBankable_1_1CCAbsoluteEncoder.html" title="A class of MIDIOutputElements that read the input of a quadrature (rotary) encoder and send out absol..." alt="" coords="1322,1894,1482,1939"/>
+<area shape="poly" id="edge160_Node000003_Node000004" title=" " alt="" coords="1197,1940,1324,1925,1320,1928,1201,1943"/>
+<area shape="rect" id="Node000005" href="$da/d5c/classBankable_1_1ManyAddresses_1_1CCAbsoluteEncoder.html" title="A class of MIDIOutputElements that read the input of a quadrature (rotary) encoder and send out absol..." alt="" coords="1322,1964,1482,2008"/>
+<area shape="poly" id="edge161_Node000003_Node000005" title=" " alt="" coords="1197,1970,1324,1979,1320,1982,1201,1974"/>
+<area shape="rect" id="Node000006" href="$d5/dd6/classBankable_1_1ManyAddresses_1_1PBAbsoluteEncoder.html" title="A class of MIDIOutputElements that read the input of a quadrature (rotary) encoder and send out absol..." alt="" coords="1323,1756,1481,1800"/>
+<area shape="poly" id="edge162_Node000003_Node000006" title=" " alt="" coords="1193,1919,1197,1916,1208,1904,1215,1891,1220,1864,1225,1837,1233,1824,1245,1811,1281,1790,1324,1780,1320,1784,1283,1795,1248,1815,1237,1827,1230,1839,1225,1866,1220,1893,1213,1907,1201,1920,1198,1922"/>
+<area shape="rect" id="Node000007" href="$d1/d38/classBankable_1_1PBAbsoluteEncoder.html" title="A class of MIDIOutputElements that read the input of a quadrature (rotary) encoder and send out absol..." alt="" coords="1323,1825,1481,1870"/>
+<area shape="poly" id="edge163_Node000003_Node000007" title=" " alt="" coords="1185,1922,1197,1916,1221,1898,1231,1889,1246,1880,1283,1866,1324,1856,1320,1860,1285,1871,1248,1884,1234,1893,1224,1902,1200,1920,1189,1925"/>
+<area shape="rect" id="Node000010" href="$da/d40/classBankable_1_1CCRotaryEncoder.html" title="A class of MIDIOutputElements that read the input of a quadrature (rotary) encoder and send out relat..." alt="" coords="1335,2032,1469,2060"/>
+<area shape="poly" id="edge166_Node000009_Node000010" title=" " alt="" coords="1158,2044,1336,2044,1332,2048,1162,2048"/>
+<area shape="rect" id="Node000011" href="$d4/da8/classBankable_1_1ManyAddresses_1_1CCRotaryEncoder.html" title="A class of MIDIOutputElements that read the input of a quadrature (rotary) encoder and send out relat..." alt="" coords="1284,2084,1520,2112"/>
+<area shape="poly" id="edge167_Node000009_Node000011" title=" " alt="" coords="1158,2061,1303,2082,1299,2085,1161,2065"/>
+<area shape="rect" id="Node000014" href="$d1/dd4/classBankable_1_1CCButton.html" title="A class of MIDIOutputElements that read the input of a momentary push button or switch,..." alt="" coords="1361,2136,1443,2164"/>
+<area shape="poly" id="edge170_Node000013_Node000014" title=" " alt="" coords="1159,2130,1362,2145,1358,2149,1162,2134"/>
+<area shape="rect" id="Node000016" href="$d0/de3/classBankable_1_1ManyAddresses_1_1CCButton.html" title="A class of MIDIOutputElements that read the input of a momentary push button or switch,..." alt="" coords="1310,2188,1494,2216"/>
+<area shape="poly" id="edge172_Node000015_Node000016" title=" " alt="" coords="1182,2194,1312,2198,1308,2201,1185,2198"/>
+<area shape="rect" id="Node000018" href="$d2/d33/classBankable_1_1ManyAddresses_1_1NoteButton.html" title="A class of MIDIOutputElements that read the input of a momentary push button or switch,..." alt="" coords="1304,2248,1500,2276"/>
+<area shape="poly" id="edge174_Node000017_Node000018" title=" " alt="" coords="1188,2260,1305,2260,1301,2264,1192,2264"/>
+<area shape="rect" id="Node000020" href="$da/d97/classBankable_1_1ManyAddresses_1_1PCButton.html" title="A class of MIDIOutputElements that read the input of a momentary push button or switch,..." alt="" coords="1311,2318,1493,2345"/>
+<area shape="poly" id="edge176_Node000019_Node000020" title=" " alt="" coords="1203,2329,1312,2330,1308,2333,1206,2333"/>
+<area shape="rect" id="Node000022" href="$de/d36/classBankable_1_1NoteButton.html" title="A class of MIDIOutputElements that read the input of a momentary push button or switch,..." alt="" coords="1354,2387,1450,2414"/>
+<area shape="poly" id="edge178_Node000021_Node000022" title=" " alt="" coords="1159,2399,1356,2399,1352,2402,1162,2403"/>
+<area shape="rect" id="Node000024" href="$d6/d5c/classBankable_1_1PCButton.html" title="A class of MIDIOutputElements that read the input of a momentary push button or switch,..." alt="" coords="1361,2456,1442,2484"/>
+<area shape="poly" id="edge180_Node000023_Node000024" title=" " alt="" coords="1159,2468,1363,2468,1359,2472,1162,2472"/>
+<area shape="rect" id="Node000026" href="$d9/d1d/classBankable_1_1CCButtonLatched.html" title="A class of MIDIOutputElements that read the input of a momentary push button, and send out MIDI Contr..." alt="" coords="1285,2534,1519,2561"/>
+<area shape="poly" id="edge182_Node000025_Node000026" title=" " alt="" coords="1156,2545,1287,2546,1282,2549,1160,2549"/>
+<area shape="rect" id="Node000028" href="$d2/dbf/classBankable_1_1NoteButtonLatched.html" title="A class of MIDIOutputElements that read the input of a momentary push button, and send out MIDI Note ..." alt="" coords="1323,2610,1480,2655"/>
+<area shape="poly" id="edge184_Node000027_Node000028" title=" " alt="" coords="1156,2631,1325,2631,1321,2634,1160,2635"/>
+<area shape="rect" id="Node000030" href="$d9/df9/classBankable_1_1CCButtonLatching.html" title="A class of MIDIOutputElements that read the input of a latching push button or toggle switch,..." alt="" coords="1333,2696,1470,2724"/>
+<area shape="poly" id="edge186_Node000029_Node000030" title=" " alt="" coords="1184,2708,1335,2708,1330,2712,1188,2712"/>
+<area shape="rect" id="Node000032" href="$d9/d3f/classBankable_1_1NoteButtonLatching.html" title="A class of MIDIOutputElements that read the input of a latching push button or toggle switch,..." alt="" coords="1327,2843,1477,2870"/>
+<area shape="poly" id="edge188_Node000031_Node000032" title=" " alt="" coords="1161,2855,1328,2855,1324,2858,1164,2859"/>
+<area shape="rect" id="Node000046" href="$d2/def/classBankable_1_1CCButtons.html" title="A class of MIDIOutputElements that read the input of a collection of momentary push buttons or switch..." alt="" coords="1302,2920,1502,2948"/>
+<area shape="poly" id="edge194_Node000045_Node000046" title=" " alt="" coords="1174,2932,1303,2932,1299,2936,1177,2936"/>
+<area shape="rect" id="Node000048" href="$d6/d5b/classBankable_1_1NoteButtons.html" title="A class of MIDIOutputElements that read the input of a collection of momentary push buttons or switch..." alt="" coords="1295,2990,1508,3017"/>
+<area shape="poly" id="edge196_Node000047_Node000048" title=" " alt="" coords="1180,3001,1297,3002,1293,3005,1184,3005"/>
+<area shape="rect" id="Node000050" href="$d8/d9d/classBankable_1_1NoteChordButton.html" title="A class of MIDIOutputElements that read the input of a momentary push button or switch,..." alt="" coords="1335,3059,1468,3086"/>
+<area shape="poly" id="edge198_Node000049_Node000050" title=" " alt="" coords="1151,3071,1337,3071,1332,3074,1154,3075"/>
+<area shape="rect" id="Node000052" href="$d7/dc0/classBankable_1_1CCPotentiometer.html" title="A class of MIDIOutputElements that read the analog input from a potentiometer or fader,..." alt="" coords="1336,3136,1468,3164"/>
+<area shape="poly" id="edge200_Node000051_Node000052" title=" " alt="" coords="1161,3148,1337,3148,1333,3152,1164,3152"/>
+<area shape="rect" id="Node000054" href="$d5/d71/classBankable_1_1ManyAddresses_1_1CCPotentiometer.html" title="A class of MIDIOutputElements that read the analog input from a potentiometer or fader,..." alt="" coords="1285,3412,1518,3440"/>
+<area shape="poly" id="edge202_Node000053_Node000054" title=" " alt="" coords="1168,3424,1287,3424,1283,3428,1172,3428"/>
+<area shape="rect" id="Node000056" href="$d5/d7d/classBankable_1_1ManyAddresses_1_1PBPotentiometer.html" title="A class of MIDIOutputElements that read the analog input from a potentiometer or fader,..." alt="" coords="1286,3498,1518,3525"/>
+<area shape="poly" id="edge204_Node000055_Node000056" title=" " alt="" coords="1169,3509,1288,3510,1283,3513,1172,3513"/>
+<area shape="rect" id="Node000058" href="$de/d8c/classBankable_1_1PBPotentiometer.html" title="A class of MIDIOutputElements that read the analog input from a potentiometer or fader,..." alt="" coords="1336,3583,1468,3610"/>
+<area shape="poly" id="edge206_Node000057_Node000058" title=" " alt="" coords="1157,3595,1338,3595,1334,3598,1160,3599"/>
+<area shape="rect" id="Node000060" href="$d5/dec/classBankable_1_1CCIncrementDecrementButtons.html" title="A class of MIDIOutputElements that read the input of two momentary push buttons to increment or decre..." alt="" coords="1288,3668,1516,3696"/>
+<area shape="poly" id="edge208_Node000059_Node000060" title=" " alt="" coords="1187,3680,1290,3680,1286,3684,1190,3684"/>
+<area shape="rect" id="Node000062" href="$dc/db3/classBankable_1_1ManyAddresses_1_1CCIncrementDecrementButtons.html" title="A class of MIDIOutputElements that read the input of two momentary push buttons to increment or decre..." alt="" coords="1288,3745,1516,3790"/>
+<area shape="poly" id="edge210_Node000061_Node000062" title=" " alt="" coords="1208,3765,1290,3766,1286,3769,1211,3769"/>
+<area shape="rect" id="Node000064" href="$d3/dfe/classBankable_1_1CCSmartPotentiometer.html" title="A class of MIDIOutputElements that read the analog input from a potentiometer or fader,..." alt="" coords="1316,3830,1488,3875"/>
+<area shape="poly" id="edge212_Node000063_Node000064" title=" " alt="" coords="1162,3851,1318,3851,1314,3854,1165,3855"/>
+<area shape="rect" id="Node000066" href="$d7/d22/classBankable_1_1PBSmartPotentiometer.html" title="A class of MIDIOutputElements that read the analog input from a potentiometer or fader,..." alt="" coords="1317,3908,1487,3952"/>
+<area shape="poly" id="edge214_Node000065_Node000066" title=" " alt="" coords="1162,3933,1318,3930,1314,3934,1165,3937"/>
+<area shape="rect" id="Node000068" href="$d8/d2f/classCCAbsoluteEncoder.html" title="A class of MIDIOutputElements that read the input of a quadrature (rotary) encoder and send out absol..." alt="" coords="1328,3976,1476,4004"/>
+<area shape="poly" id="edge216_Node000067_Node000068" title=" " alt="" coords="1161,4005,1329,3993,1325,3997,1164,4009"/>
+<area shape="rect" id="Node000069" href="$d7/d70/classPBAbsoluteEncoder.html" title="A class of MIDIOutputElements that read the input of a quadrature (rotary) encoder and send out absol..." alt="" coords="1328,4028,1476,4056"/>
+<area shape="poly" id="edge217_Node000067_Node000069" title=" " alt="" coords="1161,4022,1330,4035,1326,4038,1164,4026"/>
+<area shape="rect" id="Node000072" href="$d3/d62/classCCRotaryEncoder.html" title="A class of MIDIOutputElements that read the input of a quadrature (rotary) encoder and send out relat..." alt="" coords="1335,4080,1469,4108"/>
+<area shape="poly" id="edge220_Node000071_Node000072" title=" " alt="" coords="1154,4085,1337,4091,1332,4094,1157,4090"/>
+<area shape="rect" id="Node000074" href="$d5/d7d/classBorrowedCCRotaryEncoder.html" title="A class of MIDIOutputElements that read the input of a quadrature (rotary) encoder and send out relat..." alt="" coords="1304,4140,1500,4168"/>
+<area shape="poly" id="edge222_Node000073_Node000074" title=" " alt="" coords="1154,4152,1305,4152,1301,4156,1157,4156"/>
+<area shape="poly" id="edge234_Node000078_Node000087" title=" " alt="" coords="1139,5620,1173,5633,1201,5655,1218,5678,1229,5702,1236,5725,1238,5748,1235,5794,1224,5840,1214,5885,1211,5929,1213,5951,1220,5973,1231,5995,1249,6017,1279,6040,1274,6041,1245,6021,1227,5998,1215,5975,1208,5952,1205,5929,1209,5884,1219,5838,1229,5793,1233,5748,1231,5726,1224,5703,1213,5681,1197,5659,1171,5638,1141,5625"/>
+<area shape="rect" id="Node000079" href="$da/dbf/classGenericEncoderSelector.html" title=" " alt="" coords="1304,5807,1500,5869"/>
+<area shape="poly" id="edge226_Node000078_Node000079" title=" " alt="" coords="1139,5623,1173,5635,1200,5655,1215,5672,1222,5690,1225,5726,1228,5760,1235,5777,1248,5793,1275,5812,1306,5825,1301,5827,1272,5816,1245,5797,1231,5780,1223,5762,1220,5726,1217,5691,1210,5675,1197,5659,1170,5640,1142,5628"/>
+<area shape="rect" id="Node000081" href="$d3/d78/classGenericIncrementDecrementSelector.html" title=" " alt="" coords="1250,5600,1554,5644"/>
+<area shape="poly" id="edge228_Node000078_Node000081" title=" " alt="" coords="1139,5614,1252,5617,1248,5620,1142,5618"/>
+<area shape="rect" id="Node000083" href="$d1/d94/classGenericIncrementSelector.html" title=" " alt="" coords="1277,5669,1527,5714"/>
+<area shape="poly" id="edge230_Node000078_Node000083" title=" " alt="" coords="1139,5633,1297,5667,1292,5670,1141,5637"/>
+<area shape="rect" id="Node000085" href="$de/d1e/classGenericManyButtonsSelector.html" title=" " alt="" coords="1277,5738,1527,5783"/>
+<area shape="poly" id="edge232_Node000078_Node000085" title=" " alt="" coords="1139,5627,1172,5638,1200,5655,1217,5672,1225,5691,1233,5708,1248,5724,1279,5740,1274,5742,1245,5728,1228,5711,1220,5693,1212,5675,1197,5659,1169,5643,1141,5632"/>
+<area shape="rect" id="Node000080" href="$d8/df7/classEncoderSelectorLEDs.html" title="Selector that reads from a rotary encoder. &#160;&#160;&#160;This version displays the setting using LEDs." alt="" coords="1632,5824,1830,5852"/>
+<area shape="poly" id="edge227_Node000079_Node000080" title=" " alt="" coords="1513,5836,1634,5837,1629,5839,1516,5840"/>
+<area shape="rect" id="Node000082" href="$d5/d2d/classIncrementDecrementSelectorLEDs.html" title="Selector with two buttons (one to increment, one to decrement). &#160;&#160;&#160;This version displays the setting ..." alt="" coords="1625,5600,1837,5644"/>
+<area shape="poly" id="edge229_Node000081_Node000082" title=" " alt="" coords="1568,5620,1627,5621,1623,5623,1571,5624"/>
+<area shape="rect" id="Node000084" href="$dc/df8/classIncrementSelectorLEDs.html" title="Selector with one button that increments the selection. &#160;&#160;&#160;This version displays the setting using LE..." alt="" coords="1625,5678,1837,5705"/>
+<area shape="poly" id="edge231_Node000083_Node000084" title=" " alt="" coords="1541,5689,1627,5690,1622,5693,1544,5694"/>
+<area shape="rect" id="Node000086" href="$d0/d68/classManyButtonsSelectorLEDs.html" title="Selector that reads from &#160;buttons. &#160;&#160;&#160;This version displays the setting using LEDs." alt="" coords="1615,5747,1847,5774"/>
+<area shape="poly" id="edge233_Node000085_Node000086" title=" " alt="" coords="1541,5758,1617,5759,1612,5762,1544,5763"/>
+<area shape="poly" id="edge244_Node000092_Node000090" title=" " alt="" coords="1152,5541,1179,5552,1201,5569,1219,5593,1231,5617,1238,5642,1241,5666,1237,5714,1225,5761,1214,5809,1210,5855,1212,5879,1219,5902,1231,5925,1249,5948,1267,5963,1290,5975,1285,5977,1264,5968,1245,5952,1226,5928,1214,5904,1207,5880,1204,5856,1209,5808,1220,5760,1231,5713,1236,5666,1233,5643,1226,5619,1215,5596,1197,5573,1176,5557,1154,5546"/>
+<area shape="rect" id="Node000093" href="$da/dbf/classGenericEncoderSelector.html" title=" " alt="" coords="1314,5530,1490,5575"/>
+<area shape="poly" id="edge236_Node000092_Node000093" title=" " alt="" coords="1152,5539,1315,5547,1311,5550,1154,5544"/>
+<area shape="rect" id="Node000095" href="$d3/d78/classGenericIncrementDecrementSelector.html" title=" " alt="" coords="1297,5322,1506,5367"/>
+<area shape="poly" id="edge238_Node000092_Node000095" title=" " alt="" coords="1150,5525,1176,5514,1197,5500,1209,5486,1216,5471,1220,5440,1224,5409,1231,5393,1245,5377,1269,5362,1299,5352,1295,5355,1271,5366,1248,5381,1236,5395,1229,5410,1225,5441,1221,5473,1214,5489,1200,5504,1178,5519,1154,5528"/>
+<area shape="rect" id="Node000097" href="$d1/d94/classGenericIncrementSelector.html" title=" " alt="" coords="1307,5392,1497,5436"/>
+<area shape="poly" id="edge240_Node000092_Node000097" title=" " alt="" coords="1151,5519,1197,5500,1212,5487,1220,5474,1229,5460,1245,5446,1275,5433,1308,5424,1304,5427,1277,5438,1248,5451,1233,5463,1225,5477,1216,5491,1200,5504,1155,5523"/>
+<area shape="rect" id="Node000099" href="$de/d1e/classGenericManyButtonsSelector.html" title=" " alt="" coords="1297,5461,1507,5506"/>
+<area shape="poly" id="edge242_Node000092_Node000099" title=" " alt="" coords="1152,5518,1298,5497,1294,5501,1155,5522"/>
+<area shape="rect" id="Node000094" href="$d3/dc5/classEncoderSelector.html" title="Selector that reads from a rotary encoder." alt="" coords="1648,5539,1814,5566"/>
+<area shape="poly" id="edge237_Node000093_Node000094" title=" " alt="" coords="1504,5550,1650,5551,1645,5554,1507,5555"/>
+<area shape="rect" id="Node000096" href="$d2/deb/classIncrementDecrementSelector.html" title="Selector with two buttons (one to increment, one to decrement)." alt="" coords="1605,5331,1857,5358"/>
+<area shape="poly" id="edge239_Node000095_Node000096" title=" " alt="" coords="1521,5342,1607,5343,1602,5346,1524,5347"/>
+<area shape="rect" id="Node000098" href="$dc/d4c/classIncrementSelector.html" title="Selector with one button that increments the selection." alt="" coords="1641,5400,1821,5428"/>
+<area shape="poly" id="edge241_Node000097_Node000098" title=" " alt="" coords="1511,5412,1643,5412,1638,5416,1514,5416"/>
+<area shape="rect" id="Node000100" href="$d3/d69/classManyButtonsSelector.html" title="Selector that reads from &#160;buttons." alt="" coords="1631,5470,1831,5497"/>
+<area shape="poly" id="edge243_Node000099_Node000100" title=" " alt="" coords="1521,5481,1633,5482,1628,5485,1524,5486"/>
+<area shape="rect" id="Node000233" href="$d2/d1c/classGenericSwitchSelector.html" title=" " alt="" coords="1318,5893,1486,5938"/>
+<area shape="poly" id="edge246_Node000232_Node000233" title=" " alt="" coords="1151,5698,1178,5708,1200,5724,1216,5743,1224,5763,1225,5803,1227,5842,1234,5861,1248,5879,1281,5899,1320,5911,1315,5914,1279,5904,1245,5883,1229,5863,1222,5843,1220,5803,1218,5764,1211,5746,1197,5728,1176,5713,1153,5703"/>
+<area shape="rect" id="Node000234" href="$df/def/classSwitchSelector.html" title="Selector that selects one of two settings, based on the state of a toggle or momentary switch." alt="" coords="1672,5902,1790,5929"/>
+<area shape="poly" id="edge247_Node000233_Node000234" title=" " alt="" coords="1500,5913,1675,5914,1670,5917,1502,5918"/>
+<area shape="rect" id="Node000236" href="$d2/d1c/classGenericSwitchSelector.html" title=" " alt="" coords="1289,6101,1514,6146"/>
+<area shape="poly" id="edge249_Node000235_Node000236" title=" " alt="" coords="1074,5861,1136,5929,1201,6010,1214,6033,1222,6052,1231,6070,1248,6086,1291,6108,1286,6110,1245,6091,1226,6073,1217,6055,1209,6035,1196,6013,1132,5932,1075,5866"/>
+<area shape="rect" id="Node000237" href="$df/d64/classSwitchSelectorLED.html" title="Selector that selects one of two settings, based on the state of a toggle or momentary switch...." alt="" coords="1660,6110,1802,6137"/>
+<area shape="poly" id="edge250_Node000236_Node000237" title=" " alt="" coords="1529,6121,1662,6122,1657,6125,1532,6126"/>
+<area shape="rect" id="Node000241" href="$d2/daa/classCCButton.html" title="A class of MIDIOutputElements that read the input of a momentary push button or switch,..." alt="" coords="1361,4200,1443,4228"/>
+<area shape="poly" id="edge252_Node000240_Node000241" title=" " alt="" coords="1171,4212,1362,4212,1358,4216,1175,4216"/>
+<area shape="rect" id="Node000243" href="$d1/d9f/classNoteButton.html" title="A class of MIDIOutputElements that read the input of a momentary push button or switch,..." alt="" coords="1354,4631,1450,4658"/>
+<area shape="poly" id="edge254_Node000242_Node000243" title=" " alt="" coords="1178,4642,1356,4643,1351,4646,1181,4647"/>
+<area shape="rect" id="Node000245" href="$dd/d3d/classPCButton.html" title="A class of MIDIOutputElements that read the input of a momentary push button or switch,..." alt="" coords="1361,4691,1442,4718"/>
+<area shape="poly" id="edge256_Node000244_Node000245" title=" " alt="" coords="1163,4702,1363,4703,1359,4706,1166,4707"/>
+<area shape="rect" id="Node000247" href="$d5/da6/classCCButtonLatched.html" title="A class of MIDIOutputElements that read the input of a momentary push button or switch,..." alt="" coords="1335,4760,1468,4788"/>
+<area shape="poly" id="edge258_Node000246_Node000247" title=" " alt="" coords="1134,4772,1337,4772,1332,4776,1137,4776"/>
+<area shape="rect" id="Node000249" href="$de/def/classNoteButtonLatched.html" title="A class of MIDIOutputElements that read the input of a momentary push button or switch,..." alt="" coords="1329,4830,1475,4857"/>
+<area shape="poly" id="edge260_Node000248_Node000249" title=" " alt="" coords="1136,4841,1331,4842,1326,4845,1139,4846"/>
+<area shape="rect" id="Node000251" href="$d8/db0/classCCButtonLatching.html" title="A class of MIDIOutputElements that read the input of a latching push button or toggle switch,..." alt="" coords="1333,4899,1470,4926"/>
+<area shape="poly" id="edge262_Node000250_Node000251" title=" " alt="" coords="1135,4910,1335,4911,1331,4914,1138,4915"/>
+<area shape="rect" id="Node000253" href="$d3/d6c/classNoteButtonLatching.html" title="A class of MIDIOutputElements that read the input of a latching push button or toggle switch,..." alt="" coords="1327,4959,1477,4986"/>
+<area shape="poly" id="edge264_Node000252_Node000253" title=" " alt="" coords="1141,4977,1329,4973,1324,4976,1144,4982"/>
+<area shape="rect" id="Node000261" href="$d0/dd3/classCCButtons.html" title="A class of MIDIOutputElements that read the input of a collection of momentary push buttons or switch..." alt="" coords="1302,5011,1502,5038"/>
+<area shape="poly" id="edge268_Node000260_Node000261" title=" " alt="" coords="1169,5040,1304,5030,1300,5034,1172,5044"/>
+<area shape="rect" id="Node000263" href="$d1/dbd/classNoteButtons.html" title="A class of MIDIOutputElements that read the input of a collection of momentary push buttons or switch..." alt="" coords="1295,5063,1508,5090"/>
+<area shape="poly" id="edge270_Node000262_Node000263" title=" " alt="" coords="1151,5105,1297,5088,1293,5091,1154,5109"/>
+<area shape="rect" id="Node000265" href="$d3/d3b/classNoteChordButton.html" title="A class of MIDIOutputElements that read the input of a momentary push button or switch,..." alt="" coords="1335,5115,1468,5142"/>
+<area shape="poly" id="edge272_Node000264_Node000265" title=" " alt="" coords="1151,5169,1336,5138,1333,5142,1154,5173"/>
+<area shape="rect" id="Node000267" href="$db/d32/classCCPotentiometer.html" title="A class of MIDIOutputElements that read the analog input from a potentiometer or fader,..." alt="" coords="1336,5167,1468,5194"/>
+<area shape="poly" id="edge274_Node000266_Node000267" title=" " alt="" coords="1149,5235,1198,5222,1246,5205,1337,5188,1333,5191,1247,5210,1199,5227,1153,5239"/>
+<area shape="rect" id="Node000269" href="$da/d6a/classPBPotentiometer.html" title="A class of MIDIOutputElements that read the analog input from a potentiometer or fader,..." alt="" coords="1336,5219,1468,5246"/>
+<area shape="poly" id="edge276_Node000268_Node000269" title=" " alt="" coords="1159,5306,1198,5292,1211,5283,1221,5274,1231,5265,1246,5257,1291,5243,1338,5236,1334,5239,1292,5248,1248,5262,1234,5270,1224,5278,1214,5288,1200,5296,1163,5310"/>
+<area shape="rect" id="Node000271" href="$d3/d60/classCCIncrementDecrementButtons.html" title="A class of MIDIOutputElements that read the input of two momentary push buttons to increment or decre..." alt="" coords="1288,1704,1516,1732"/>
+<area shape="poly" id="edge278_Node000270_Node000271" title=" " alt="" coords="1192,1851,1197,1847,1208,1835,1215,1822,1220,1795,1225,1768,1232,1754,1245,1741,1265,1729,1289,1721,1286,1725,1267,1734,1248,1745,1237,1757,1230,1769,1225,1796,1220,1824,1213,1838,1200,1851,1196,1854"/>
+<area shape="rect" id="Node000239" href="$d1/d54/classSelector.html" title="A Selector with an empty callback." alt="" coords="1345,5271,1459,5298"/>
+<area shape="poly" id="edge293_Node000238_Node000239" title=" " alt="" coords="1132,5386,1166,5375,1197,5361,1212,5349,1220,5335,1229,5321,1245,5308,1294,5290,1346,5283,1342,5287,1296,5295,1248,5312,1233,5324,1225,5338,1216,5352,1200,5366,1168,5380,1135,5390"/>
+<area shape="rect" id="Node000127" href="$d8/d87/classInterfaces_1_1IValue.html" title="Abstract interface for MIDI input elements that receive and store a 7&#45;bit value." alt="" coords="1371,8263,1432,8290"/>
+<area shape="poly" id="edge303_Node000127_Node000126" title=" " alt="" coords="1447,8280,1476,8279,1505,8275,1532,8265,1555,8248,1567,8231,1575,8208,1584,8149,1584,8078,1580,8000,1576,7923,1575,7850,1583,7790,1591,7765,1603,7746,1616,7737,1620,7734,1607,7749,1596,7767,1588,7791,1580,7851,1581,7922,1585,8000,1589,8077,1589,8149,1581,8209,1572,8233,1559,8252,1535,8270,1506,8280,1476,8285,1449,8285"/>
+<area shape="poly" id="edge304_Node000127_Node000128" title=" " alt="" coords="1447,8279,1476,8279,1505,8275,1532,8265,1555,8248,1576,8222,1590,8196,1597,8170,1600,8143,1595,8090,1581,8036,1567,7982,1561,7927,1563,7899,1570,7871,1583,7843,1603,7815,1616,7807,1620,7803,1607,7818,1588,7846,1575,7873,1568,7900,1566,7927,1572,7981,1586,8035,1600,8089,1606,8144,1603,8171,1594,8198,1580,8225,1559,8252,1535,8270,1506,8280,1476,8284,1449,8285"/>
+<area shape="poly" id="edge305_Node000127_Node000129" title=" " alt="" coords="1447,8279,1475,8279,1504,8275,1532,8265,1555,8248,1573,8226,1585,8205,1592,8183,1594,8161,1591,8116,1581,8071,1570,8025,1566,7978,1568,7955,1574,7931,1586,7908,1603,7884,1616,7876,1620,7873,1607,7888,1590,7910,1579,7933,1573,7956,1571,7978,1575,8024,1586,8069,1596,8115,1600,8161,1597,8184,1590,8207,1577,8229,1559,8252,1534,8270,1506,8280,1476,8284,1448,8284"/>
+<area shape="poly" id="edge309_Node000127_Node000138" title=" " alt="" coords="1447,8276,1503,8270,1530,8262,1555,8248,1593,8215,1625,8176,1652,8133,1674,8089,1706,8005,1724,7946,1727,7941,1711,8007,1679,8091,1656,8136,1629,8179,1597,8219,1559,8252,1532,8267,1504,8276,1449,8282"/>
+<area shape="poly" id="edge306_Node000127_Node000130" title=" " alt="" coords="1448,8280,1476,8279,1505,8275,1532,8265,1555,8248,1570,8225,1581,8196,1588,8160,1591,8120,1591,8029,1584,7930,1577,7831,1574,7738,1581,7658,1590,7626,1603,7599,1624,7576,1655,7560,1650,7564,1628,7580,1607,7602,1595,7627,1586,7659,1580,7738,1583,7830,1590,7930,1596,8029,1597,8120,1593,8161,1586,8197,1575,8228,1559,8252,1535,8270,1506,8280,1476,8285,1449,8285"/>
+<area shape="poly" id="edge307_Node000127_Node000174" title=" " alt="" coords="1448,8280,1476,8279,1505,8275,1532,8265,1555,8248,1568,8228,1578,8202,1587,8135,1587,8054,1581,7967,1575,7878,1574,7796,1581,7727,1590,7699,1603,7676,1626,7660,1630,7657,1607,7680,1595,7701,1587,7728,1579,7797,1581,7878,1587,7966,1592,8054,1592,8135,1583,8203,1573,8230,1559,8252,1535,8270,1506,8280,1476,8285,1449,8285"/>
+<area shape="poly" id="edge308_Node000127_Node000175" title=" " alt="" coords="1447,8280,1476,8280,1505,8276,1532,8266,1555,8248,1575,8217,1588,8177,1596,8130,1599,8076,1594,7954,1581,7822,1568,7689,1562,7566,1564,7511,1571,7462,1584,7420,1603,7387,1619,7375,1616,7379,1607,7390,1588,7422,1576,7463,1570,7512,1567,7566,1573,7689,1586,7821,1599,7954,1604,8076,1601,8130,1593,8179,1580,8220,1559,8252,1535,8270,1506,8281,1476,8285,1448,8285"/>
+<area shape="poly" id="edge310_Node000127_Node000178" title=" " alt="" coords="1447,8280,1476,8280,1505,8276,1532,8266,1555,8248,1574,8219,1586,8182,1593,8137,1596,8086,1591,7971,1579,7846,1567,7722,1562,7606,1565,7554,1572,7509,1584,7470,1603,7439,1619,7425,1641,7417,1637,7420,1622,7430,1607,7442,1589,7472,1577,7510,1570,7555,1568,7606,1573,7721,1585,7846,1597,7971,1601,8086,1599,8137,1591,8183,1578,8221,1559,8252,1535,8270,1506,8281,1476,8285,1448,8285"/>
+<area shape="rect" id="Node000182" href="$dd/d7f/classInterfaces_1_1IValue14.html" title="Abstract interface for MIDI input elements that receive and store a 14&#45;bit value." alt="" coords="1003,7050,1081,7077"/>
+<area shape="poly" id="edge311_Node000182_Node000181" title=" " alt="" coords="1095,7053,1208,7039,1345,7030,1413,7030,1474,7034,1524,7045,1559,7064,1579,7085,1593,7108,1601,7130,1604,7154,1600,7201,1588,7249,1576,7297,1570,7345,1572,7368,1578,7392,1589,7415,1607,7437,1626,7452,1651,7463,1646,7464,1624,7457,1603,7441,1585,7417,1573,7393,1567,7369,1565,7345,1570,7296,1583,7247,1595,7200,1599,7154,1596,7132,1588,7110,1575,7089,1555,7068,1522,7050,1473,7040,1413,7035,1346,7035,1209,7044,1098,7058"/>
+<area shape="poly" id="edge312_Node000182_Node000183" title=" " alt="" coords="1095,7054,1198,7034,1246,7019,1366,6995,1362,6998,1247,7025,1199,7039,1098,7058"/>
+<area shape="rect" id="Node000193" href="$d2/dde/classInterfaces_1_1MCU_1_1IVPot.html" title=" " alt="" coords="1374,8590,1430,8617"/>
+<area shape="poly" id="edge313_Node000193_Node000187" title=" " alt="" coords="1445,8606,1648,8636,1643,8636,1445,8612"/>
+<area shape="poly" id="edge314_Node000193_Node000191" title=" " alt="" coords="1444,8597,1502,8602,1532,8611,1559,8627,1572,8641,1580,8657,1584,8688,1588,8719,1594,8733,1607,8747,1626,8759,1647,8767,1693,8776,1688,8776,1646,8772,1623,8764,1603,8751,1590,8736,1583,8720,1579,8689,1575,8658,1568,8644,1555,8631,1530,8616,1501,8607,1445,8602"/>
+<area shape="rect" id="Node000159" href="$dc/d25/classInterfaces_1_1MCU_1_1IVU.html" title="An abstract interface for VU meters." alt="" coords="1380,6170,1424,6197"/>
+<area shape="poly" id="edge317_Node000159_Node000156" title=" " alt="" coords="1437,6195,1606,6257,1683,6283,1679,6285,1604,6262,1439,6200"/>
+<area shape="poly" id="edge318_Node000159_Node000165" title=" " alt="" coords="1439,6187,1713,6230,1708,6232,1441,6191"/>
+<area shape="rect" id="Node000160" href="$d4/dce/classAudioVU.html" title="A VU meter that reads from an Audio stream using the Analyzer class." alt="" coords="1692,6166,1770,6193"/>
+<area shape="poly" id="edge315_Node000159_Node000160" title=" " alt="" coords="1438,6181,1695,6178,1690,6181,1441,6185"/>
+<area shape="poly" id="edge316_Node000160_Node000161" title=" " alt="" coords="1784,6176,1823,6167,1840,6158,1856,6147,1888,6112,1916,6073,1940,6032,1961,5989,1993,5898,2014,5807,2027,5721,2033,5644,2036,5546,2037,5540,2038,5645,2032,5721,2020,5808,1998,5900,1966,5991,1945,6035,1920,6076,1892,6115,1859,6151,1843,6163,1824,6172,1787,6180"/>
+<area shape="rect" id="Node000230" href="$d5/d37/classMCU_1_1LCDCounter.html" title="Counts the number of instances of the LCD class." alt="" coords="624,8812,722,8840"/>
+<area shape="poly" id="edge319_Node000230_Node000229" title=" " alt="" coords="737,8833,838,8849,973,8874,967,8874,837,8854,737,8838"/>
+<area shape="rect" id="Node000168" href="$df/d06/classAH_1_1LEDs.html" title="A class for collections of LEDs that can display ranges." alt="" coords="995,6688,1089,6716"/>
+<area shape="rect" id="Node000153" href="$d9/d89/classAH_1_1DotBarDisplayLEDs.html" title=" " alt="" coords="1323,6736,1481,6780"/>
+<area shape="poly" id="edge320_Node000168_Node000153" title=" " alt="" coords="1103,6709,1324,6744,1320,6747,1105,6714"/>
+<area shape="rect" id="Node000169" href="$d9/d89/classAH_1_1DotBarDisplayLEDs.html" title="A class for LED bars." alt="" coords="1308,6684,1496,6712"/>
+<area shape="poly" id="edge333_Node000168_Node000169" title=" " alt="" coords="1103,6699,1310,6698,1305,6701,1106,6704"/>
+<area shape="rect" id="Node000154" href="$d1/d29/classMCU_1_1VULEDsDriver.html" title="Small helper to display the VU meters on an LED bar display." alt="" coords="1628,6336,1834,6364"/>
+<area shape="poly" id="edge321_Node000153_Node000154" title=" " alt="" coords="1494,6752,1528,6740,1555,6721,1573,6700,1583,6679,1587,6658,1588,6637,1589,6590,1593,6564,1603,6536,1630,6483,1662,6434,1719,6362,1716,6367,1666,6437,1635,6486,1607,6538,1598,6565,1594,6591,1594,6637,1593,6659,1588,6681,1578,6703,1559,6725,1530,6745,1498,6756"/>
+<area shape="rect" id="Node000136" href="$d6/d44/classNoteCCKPLEDBarDriver.html" title="Callback class that drives a LED dot/bar display based on a note or control change value." alt="" coords="1644,6694,1818,6739"/>
+<area shape="poly" id="edge324_Node000153_Node000136" title=" " alt="" coords="1495,6744,1646,6726,1641,6729,1497,6749"/>
+<area shape="poly" id="edge322_Node000154_Node000155" title=" " alt="" coords="1848,6341,1922,6339,1918,6341,1851,6346"/>
+<area shape="poly" id="edge323_Node000154_Node000166" title=" " alt="" coords="1819,6330,1857,6321,1994,6279,1990,6282,1858,6326,1822,6334"/>
+<area shape="poly" id="edge325_Node000136_Node000137" title=" " alt="" coords="1796,6744,1831,6769,1860,6800,1876,6832,1885,6860,1887,6913,1888,6967,1894,6996,1908,7027,1926,7056,1948,7082,1995,7126,1990,7127,1944,7085,1922,7059,1903,7030,1889,6997,1882,6967,1882,6914,1879,6861,1871,6834,1855,6804,1828,6773,1796,6750"/>
+<area shape="poly" id="edge326_Node000136_Node000142" title=" " alt="" coords="1798,6744,1833,6769,1860,6801,1886,6855,1898,6905,1901,6951,1897,6996,1892,7041,1889,7089,1893,7141,1908,7200,1930,7253,1958,7303,2013,7385,2008,7385,1954,7306,1925,7255,1903,7202,1888,7142,1884,7089,1886,7040,1892,6995,1895,6951,1893,6905,1881,6857,1855,6803,1829,6773,1798,6750"/>
+<area shape="poly" id="edge327_Node000136_Node000143" title=" " alt="" coords="1787,6744,1907,6808,1973,6842,1968,6843,1904,6812,1788,6750"/>
+<area shape="poly" id="edge331_Node000136_Node000148" title=" " alt="" coords="1791,6745,1828,6770,1859,6800,1877,6831,1883,6859,1890,6886,1907,6915,1943,6946,1983,6971,1978,6972,1939,6950,1903,6918,1885,6888,1878,6860,1872,6833,1855,6804,1825,6774,1792,6750"/>
+<area shape="poly" id="edge328_Node000136_Node000135" title=" " alt="" coords="1828,6687,1905,6666,1955,6654,1950,6657,1906,6671,1831,6692"/>
+<area shape="poly" id="edge329_Node000136_Node000150" title=" " alt="" coords="1833,6710,1918,6707,1913,6710,1835,6715"/>
+<area shape="poly" id="edge330_Node000136_Node000151" title=" " alt="" coords="1833,6734,1920,6752,1915,6754,1835,6739"/>
+<area shape="poly" id="edge332_Node000136_Node000152" title=" " alt="" coords="1769,6683,1831,6638,1904,6596,1947,6581,1943,6584,1906,6600,1834,6642,1773,6687"/>
+<area shape="rect" id="Node000170" href="$df/d06/classAH_1_1LEDs.html" title="A class for collections of LEDs that can display ranges." alt="" coords="995,6743,1089,6770"/>
+<area shape="poly" id="edge334_Node000170_Node000153" title=" " alt="" coords="1103,6755,1324,6756,1320,6759,1106,6759"/>
+<area shape="poly" id="edge335_Node000170_Node000169" title=" " alt="" coords="1103,6744,1314,6711,1310,6714,1106,6749"/>
+<area shape="rect" id="Node000194" href="$df/d06/classAH_1_1LEDs.html" title=" " alt="" coords="1352,8710,1452,8737"/>
+<area shape="rect" id="Node000189" href="$db/d36/classMCU_1_1VPotRingLEDsDriver.html" title=" " alt="" coords="1655,8710,1807,8737"/>
+<area shape="poly" id="edge336_Node000194_Node000189" title=" " alt="" coords="1467,8721,1657,8723,1652,8724,1468,8726"/>
+<area shape="poly" id="edge337_Node000189_Node000188" title=" " alt="" coords="1823,8721,1938,8723,1933,8724,1823,8726"/>
+<area shape="poly" id="edge338_Node000189_Node000190" title=" " alt="" coords="1823,8736,1983,8766,1978,8766,1823,8741"/>
+<area shape="rect" id="Node000200" title=" " alt="" coords="1002,8820,1082,8848"/>
+<area shape="poly" id="edge339_Node000200_Node000198" title=" " alt="" coords="1097,8840,1199,8858,1299,8880,1293,8880,1198,8863,1097,8845"/>
+<area shape="poly" id="edge340_Node000200_Node000201" title=" " alt="" coords="1097,8831,1315,8834,1310,8834,1098,8837"/>
+<area shape="poly" id="edge342_Node000200_Node000204" title=" " alt="" coords="1096,8827,1148,8815,1174,8804,1197,8789,1207,8778,1214,8767,1220,8744,1226,8719,1233,8707,1245,8696,1279,8677,1315,8669,1320,8668,1281,8682,1248,8700,1238,8711,1231,8722,1225,8745,1219,8769,1212,8782,1200,8793,1176,8809,1150,8820,1098,8833"/>
+<area shape="rect" id="Node000203" href="$d4/d38/structBresenhamLine_1_1Pixel.html" title=" " alt="" coords="1321,8950,1482,8977"/>
+<area shape="poly" id="edge341_Node000200_Node000203" title=" " alt="" coords="1097,8830,1149,8837,1176,8846,1200,8859,1218,8878,1225,8898,1232,8918,1248,8936,1283,8952,1323,8963,1318,8963,1281,8957,1245,8940,1227,8921,1220,8900,1213,8880,1197,8863,1174,8851,1148,8842,1097,8835"/>
+<area shape="rect" id="Node000076" href="$dc/d77/classSelectorBase.html" title="Base class for all Selectors exposing the get method, so it can be used by display elements etc,..." alt="" coords="620,5562,726,5589"/>
+<area shape="poly" id="edge343_Node000076_Node000075" title=" " alt="" coords="724,5554,800,5526,885,5499,967,5481,963,5484,886,5505,801,5531,728,5557"/>
+<area shape="poly" id="edge344_Node000076_Node000077" title=" " alt="" coords="740,5569,792,5577,817,5586,839,5600,853,5615,860,5631,864,5663,868,5695,875,5710,887,5724,905,5736,924,5745,968,5757,964,5760,923,5750,902,5741,884,5728,870,5713,863,5696,859,5664,855,5632,849,5618,836,5604,815,5591,791,5582,743,5574"/>
+<area shape="poly" id="edge345_Node000076_Node000078" title=" " alt="" coords="740,5580,960,5604,956,5607,742,5585"/>
+<area shape="poly" id="edge346_Node000076_Node000092" title=" " alt="" coords="740,5566,948,5545,944,5549,743,5570"/>
+<area shape="poly" id="edge347_Node000076_Node000232" title=" " alt="" coords="740,5574,791,5581,839,5600,855,5613,864,5628,872,5642,887,5654,916,5668,948,5679,944,5681,914,5673,884,5659,868,5645,859,5630,851,5617,836,5604,789,5587,743,5578"/>
+<area shape="poly" id="edge348_Node000076_Node000235" title=" " alt="" coords="740,5568,793,5575,817,5585,839,5600,858,5624,866,5648,867,5673,865,5698,862,5723,863,5747,870,5771,887,5793,909,5810,937,5822,932,5824,907,5814,883,5797,865,5773,858,5748,857,5723,859,5698,862,5673,861,5649,853,5626,836,5604,815,5590,791,5580,743,5572"/>
+<area shape="poly" id="edge349_Node000076_Node000238" title=" " alt="" coords="700,5550,780,5489,831,5457,884,5430,924,5416,967,5407,963,5411,926,5421,886,5435,833,5462,783,5494,704,5553"/>
+</map>

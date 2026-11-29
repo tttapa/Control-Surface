@@ -1,0 +1,15 @@
+<map id="ManyMatrixAddresses&lt; NumBanks, NumRows, NumCols &gt;" name="ManyMatrixAddresses&lt; NumBanks, NumRows, NumCols &gt;">
+<area shape="rect" id="Node000001" title=" " alt="" coords="242,1185,424,1313"/>
+<area shape="rect" id="Node000002" href="$dd/d3a/classManyAddresses__Base.html" title="A base class for all MIDIOutputElements that can have one of many addresses." alt="" coords="34,891,213,963"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="148,974,184,1041,227,1110,282,1185,276,1185,222,1113,180,1043,147,980"/>
+<area shape="rect" id="Node000003" href="$d2/d4e/classOutputBankableMIDIAddress__Base.html" title="Class for keeping track of the active bank, and allows locking of the bank setting." alt="" coords="5,399,241,600"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="124,613,126,891,121,891,122,618"/>
+<area shape="rect" id="Node000004" href="$d9/d36/classOutputBank.html" title="A class for changing the address of BankableMIDIOutputs." alt="" coords="44,5,202,256"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="123,253,126,382,121,382,123,259"/>
+<area shape="rect" id="Node000005" href="$d0/d32/structAH_1_1Array.html" title=" " alt="" coords="236,743,429,1112"/>
+<area shape="poly" id="edge4_Node000001_Node000005" title=" " alt="" coords="334,1109,335,1169,330,1167,331,1114"/>
+<area shape="rect" id="Node000006" href="$d0/d32/structAH_1_1Array.html" title=" " alt="" coords="454,771,638,1084"/>
+<area shape="poly" id="edge5_Node000001_Node000006" title=" " alt="" coords="469,1082,419,1162,410,1174,406,1170,414,1159,465,1085"/>
+<area shape="rect" id="Node000007" href="$d7/d46/classMIDIChannelCable.html" title="A class for saving a MIDI channel and cable number." alt="" coords="458,329,633,670"/>
+<area shape="poly" id="edge6_Node000006_Node000007" title=" " alt="" coords="547,667,548,755,543,753,545,672"/>
+</map>

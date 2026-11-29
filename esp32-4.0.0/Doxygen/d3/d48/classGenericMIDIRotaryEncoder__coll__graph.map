@@ -1,0 +1,19 @@
+<map id="GenericMIDIRotaryEncoder&lt; Enc, Sender &gt;" name="GenericMIDIRotaryEncoder&lt; Enc, Sender &gt;">
+<area shape="rect" id="Node000001" title="An abstract class for rotary encoders that send MIDI events." alt="" coords="151,993,363,1261"/>
+<area shape="rect" id="Node000002" href="$d1/d55/classAH_1_1Updatable.html" title="A super class for object that have to be updated regularly." alt="" coords="5,512,144,652"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="97,663,159,863,206,993,201,993,153,865,96,669"/>
+<area shape="rect" id="Node000003" href="$d8/d1a/classAH_1_1UpdatableCRTP.html" title=" " alt="" coords="554,5,747,251"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="538,140,447,158,345,188,293,209,244,235,199,266,158,302,139,325,124,350,101,405,87,462,80,513,75,512,82,461,96,404,119,348,135,322,154,298,195,261,242,230,291,204,343,183,446,153,542,137"/>
+<area shape="rect" id="Node000005" href="$d1/d55/classAH_1_1Updatable.html" title=" " alt="" coords="614,446,837,719"/>
+<area shape="poly" id="edge5_Node000005_Node000003" title=" " alt="" coords="674,263,706,446,700,445,672,268"/>
+<area shape="rect" id="Node000004" href="$d4/d23/classDoublyLinkable.html" title=" " alt="" coords="522,1060,715,1194"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="606,1044,593,904,583,719,583,510,589,404,600,300,611,253,613,248,605,301,594,404,588,510,588,718,598,904,611,1046"/>
+<area shape="poly" id="edge4_Node000004_Node000005" title=" " alt="" coords="701,717,637,1044,633,1042,697,720"/>
+<area shape="rect" id="Node000006" href="$dd/d16/classDoublyLinkedList.html" title=" " alt="" coords="762,959,966,1294"/>
+<area shape="poly" id="edge7_Node000006_Node000005" title=" " alt="" coords="761,716,820,944,815,943,758,721"/>
+<area shape="poly" id="edge6_Node000003_Node000006" title=" " alt="" coords="897,958,915,813,919,730,919,644,913,556,900,468,879,383,847,301,830,272,809,245,761,199,761,194,813,242,834,269,852,299,884,381,905,467,919,555,925,644,925,730,920,813,902,961"/>
+<area shape="rect" id="Node000007" href="$d7/d0f/classMIDIAddress.html" title="A type&#45;safe utility class for saving a MIDI address consisting of a 7&#45;bit address,..." alt="" coords="168,300,347,864"/>
+<area shape="poly" id="edge8_Node000001_Node000007" title=" " alt="" coords="258,861,260,977,255,975,256,866"/>
+<area shape="rect" id="Node000008" href="$db/dd2/classEncoderState.html" title=" " alt="" coords="371,470,538,694"/>
+<area shape="poly" id="edge9_Node000001_Node000008" title=" " alt="" coords="420,692,361,865,319,978,314,975,356,863,417,696"/>
+</map>

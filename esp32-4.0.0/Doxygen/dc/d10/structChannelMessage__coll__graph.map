@@ -1,0 +1,7 @@
+<map id="ChannelMessage" name="ChannelMessage">
+<area shape="rect" id="Node000001" title=" " alt="" coords="54,875,207,1305"/>
+<area shape="rect" id="Node000002" href="$d4/d61/structMIDIMessage.html" title=" " alt="" coords="5,352,255,826"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="131,838,133,876,128,875,130,844"/>
+<area shape="rect" id="Node000003" href="$d2/d75/classCable.html" title="A type&#45;safe class for MIDI USB Cable numbers." alt="" coords="64,5,196,279"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="131,276,133,335,128,335,130,281"/>
+</map>

@@ -1,0 +1,9 @@
+<map id="Graphical Class Hierarchy" name="Graphical Class Hierarchy">
+<area shape="rect" id="Node000000" href="$df/d0c/classMIDI__Parser.html" title="Base class for MIDI parsers." alt="" coords="5,74,104,102"/>
+<area shape="rect" id="Node000001" href="$d3/ded/classFortySevenEffectsMIDI__Parser.html" title="Wrapper class for the FortySevenEffects MIDI parser." alt="" coords="152,5,320,50"/>
+<area shape="poly" id="edge449_Node000000_Node000001" title=" " alt="" coords="112,66,168,49,164,52,114,71"/>
+<area shape="rect" id="Node000002" href="$d0/d0d/classSerialMIDI__Parser.html" title="Parser for Serial MIDI streams (and BLE&#45;MIDI)." alt="" coords="168,74,304,102"/>
+<area shape="poly" id="edge450_Node000000_Node000002" title=" " alt="" coords="119,85,170,87,165,89,120,90"/>
+<area shape="rect" id="Node000003" href="$db/db0/classUSBMIDI__Parser.html" title="Parser for MIDI over USB packets." alt="" coords="173,126,298,154"/>
+<area shape="poly" id="edge451_Node000000_Node000003" title=" " alt="" coords="119,103,187,124,182,126,118,109"/>
+</map>

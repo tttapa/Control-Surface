@@ -1,0 +1,22 @@
+<map id="MIDIButton.hpp" name="MIDIButton.hpp">
+<area shape="rect" id="Node000001" title=" " alt="" coords="349,5,471,33"/>
+<area shape="rect" id="Node000002" href="$db/d15/Bankable_2CCButton_8hpp.html" title=" " alt="" coords="5,81,116,109"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="333,39,117,85,115,79,334,34"/>
+<area shape="rect" id="Node000004" href="$de/da8/ManyAddresses_2CCButton_8hpp.html" title=" " alt="" coords="140,81,250,109"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="355,40,234,83,233,78,359,37"/>
+<area shape="rect" id="Node000005" href="$d5/d8e/Bankable_2NoteButton_8hpp.html" title=" " alt="" coords="275,81,398,109"/>
+<area shape="poly" id="edge5_Node000001_Node000005" title=" " alt="" coords="388,43,351,83,348,78,384,46"/>
+<area shape="rect" id="Node000006" href="$de/d14/ManyAddresses_2NoteButton_8hpp.html" title=" " alt="" coords="423,81,546,109"/>
+<area shape="poly" id="edge7_Node000001_Node000006" title=" " alt="" coords="435,42,474,81,469,80,433,47"/>
+<area shape="rect" id="Node000007" href="$d0/d52/Bankable_2PCButton_8hpp.html" title=" " alt="" coords="570,81,679,109"/>
+<area shape="poly" id="edge9_Node000001_Node000007" title=" " alt="" coords="463,36,589,80,583,81,462,41"/>
+<area shape="rect" id="Node000008" href="$df/de2/ManyAddresses_2PCButton_8hpp.html" title=" " alt="" coords="703,81,812,109"/>
+<area shape="poly" id="edge11_Node000001_Node000008" title=" " alt="" coords="487,34,706,81,700,83,486,39"/>
+<area shape="rect" id="Node000003" href="$db/dbf/Control__Surface_8h.html" title="The main header file that includes all Control&#45;Surface header files." alt="" coords="342,157,478,184"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="131,108,349,154,346,158,131,114"/>
+<area shape="poly" id="edge4_Node000004_Node000003" title=" " alt="" coords="249,112,374,156,369,157,248,117"/>
+<area shape="poly" id="edge6_Node000005_Node000003" title=" " alt="" coords="361,117,399,157,394,156,359,122"/>
+<area shape="poly" id="edge8_Node000006_Node000003" title=" " alt="" coords="463,119,424,159,422,154,458,121"/>
+<area shape="poly" id="edge10_Node000007_Node000003" title=" " alt="" coords="574,114,449,159,448,154,569,115"/>
+<area shape="poly" id="edge12_Node000008_Node000003" title=" " alt="" coords="690,111,473,159,472,153,685,111"/>
+</map>

@@ -1,0 +1,28 @@
+<map id="MIDIReadEvent.hpp" name="MIDIReadEvent.hpp">
+<area shape="rect" id="Node000001" title=" " alt="" coords="347,5,497,33"/>
+<area shape="rect" id="Node000002" title=" " alt="" coords="212,81,282,109"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="389,35,293,77,291,72,393,32"/>
+<area shape="rect" id="Node000003" href="$dd/d80/PrintStream_8hpp.html" title=" " alt="" coords="307,81,537,109"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="423,31,424,66,419,64,421,36"/>
+<area shape="rect" id="Node000011" href="$d0/da7/Settings_2NamespaceSettings_8hpp.html" title=" " alt="" coords="458,157,695,184"/>
+<area shape="poly" id="edge15_Node000001_Node000011" title=" " alt="" coords="471,31,513,50,533,63,551,79,568,109,576,142,571,140,563,111,546,83,530,67,511,54,471,36"/>
+<area shape="rect" id="Node000004" href="$d6/ddf/Arduino-Wrapper_8h.html" title=" " alt="" coords="132,157,296,184"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="383,111,266,154,264,149,387,108"/>
+<area shape="rect" id="Node000009" href="$d6/db0/AH_2Settings_2NamespaceSettings_8hpp.html" title=" " alt="" coords="280,308,540,336"/>
+<area shape="poly" id="edge12_Node000003_Node000009" title=" " alt="" coords="423,107,414,293,409,291,419,111"/>
+<area shape="poly" id="edge13_Node000003_Node000011" title=" " alt="" coords="450,107,538,149,533,150,449,112"/>
+<area shape="rect" id="Node000005" href="$d7/d79/MinMaxFix_8hpp.html" title=" " alt="" coords="37,232,217,260"/>
+<area shape="poly" id="edge4_Node000004_Node000005" title=" " alt="" coords="197,187,156,224,152,220,200,183"/>
+<area shape="rect" id="Node000008" title=" " alt="" coords="27,384,110,411"/>
+<area shape="poly" id="edge11_Node000004_Node000008" title=" " alt="" coords="130,179,103,187,74,198,48,213,27,234,12,259,8,281,12,306,22,335,32,354,45,372,40,373,27,357,17,337,7,307,3,281,7,257,22,231,45,209,72,193,101,182,134,176"/>
+<area shape="rect" id="Node000010" title=" " alt="" coords="242,232,383,260"/>
+<area shape="poly" id="edge10_Node000004_Node000010" title=" " alt="" coords="232,182,286,223,281,224,231,188"/>
+<area shape="rect" id="Node000006" href="$d6/d3b/FixArduinoMacros_8hpp.html" title=" " alt="" coords="31,308,256,336"/>
+<area shape="poly" id="edge5_Node000005_Node000006" title=" " alt="" coords="131,258,140,293,135,292,129,263"/>
+<area shape="poly" id="edge8_Node000005_Node000009" title=" " alt="" coords="178,258,347,302,343,305,178,263"/>
+<area shape="rect" id="Node000007" href="$d1/d65/Warnings_8hpp.html" title=" " alt="" coords="315,384,505,411"/>
+<area shape="poly" id="edge6_Node000006_Node000007" title=" " alt="" coords="191,334,350,378,346,381,191,339"/>
+<area shape="poly" id="edge7_Node000006_Node000008" title=" " alt="" coords="132,335,94,375,91,370,127,337"/>
+<area shape="poly" id="edge9_Node000009_Node000007" title=" " alt="" coords="412,334,412,370,408,366,408,338"/>
+<area shape="poly" id="edge14_Node000011_Node000007" title=" " alt="" coords="580,183,583,215,582,255,574,298,565,319,553,337,525,363,490,381,489,375,522,359,549,334,560,316,568,296,577,254,578,215,577,187"/>
+</map>

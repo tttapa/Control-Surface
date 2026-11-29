@@ -1,0 +1,26 @@
+<map id="ButtonMatrix.hpp" name="ButtonMatrix.hpp">
+<area shape="rect" id="Node000001" title=" " alt="" coords="376,5,510,33"/>
+<area shape="rect" id="Node000002" href="$d7/d33/Abstract_2MIDIButtonMatrix_8hpp.html" title=" " alt="" coords="182,81,346,109"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="395,40,297,83,295,78,399,38"/>
+<area shape="rect" id="Node000006" href="$d5/d5e/Bankable_2Abstract_2MIDIButtonMatrix_8hpp.html" title=" " alt="" coords="541,81,705,109"/>
+<area shape="poly" id="edge6_Node000001_Node000006" title=" " alt="" coords="489,37,594,80,588,81,489,42"/>
+<area shape="rect" id="Node000003" href="$d5/d9b/CCButtonMatrix_8hpp.html" title=" " alt="" coords="5,157,158,184"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="216,117,115,159,113,154,219,113"/>
+<area shape="rect" id="Node000005" href="$d2/da8/NoteButtonMatrix_8hpp.html" title=" " alt="" coords="182,157,347,184"/>
+<area shape="poly" id="edge4_Node000002_Node000005" title=" " alt="" coords="266,122,267,158,262,155,263,127"/>
+<area shape="rect" id="Node000004" href="$db/dbf/Control__Surface_8h.html" title="The main header file that includes all Control&#45;Surface header files." alt="" coords="467,232,603,260"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="173,184,467,231,465,236,173,189"/>
+<area shape="poly" id="edge5_Node000005_Node000004" title=" " alt="" coords="327,186,489,231,484,232,327,191"/>
+<area shape="rect" id="Node000007" href="$d9/d55/Bankable_2CCButtonMatrix_8hpp.html" title=" " alt="" coords="371,157,523,184"/>
+<area shape="poly" id="edge7_Node000006_Node000007" title=" " alt="" coords="580,114,479,159,477,154,575,116"/>
+<area shape="rect" id="Node000008" href="$de/dfd/ManyAddresses_2CCButtonMatrix_8hpp.html" title=" " alt="" coords="547,157,699,184"/>
+<area shape="poly" id="edge9_Node000006_Node000008" title=" " alt="" coords="625,123,625,158,621,155,621,126"/>
+<area shape="rect" id="Node000009" href="$dc/dde/Bankable_2NoteButtonMatrix_8hpp.html" title=" " alt="" coords="723,157,888,184"/>
+<area shape="poly" id="edge11_Node000006_Node000009" title=" " alt="" coords="670,112,776,156,770,156,669,117"/>
+<area shape="rect" id="Node000010" href="$d1/da1/ManyAddresses_2NoteButtonMatrix_8hpp.html" title=" " alt="" coords="912,157,1078,184"/>
+<area shape="poly" id="edge13_Node000006_Node000010" title=" " alt="" coords="705,110,930,156,925,156,704,115"/>
+<area shape="poly" id="edge8_Node000007_Node000004" title=" " alt="" coords="475,192,522,232,517,231,473,197"/>
+<area shape="poly" id="edge10_Node000008_Node000004" title=" " alt="" coords="598,194,552,234,549,229,593,195"/>
+<area shape="poly" id="edge12_Node000009_Node000004" title=" " alt="" coords="745,188,584,234,583,229,740,189"/>
+<area shape="poly" id="edge14_Node000010_Node000004" title=" " alt="" coords="900,187,604,237,603,231,894,187"/>
+</map>

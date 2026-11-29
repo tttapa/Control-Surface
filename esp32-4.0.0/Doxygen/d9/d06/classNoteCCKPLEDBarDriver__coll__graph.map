@@ -1,0 +1,9 @@
+<map id="NoteCCKPLEDBarDriver&lt; NumLEDs &gt;" name="NoteCCKPLEDBarDriver&lt; NumLEDs &gt;">
+<area shape="rect" id="Node000001" title="Callback class that drives a LED dot/bar display based on a note or control change value." alt="" coords="5,1081,195,1193"/>
+<area shape="rect" id="Node000002" href="$d9/d89/classAH_1_1DotBarDisplayLEDs.html" title=" " alt="" coords="19,652,182,1032"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="101,1044,103,1082,98,1081,99,1049"/>
+<area shape="rect" id="Node000003" href="$df/d06/classAH_1_1LEDs.html" title="A class for collections of LEDs that can display ranges." alt="" coords="38,396,163,603"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="101,615,103,653,98,652,100,620"/>
+<area shape="rect" id="Node000004" href="$d0/d32/structAH_1_1Array.html" title=" " alt="" coords="18,5,183,323"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="100,320,103,380,98,379,100,326"/>
+</map>

@@ -1,0 +1,28 @@
+<map id="ArduinoBLEBackend" name="ArduinoBLEBackend">
+<area shape="rect" id="Node000001" title="ArduinoBLE backend intended to be plugged into GenericBLEMIDI_Interface." alt="" coords="204,2357,395,2809"/>
+<area shape="rect" id="Node000002" href="$d9/dc8/classPollingBLEMIDISender.html" title=" " alt="" coords="5,1837,196,2284"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="191,2296,216,2357,211,2357,191,2301"/>
+<area shape="rect" id="Node000003" href="$dd/da4/classMIDIBLEInstance.html" title="Defines the interface for callback functions registered by the low&#45;level BLE code." alt="" coords="221,1969,378,2153"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="301,2165,302,2358,297,2357,298,2170"/>
+<area shape="rect" id="Node000004" href="$d9/df0/classBufferedBLEMIDIParser.html" title=" " alt="" coords="402,2005,562,2116"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="465,2114,387,2342,382,2340,462,2118"/>
+<area shape="rect" id="Node000005" href="$d4/d2d/classBLERingBuf.html" title=" " alt="" coords="192,1374,380,1636"/>
+<area shape="poly" id="edge4_Node000004_Node000005" title=" " alt="" coords="333,1633,460,1988,454,1989,331,1638"/>
+<area shape="rect" id="Node000006" href="$d6/d93/structNonatomicBLERingBufSize.html" title=" " alt="" coords="194,958,378,1114"/>
+<area shape="poly" id="edge5_Node000005_Node000006" title=" " alt="" coords="286,1111,289,1357,284,1356,286,1116"/>
+<area shape="rect" id="Node000007" href="$d9/d19/classBLEMIDIParser.html" title="Class for parsing BLE&#45;MIDI packets." alt="" coords="404,1390,561,1619"/>
+<area shape="poly" id="edge6_Node000004_Node000007" title=" " alt="" coords="483,1617,485,1988,480,1987,481,1622"/>
+<area shape="rect" id="Node000008" href="$d0/d0d/classSerialMIDI__Parser.html" title="Parser for Serial MIDI streams (and BLE&#45;MIDI)." alt="" coords="585,1245,838,1764"/>
+<area shape="poly" id="edge7_Node000004_Node000008" title=" " alt="" coords="606,1762,514,1990,509,1988,603,1766"/>
+<area shape="rect" id="Node000009" href="$df/d0c/classMIDI__Parser.html" title="Base class for MIDI parsers." alt="" coords="520,955,718,1116"/>
+<area shape="poly" id="edge8_Node000008_Node000009" title=" " alt="" coords="638,1128,663,1246,658,1246,638,1133"/>
+<area shape="rect" id="Node000010" href="$d4/d61/structMIDIMessage.html" title=" " alt="" coords="364,352,614,826"/>
+<area shape="poly" id="edge9_Node000009_Node000010" title=" " alt="" coords="558,823,594,939,589,939,558,829"/>
+<area shape="rect" id="Node000011" href="$d2/d75/classCable.html" title="A type&#45;safe class for MIDI USB Cable numbers." alt="" coords="538,5,670,279"/>
+<area shape="poly" id="edge10_Node000010_Node000011" title=" " alt="" coords="568,281,557,336,551,335,569,276"/>
+<area shape="rect" id="Node000012" href="$d6/d99/structRealTimeMessage.html" title=" " alt="" coords="638,374,801,804"/>
+<area shape="poly" id="edge12_Node000012_Node000011" title=" " alt="" coords="639,276,662,357,657,357,639,281"/>
+<area shape="poly" id="edge11_Node000009_Node000012" title=" " alt="" coords="672,801,644,939,638,938,671,806"/>
+<area shape="rect" id="Node000013" href="$d1/db1/classSysExBuffer.html" title="Helper for storing the System Exclusive messages being received by a MIDI parser." alt="" coords="742,899,865,1172"/>
+<area shape="poly" id="edge13_Node000008_Node000013" title=" " alt="" coords="778,1169,768,1230,763,1228,776,1174"/>
+</map>

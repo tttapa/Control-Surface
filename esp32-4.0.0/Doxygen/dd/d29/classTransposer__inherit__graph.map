@@ -1,0 +1,9 @@
+<map id="Transposer&lt; MinTransposition, MaxTransposition &gt;" name="Transposer&lt; MinTransposition, MaxTransposition &gt;">
+<area shape="rect" id="Node000001" title="Class for transposing the address of NoteButton and other MIDI elements." alt="" coords="85,799,298,978"/>
+<area shape="rect" id="Node000002" href="$db/dbd/classBank.html" title=" " alt="" coords="105,304,278,751"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="192,763,194,800,189,798,190,768"/>
+<area shape="rect" id="Node000003" href="$de/de7/classSelectable.html" title=" " alt="" coords="5,50,185,212"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="118,223,140,305,135,305,118,229"/>
+<area shape="rect" id="Node000004" href="$d9/d36/classOutputBank.html" title="A class for changing the address of BankableMIDIOutputs." alt="" coords="210,5,368,256"/>
+<area shape="poly" id="edge3_Node000002_Node000004" title=" " alt="" coords="255,268,248,305,243,304,254,273"/>
+</map>

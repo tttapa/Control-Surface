@@ -1,0 +1,13 @@
+<map id="EMA.hpp" name="EMA.hpp">
+<area shape="rect" id="Node000001" title=" " alt="" coords="189,5,268,33"/>
+<area shape="rect" id="Node000002" title=" " alt="" coords="5,81,76,109"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="194,36,89,77,87,73,196,31"/>
+<area shape="rect" id="Node000003" title=" " alt="" coords="100,81,208,109"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="217,32,180,72,176,68,213,35"/>
+<area shape="rect" id="Node000004" title=" " alt="" coords="232,81,374,109"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="243,31,282,70,276,70,241,36"/>
+<area shape="rect" id="Node000005" href="$d6/db0/AH_2Settings_2NamespaceSettings_8hpp.html" title=" " alt="" coords="398,81,657,109"/>
+<area shape="poly" id="edge4_Node000001_Node000005" title=" " alt="" coords="268,28,461,76,457,78,268,33"/>
+<area shape="rect" id="Node000006" href="$d1/d65/Warnings_8hpp.html" title=" " alt="" coords="432,157,622,184"/>
+<area shape="poly" id="edge5_Node000005_Node000006" title=" " alt="" coords="529,107,529,143,525,139,525,111"/>
+</map>

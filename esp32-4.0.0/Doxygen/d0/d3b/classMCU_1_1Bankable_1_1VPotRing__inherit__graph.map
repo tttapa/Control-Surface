@@ -1,0 +1,21 @@
+<map id="VPotRing&lt; BankSize &gt;" name="VPotRing&lt; BankSize &gt;">
+<area shape="rect" id="Node000001" title="A MIDI input element that represents a Mackie Control Universal VPot ring." alt="" coords="244,2033,426,2485"/>
+<area shape="rect" id="Node000010" href="$d2/d89/classMCU_1_1Bankable_1_1VPotRingLEDs.html" title="A MIDI input element that represents a Mackie Control Universal VPot ring and displays its value usin..." alt="" coords="239,2533,431,2717"/>
+<area shape="poly" id="edge9_Node000001_Node000010" title=" " alt="" coords="336,2498,337,2534,333,2532,334,2502"/>
+<area shape="rect" id="Node000002" href="$d9/dc0/classBankableMatchingMIDIInputElement.html" title=" " alt="" coords="93,1359,358,1985"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="287,1997,296,2033,290,2033,286,2002"/>
+<area shape="rect" id="Node000003" href="$d5/dae/classMatchingMIDIInputElement.html" title=" " alt="" coords="5,847,219,1311"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="159,1323,168,1359,163,1359,160,1328"/>
+<area shape="rect" id="Node000004" href="$d9/db1/classMIDIInputElement.html" title="A class for objects that listen for incoming MIDI events." alt="" coords="18,526,206,799"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="112,811,115,847,110,847,112,817"/>
+<area shape="rect" id="Node000005" href="$d8/d1a/classAH_1_1UpdatableCRTP.html" title=" " alt="" coords="18,210,207,478"/>
+<area shape="poly" id="edge4_Node000004_Node000005" title=" " alt="" coords="112,490,115,526,110,526,112,495"/>
+<area shape="rect" id="Node000006" href="$d4/d23/classDoublyLinkable.html" title=" " alt="" coords="18,5,207,162"/>
+<area shape="poly" id="edge5_Node000005_Node000006" title=" " alt="" coords="112,174,115,210,110,210,112,179"/>
+<area shape="rect" id="Node000007" href="$d2/dbf/classBankSettingChangeCallback.html" title="Callback class for Bankable objects that need to be notified when the active setting of their Bank ch..." alt="" coords="243,1043,438,1115"/>
+<area shape="poly" id="edge6_Node000002_Node000007" title=" " alt="" coords="331,1127,289,1359,284,1358,330,1132"/>
+<area shape="rect" id="Node000008" href="$d4/d23/classDoublyLinkable.html" title=" " alt="" coords="238,584,443,740"/>
+<area shape="poly" id="edge7_Node000007_Node000008" title=" " alt="" coords="341,753,343,1043,338,1043,340,758"/>
+<area shape="rect" id="Node000009" href="$d2/dde/classInterfaces_1_1MCU_1_1IVPot.html" title=" " alt="" coords="382,1591,506,1753"/>
+<area shape="poly" id="edge8_Node000001_Node000009" title=" " alt="" coords="428,1765,380,2034,374,2033,426,1770"/>
+</map>

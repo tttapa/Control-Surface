@@ -1,0 +1,17 @@
+<map id="USBMIDI_Parser" name="USBMIDI_Parser">
+<area shape="rect" id="Node000001" title="Parser for MIDI over USB packets." alt="" coords="199,1580,391,2077"/>
+<area shape="rect" id="Node000002" href="$df/d0c/classMIDI__Parser.html" title="Base class for MIDI parsers." alt="" coords="58,1122,256,1284"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="179,1296,243,1580,237,1581,177,1301"/>
+<area shape="rect" id="Node000003" href="$d4/d61/structMIDIMessage.html" title=" " alt="" coords="32,352,282,826"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="158,823,160,1105,155,1105,157,828"/>
+<area shape="rect" id="Node000004" href="$d2/d75/classCable.html" title="A type&#45;safe class for MIDI USB Cable numbers." alt="" coords="91,5,223,279"/>
+<area shape="poly" id="edge6_Node000001_Node000004" title=" " alt="" coords="91,222,53,283,36,317,22,352,16,386,12,438,8,583,10,766,16,965,34,1330,49,1507,76,1566,110,1623,149,1675,190,1723,185,1724,145,1678,106,1626,71,1568,44,1508,29,1330,11,966,5,766,3,583,6,438,11,386,17,351,31,315,48,280,92,217"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="157,276,160,335,155,335,157,281"/>
+<area shape="rect" id="Node000005" href="$d6/d99/structRealTimeMessage.html" title=" " alt="" coords="306,374,469,804"/>
+<area shape="poly" id="edge5_Node000005_Node000004" title=" " alt="" coords="222,232,262,290,297,350,302,360,296,361,292,353,258,293,224,237"/>
+<area shape="poly" id="edge4_Node000002_Node000005" title=" " alt="" coords="306,801,270,900,194,1107,189,1106,265,898,307,795"/>
+<area shape="rect" id="Node000006" href="$d1/db1/classSysExBuffer.html" title="Helper for storing the System Exclusive messages being received by a MIDI parser." alt="" coords="280,1066,403,1340"/>
+<area shape="poly" id="edge7_Node000001_Node000006" title=" " alt="" coords="332,1337,317,1564,312,1563,330,1342"/>
+<area shape="rect" id="Node000007" href="$d0/d32/structAH_1_1Array.html" title=" " alt="" coords="426,899,563,1507"/>
+<area shape="poly" id="edge8_Node000001_Node000007" title=" " alt="" coords="434,1505,420,1557,399,1614,394,1611,415,1555,431,1509"/>
+</map>

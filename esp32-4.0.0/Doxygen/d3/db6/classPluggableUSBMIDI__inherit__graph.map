@@ -1,0 +1,9 @@
+<map id="PluggableUSBMIDI" name="PluggableUSBMIDI">
+<area shape="rect" id="Node000001" title=" " alt="" coords="172,701,382,1505"/>
+<area shape="rect" id="Node000002" title=" " alt="" coords="5,293,155,365"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="93,377,178,701,172,702,92,382"/>
+<area shape="rect" id="Node000003" href="$d5/d1c/structBulkRX.html" title=" " alt="" coords="179,150,376,508"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="278,520,280,702,275,701,277,525"/>
+<area shape="rect" id="Node000004" href="$dc/d2d/structBulkTX.html" title=" " alt="" coords="400,5,597,653"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="403,664,385,737,380,735,401,669"/>
+</map>

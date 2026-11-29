@@ -1,0 +1,5 @@
+<map id="TwoByteRangeMIDIMatcher" name="TwoByteRangeMIDIMatcher">
+<area shape="rect" id="Node000001" title="Matcher for MIDI messages with 2 data bytes, such as Note On/Off, Control Change, Key Pressure (but n..." alt="" coords="5,642,221,737"/>
+<area shape="rect" id="Node000002" href="$d7/d0f/classMIDIAddress.html" title="A type&#45;safe utility class for saving a MIDI address consisting of a 7&#45;bit address,..." alt="" coords="24,5,203,569"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="115,566,116,626,111,624,112,571"/>
+</map>

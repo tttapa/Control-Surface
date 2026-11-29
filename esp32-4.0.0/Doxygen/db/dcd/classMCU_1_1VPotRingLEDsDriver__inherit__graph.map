@@ -1,0 +1,9 @@
+<map id="VPotRingLEDsDriver" name="VPotRingLEDsDriver">
+<area shape="rect" id="Node000001" title=" " alt="" coords="109,237,277,332"/>
+<area shape="rect" id="Node000003" href="$d2/d89/classMCU_1_1Bankable_1_1VPotRingLEDs.html" title="A MIDI input element that represents a Mackie Control Universal VPot ring and displays its value usin..." alt="" coords="5,380,197,564"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="165,343,149,381,144,379,162,348"/>
+<area shape="rect" id="Node000004" href="$d6/d0d/classMCU_1_1VPotRingLEDs.html" title="A MIDI input element that represents a Mackie Control Universal VPot ring and displays it using LEDs." alt="" coords="221,391,352,553"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="224,343,249,392,244,391,222,348"/>
+<area shape="rect" id="Node000002" href="$df/d06/classAH_1_1LEDs.html" title=" " alt="" coords="131,5,256,189"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="194,201,196,238,191,237,192,206"/>
+</map>

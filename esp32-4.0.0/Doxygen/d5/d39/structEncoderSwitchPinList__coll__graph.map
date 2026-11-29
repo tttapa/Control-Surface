@@ -1,0 +1,5 @@
+<map id="EncoderSwitchPinList" name="EncoderSwitchPinList">
+<area shape="rect" id="Node000001" title="A struct for the pins of a rotary (quadrature) encoder with a switch." alt="" coords="5,307,180,424"/>
+<area shape="rect" id="Node000002" href="$d7/de2/structAH_1_1ExtIO_1_1pin__t.html" title="Type for storing pin numbers of Extended Input/Output elements." alt="" coords="36,5,150,234"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="94,231,95,291,90,290,92,236"/>
+</map>

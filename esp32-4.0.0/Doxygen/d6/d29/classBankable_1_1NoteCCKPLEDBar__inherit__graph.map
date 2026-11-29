@@ -1,0 +1,27 @@
+<map id="NoteCCKPLEDBar&lt; Type, BankSize, NumLEDs &gt;" name="NoteCCKPLEDBar&lt; Type, BankSize, NumLEDs &gt;">
+<area shape="rect" id="Node000001" title="Class that turns on a different number of LEDs depending on the received MIDI velocity,..." alt="" coords="458,2287,639,2488"/>
+<area shape="rect" id="Node000002" href="$d5/dcd/classBankable_1_1NoteCCKPValue.html" title="Generic base class for classes that listen for MIDI Note, Control Change and Key Pressure events on a..." alt="" coords="354,2016,535,2239"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="495,2251,511,2288,506,2287,493,2256"/>
+<area shape="rect" id="Node000003" href="$d9/dc0/classBankableMatchingMIDIInputElement.html" title=" " alt="" coords="164,1359,396,1968"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="393,1979,408,2017,402,2016,392,1984"/>
+<area shape="rect" id="Node000004" href="$d5/dae/classMatchingMIDIInputElement.html" title=" " alt="" coords="5,847,267,1311"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="197,1322,208,1359,202,1359,197,1328"/>
+<area shape="rect" id="Node000005" href="$d9/db1/classMIDIInputElement.html" title="A class for objects that listen for incoming MIDI events." alt="" coords="42,526,230,799"/>
+<area shape="poly" id="edge4_Node000004_Node000005" title=" " alt="" coords="136,811,139,847,134,847,136,817"/>
+<area shape="rect" id="Node000006" href="$d8/d1a/classAH_1_1UpdatableCRTP.html" title=" " alt="" coords="42,210,230,478"/>
+<area shape="poly" id="edge5_Node000005_Node000006" title=" " alt="" coords="136,490,139,526,134,526,136,495"/>
+<area shape="rect" id="Node000007" href="$d4/d23/classDoublyLinkable.html" title=" " alt="" coords="42,5,230,162"/>
+<area shape="poly" id="edge6_Node000006_Node000007" title=" " alt="" coords="136,174,139,210,134,210,136,179"/>
+<area shape="rect" id="Node000008" href="$d2/dbf/classBankSettingChangeCallback.html" title="Callback class for Bankable objects that need to be notified when the active setting of their Bank ch..." alt="" coords="291,1043,486,1115"/>
+<area shape="poly" id="edge7_Node000003_Node000008" title=" " alt="" coords="380,1127,339,1360,334,1358,378,1132"/>
+<area shape="rect" id="Node000009" href="$d4/d23/classDoublyLinkable.html" title=" " alt="" coords="286,584,490,740"/>
+<area shape="poly" id="edge8_Node000008_Node000009" title=" " alt="" coords="389,753,391,1043,386,1043,388,758"/>
+<area shape="rect" id="Node000010" href="$d8/d87/classInterfaces_1_1IValue.html" title="Abstract interface for MIDI input elements that receive and store a 7&#45;bit value." alt="" coords="420,1605,521,1722"/>
+<area shape="poly" id="edge9_Node000002_Node000010" title=" " alt="" coords="468,1735,453,2017,448,2015,465,1739"/>
+<area shape="rect" id="Node000011" href="$d6/d44/classNoteCCKPLEDBarDriver.html" title="Callback class that drives a LED dot/bar display based on a note or control change value." alt="" coords="558,2072,748,2184"/>
+<area shape="poly" id="edge10_Node000001_Node000011" title=" " alt="" coords="628,2195,591,2289,587,2286,624,2199"/>
+<area shape="rect" id="Node000012" href="$d9/d89/classAH_1_1DotBarDisplayLEDs.html" title=" " alt="" coords="572,1474,735,1853"/>
+<area shape="poly" id="edge11_Node000011_Node000012" title=" " alt="" coords="655,1866,656,2073,651,2071,652,1870"/>
+<area shape="rect" id="Node000013" href="$df/d06/classAH_1_1LEDs.html" title="A class for collections of LEDs that can display ranges." alt="" coords="591,976,716,1182"/>
+<area shape="poly" id="edge12_Node000012_Node000013" title=" " alt="" coords="654,1194,656,1474,651,1473,653,1199"/>
+</map>

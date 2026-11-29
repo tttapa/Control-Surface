@@ -1,0 +1,25 @@
+<map id="NoteCCKPLEDBar&lt; Type, NumLEDs &gt;" name="NoteCCKPLEDBar&lt; Type, NumLEDs &gt;">
+<area shape="rect" id="Node000001" title="Class that turns on a different number of LEDs depending on the received MIDI velocity,..." alt="" coords="420,1999,593,2155"/>
+<area shape="rect" id="Node000002" href="$d5/dae/classMatchingMIDIInputElement.html" title=" " alt="" coords="285,1525,501,1949"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="470,1961,483,2000,478,1998,467,1966"/>
+<area shape="rect" id="Node000003" href="$d9/db1/classMIDIInputElement.html" title="A class for objects that listen for incoming MIDI events." alt="" coords="120,1126,308,1399"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="271,1410,316,1525,311,1525,270,1415"/>
+<area shape="rect" id="Node000004" href="$d8/d1a/classAH_1_1UpdatableCRTP.html" title=" " alt="" coords="119,595,307,840"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="214,853,217,1126,211,1125,213,858"/>
+<area shape="rect" id="Node000005" href="$d4/d23/classDoublyLinkable.html" title=" " alt="" coords="5,106,194,262"/>
+<area shape="poly" id="edge4_Node000004_Node000005" title=" " alt="" coords="119,274,190,595,184,595,119,279"/>
+<area shape="rect" id="Node000006" href="$dd/d16/classDoublyLinkedList.html" title=" " alt="" coords="218,5,418,363"/>
+<area shape="poly" id="edge5_Node000004_Node000006" title=" " alt="" coords="283,365,243,578,238,577,284,360"/>
+<area shape="rect" id="Node000007" href="$d8/d6b/structTwoByteMIDIMatcher.html" title="Matcher for MIDI messages with 2 data bytes, such as Note On/Off, Control Change, Key Pressure (but n..." alt="" coords="332,1215,507,1310"/>
+<area shape="poly" id="edge6_Node000002_Node000007" title=" " alt="" coords="418,1307,408,1509,403,1508,416,1312"/>
+<area shape="rect" id="Node000008" href="$d7/d0f/classMIDIAddress.html" title="A type&#45;safe utility class for saving a MIDI address consisting of a 7&#45;bit address,..." alt="" coords="332,436,510,999"/>
+<area shape="poly" id="edge7_Node000007_Node000008" title=" " alt="" coords="421,996,422,1198,417,1197,420,1002"/>
+<area shape="rect" id="Node000009" href="$d6/d44/classNoteCCKPLEDBarDriver.html" title="Callback class that drives a LED dot/bar display based on a note or control change value." alt="" coords="526,1681,716,1793"/>
+<area shape="poly" id="edge8_Node000001_Node000009" title=" " alt="" coords="600,1806,535,2000,530,1997,595,1808"/>
+<area shape="rect" id="Node000010" href="$d9/d89/classAH_1_1DotBarDisplayLEDs.html" title=" " alt="" coords="540,1072,702,1452"/>
+<area shape="poly" id="edge9_Node000009_Node000010" title=" " alt="" coords="622,1465,624,1683,618,1681,620,1469"/>
+<area shape="rect" id="Node000011" href="$df/d06/classAH_1_1LEDs.html" title="A class for collections of LEDs that can display ranges." alt="" coords="558,614,684,821"/>
+<area shape="poly" id="edge10_Node000010_Node000011" title=" " alt="" coords="622,833,624,1073,618,1072,620,838"/>
+<area shape="rect" id="Node000012" href="$d0/d32/structAH_1_1Array.html" title=" " alt="" coords="538,25,704,343"/>
+<area shape="poly" id="edge11_Node000011_Node000012" title=" " alt="" coords="622,340,624,598,618,597,620,345"/>
+</map>

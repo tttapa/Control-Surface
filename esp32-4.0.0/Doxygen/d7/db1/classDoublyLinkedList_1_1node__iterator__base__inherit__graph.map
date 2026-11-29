@@ -1,0 +1,15 @@
+<map id="DoublyLinkedList&lt; Node &gt;::node_iterator_base&lt; INode &gt;" name="DoublyLinkedList&lt; Node &gt;::node_iterator_base&lt; INode &gt;">
+<area shape="rect" id="Node000001" title="Base class for doubly linked list iterators." alt="" coords="469,5,640,201"/>
+<area shape="rect" id="Node000002" href="$dd/d02/classDoublyLinkedList_1_1node__iterator.html" title=" " alt="" coords="5,258,167,464"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="452,130,391,151,320,177,248,210,181,251,169,261,165,257,178,247,245,206,318,172,389,146,457,127"/>
+<area shape="rect" id="Node000003" href="$dd/d02/classDoublyLinkedList_1_1node__iterator.html" title=" " alt="" coords="191,249,339,472"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="459,163,404,207,352,251,340,263,337,259,348,247,401,202,454,166"/>
+<area shape="rect" id="Node000004" href="$d1/d4c/classDoublyLinkedList_1_1reverse__node__iterator.html" title=" " alt="" coords="363,249,543,472"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="512,213,499,251,495,247,508,217"/>
+<area shape="rect" id="Node000005" href="$d1/d4c/classDoublyLinkedList_1_1reverse__node__iterator.html" title=" " alt="" coords="567,249,747,472"/>
+<area shape="poly" id="edge4_Node000001_Node000005" title=" " alt="" coords="600,213,615,250,610,248,598,217"/>
+<area shape="rect" id="Node000006" href="$dd/d02/classDoublyLinkedList_1_1node__iterator.html" title="Forward bidirectional doubly linked list iterator." alt="" coords="771,302,937,419"/>
+<area shape="poly" id="edge5_Node000001_Node000006" title=" " alt="" coords="652,163,708,203,761,247,813,303,807,302,758,251,705,207,651,168"/>
+<area shape="rect" id="Node000007" href="$d1/d4c/classDoublyLinkedList_1_1reverse__node__iterator.html" title="Reverse bidirectional doubly linked list iterator." alt="" coords="962,294,1142,428"/>
+<area shape="poly" id="edge6_Node000001_Node000007" title=" " alt="" coords="654,124,723,144,799,171,877,205,950,247,977,268,1003,295,998,293,974,272,947,251,875,210,797,176,722,149,654,130"/>
+</map>

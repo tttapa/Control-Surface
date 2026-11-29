@@ -1,0 +1,27 @@
+<map id="GenericSwitchSelector&lt; Callback &gt;" name="GenericSwitchSelector&lt; Callback &gt;">
+<area shape="rect" id="Node000001" title=" " alt="" coords="539,1211,722,1390"/>
+<area shape="rect" id="Node000002" href="$d0/d04/classGenericSelector.html" title=" " alt="" coords="189,669,370,1138"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="379,1114,397,1136,430,1169,466,1199,541,1251,536,1251,463,1203,426,1173,394,1140,378,1119"/>
+<area shape="rect" id="Node000003" href="$dc/d77/classSelectorBase.html" title="Base class for all Selectors exposing the get method, so it can be used by display elements etc,..." alt="" coords="190,390,312,484"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="256,496,268,670,263,669,255,502"/>
+<area shape="rect" id="Node000004" href="$d1/d55/classAH_1_1Updatable.html" title="A super class for object that have to be updated regularly." alt="" coords="336,367,452,507"/>
+<area shape="poly" id="edge3_Node000002_Node000004" title=" " alt="" coords="375,519,340,670,335,668,373,524"/>
+<area shape="rect" id="Node000005" href="$d8/d1a/classAH_1_1UpdatableCRTP.html" title=" " alt="" coords="438,5,630,251"/>
+<area shape="poly" id="edge4_Node000004_Node000005" title=" " alt="" coords="471,267,428,369,423,367,473,262"/>
+<area shape="rect" id="Node000007" href="$d1/d55/classAH_1_1Updatable.html" title=" " alt="" coords="527,300,750,574"/>
+<area shape="poly" id="edge7_Node000007_Node000005" title=" " alt="" coords="581,263,595,301,590,301,580,268"/>
+<area shape="rect" id="Node000006" href="$d4/d23/classDoublyLinkable.html" title=" " alt="" coords="407,836,600,970"/>
+<area shape="poly" id="edge5_Node000005_Node000006" title=" " alt="" coords="500,821,501,587,504,444,512,300,518,253,519,248,517,301,510,444,506,587,505,822"/>
+<area shape="poly" id="edge6_Node000006_Node000007" title=" " alt="" coords="601,571,530,821,525,819,597,575"/>
+<area shape="rect" id="Node000008" href="$dd/d16/classDoublyLinkedList.html" title=" " alt="" coords="639,736,843,1071"/>
+<area shape="poly" id="edge9_Node000008_Node000007" title=" " alt="" coords="669,571,703,720,698,719,667,576"/>
+<area shape="poly" id="edge8_Node000005_Node000008" title=" " alt="" coords="786,735,802,633,808,522,804,465,796,408,781,354,760,302,738,267,709,236,677,208,646,186,644,181,680,204,713,232,742,263,765,299,786,352,801,407,810,464,813,521,807,634,790,737"/>
+<area shape="rect" id="Node000009" href="$d3/d8b/structEmptySelectorCallback.html" title="A callback for the GenericSelector class that does nothing." alt="" coords="5,378,167,496"/>
+<area shape="poly" id="edge10_Node000002_Node000009" title=" " alt="" coords="110,493,185,670,180,671,110,498"/>
+<area shape="rect" id="Node000010" href="$de/d0d/classAH_1_1Button.html" title="A class for reading and debouncing buttons and switches." alt="" coords="895,733,1069,1074"/>
+<area shape="poly" id="edge11_Node000001_Node000010" title=" " alt="" coords="904,1072,856,1140,799,1194,737,1240,734,1235,796,1190,852,1136,899,1075"/>
+<area shape="rect" id="Node000011" href="$d7/de2/structAH_1_1ExtIO_1_1pin__t.html" title="Type for storing pin numbers of Extended Input/Output elements." alt="" coords="1074,323,1188,551"/>
+<area shape="poly" id="edge12_Node000010_Node000011" title=" " alt="" coords="1097,549,1044,718,1040,715,1093,553"/>
+<area shape="rect" id="Node000012" href="$dc/db4/structAH_1_1Button_1_1InternalState.html" title=" " alt="" coords="914,356,1051,518"/>
+<area shape="poly" id="edge13_Node000010_Node000012" title=" " alt="" coords="984,515,985,717,980,715,981,520"/>
+</map>

@@ -1,0 +1,5 @@
+<map id="FilteredAnalog&lt; Precision, FilterShiftFactor, FilterType, AnalogType, IncRes &gt;" name="FilteredAnalog&lt; Precision, FilterShiftFactor, FilterType, AnalogType, IncRes &gt;">
+<area shape="rect" id="Node000001" title="A class that reads and filters an analog input." alt="" coords="14,556,204,730"/>
+<area shape="rect" id="Node000002" href="$da/d36/classAH_1_1GenericFilteredAnalog.html" title="FilteredAnalog base class with generic MappingFunction." alt="" coords="5,5,213,508"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="110,521,112,557,107,556,108,526"/>
+</map>

@@ -1,0 +1,9 @@
+<map id="BulkRX&lt; Derived, MessageTypeT, MaxPacketSizeV &gt;::Reading" name="BulkRX&lt; Derived, MessageTypeT, MaxPacketSizeV &gt;::Reading">
+<area shape="rect" id="Node000001" title="State for reading incoming USB data." alt="" coords="106,374,295,503"/>
+<area shape="rect" id="Node000002" href="$de/dc6/structBulkRX_1_1Reading_1_1Buffer.html" title=" " alt="" coords="5,84,70,200"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="52,198,68,239,84,277,106,314,133,348,142,360,136,361,129,352,102,317,79,280,63,240,52,203"/>
+<area shape="rect" id="Node000003" href="$de/df5/classinterrupt__atomic.html" title=" " alt="" coords="94,5,306,279"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="202,276,203,358,198,356,199,281"/>
+<area shape="rect" id="Node000004" href="$de/df5/classinterrupt__atomic.html" title=" " alt="" coords="330,5,542,279"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="344,277,287,352,276,363,273,359,282,348,339,280"/>
+</map>

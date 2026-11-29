@@ -1,0 +1,9 @@
+<map id="MIDI_Parser" name="MIDI_Parser">
+<area shape="rect" id="Node000001" title="Base class for MIDI parsers." alt="" coords="279,5,477,189"/>
+<area shape="rect" id="Node000002" href="$d3/ded/classFortySevenEffectsMIDI__Parser.html" title="Wrapper class for the FortySevenEffects MIDI parser." alt="" coords="5,419,227,597"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="267,202,241,239,214,283,189,330,150,420,145,418,184,327,209,280,237,236,270,197"/>
+<area shape="rect" id="Node000003" href="$d0/d0d/classSerialMIDI__Parser.html" title="Parser for Serial MIDI streams (and BLE&#45;MIDI)." alt="" coords="251,237,504,779"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="378,202,380,238,375,237,377,207"/>
+<area shape="rect" id="Node000004" href="$db/db0/classUSBMIDI__Parser.html" title="Parser for MIDI over USB packets." alt="" coords="528,237,720,779"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="487,196,519,236,531,257,526,257,514,239,486,201"/>
+</map>

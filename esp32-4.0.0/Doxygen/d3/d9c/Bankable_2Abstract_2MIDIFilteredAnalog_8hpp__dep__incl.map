@@ -1,0 +1,16 @@
+<map id="MIDIFilteredAnalog.hpp" name="MIDIFilteredAnalog.hpp">
+<area shape="rect" id="Node000001" title=" " alt="" coords="273,5,446,33"/>
+<area shape="rect" id="Node000002" href="$d6/ddd/Bankable_2CCPotentiometer_8hpp.html" title=" " alt="" coords="5,81,165,109"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="295,40,135,83,133,78,297,35"/>
+<area shape="rect" id="Node000004" href="$d1/d82/ManyAddresses_2CCPotentiometer_8hpp.html" title=" " alt="" coords="189,81,349,109"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="334,42,286,83,284,78,329,44"/>
+<area shape="rect" id="Node000005" href="$d9/d99/Bankable_2PBPotentiometer_8hpp.html" title=" " alt="" coords="372,81,531,109"/>
+<area shape="poly" id="edge5_Node000001_Node000005" title=" " alt="" coords="388,40,438,81,433,80,387,45"/>
+<area shape="rect" id="Node000006" href="$da/df2/ManyAddresses_2PBPotentiometer_8hpp.html" title=" " alt="" coords="555,81,714,109"/>
+<area shape="poly" id="edge7_Node000001_Node000006" title=" " alt="" coords="424,35,588,80,583,81,423,40"/>
+<area shape="rect" id="Node000003" href="$db/dbf/Control__Surface_8h.html" title="The main header file that includes all Control&#45;Surface header files." alt="" coords="292,157,428,184"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="149,110,313,154,309,158,148,116"/>
+<area shape="poly" id="edge4_Node000004_Node000003" title=" " alt="" coords="298,116,346,157,341,156,296,121"/>
+<area shape="poly" id="edge6_Node000005_Node000003" title=" " alt="" coords="426,118,377,159,375,154,421,119"/>
+<area shape="poly" id="edge8_Node000006_Node000003" title=" " alt="" coords="573,113,409,159,408,153,568,113"/>
+</map>

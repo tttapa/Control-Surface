@@ -1,0 +1,18 @@
+<map id="ShiftRegisterOutBase&lt; N &gt;" name="ShiftRegisterOutBase&lt; N &gt;">
+<area shape="rect" id="Node000001" title="A class for serial&#45;in/parallel&#45;out shift registers, like the 74HC595." alt="" coords="5,1508,194,2005"/>
+<area shape="rect" id="Node000002" href="$d6/d57/classAH_1_1StaticSizeExtendedIOElement.html" title="A class for ExtendedIOElements with a fixed size." alt="" coords="96,1209,340,1326"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="202,1338,162,1509,157,1508,200,1343"/>
+<area shape="rect" id="Node000003" href="$d2/dda/classAH_1_1ExtendedIOElement.html" title="An abstract base class for Extended Input/Output elements." alt="" coords="354,352,560,1005"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="348,948,244,1210,239,1208,350,943"/>
+<area shape="rect" id="Node000005" href="$d4/d23/classDoublyLinkable.html" title=" " alt="" coords="364,1200,550,1334"/>
+<area shape="poly" id="edge5_Node000005_Node000003" title=" " alt="" coords="458,1002,460,1184,454,1183,456,1007"/>
+<area shape="rect" id="Node000006" href="$dd/d16/classDoublyLinkedList.html" title=" " alt="" coords="574,1100,772,1435"/>
+<area shape="poly" id="edge7_Node000006_Node000003" title=" " alt="" coords="560,955,609,1084,603,1084,559,960"/>
+<area shape="rect" id="Node000004" href="$d8/d1a/classAH_1_1UpdatableCRTP.html" title=" " alt="" coords="538,1642,808,1871"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="728,1627,767,1513,784,1448,797,1380,805,1310,806,1239,798,1169,781,1101,762,1053,739,1007,682,919,619,840,560,775,559,770,623,837,687,916,743,1004,767,1051,786,1099,804,1168,811,1238,810,1310,802,1381,789,1450,772,1515,733,1630"/>
+<area shape="poly" id="edge4_Node000004_Node000005" title=" " alt="" coords="494,1346,626,1642,620,1642,491,1351"/>
+<area shape="poly" id="edge6_Node000004_Node000006" title=" " alt="" coords="675,1433,675,1626,671,1624,671,1437"/>
+<area shape="rect" id="Node000007" href="$d7/de2/structAH_1_1ExtIO_1_1pin__t.html" title="Type for storing pin numbers of Extended Input/Output elements." alt="" coords="24,5,138,234"/>
+<area shape="poly" id="edge9_Node000001_Node000007" title=" " alt="" coords="80,231,80,753,82,1092,88,1435,89,1491,84,1491,82,1435,77,1092,75,753,80,237"/>
+<area shape="poly" id="edge8_Node000003_Node000007" title=" " alt="" coords="137,202,348,511,343,512,138,207"/>
+</map>

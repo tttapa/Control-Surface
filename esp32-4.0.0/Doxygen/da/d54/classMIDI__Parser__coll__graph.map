@@ -1,0 +1,10 @@
+<map id="MIDI_Parser" name="MIDI_Parser">
+<area shape="rect" id="Node000001" title="Base class for MIDI parsers." alt="" coords="146,899,344,1061"/>
+<area shape="rect" id="Node000002" href="$d4/d61/structMIDIMessage.html" title=" " alt="" coords="5,352,255,826"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="201,823,219,883,214,882,199,828"/>
+<area shape="rect" id="Node000003" href="$d2/d75/classCable.html" title="A type&#45;safe class for MIDI USB Cable numbers." alt="" coords="179,5,311,279"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="211,276,198,336,193,335,209,281"/>
+<area shape="rect" id="Node000004" href="$d6/d99/structRealTimeMessage.html" title=" " alt="" coords="280,374,442,804"/>
+<area shape="poly" id="edge4_Node000004_Node000003" title=" " alt="" coords="281,276,304,357,298,357,280,281"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="319,802,298,876,295,885,291,882,293,874,316,806"/>
+</map>

@@ -1,0 +1,9 @@
+<map id="USBMIDI_Sender.hpp" name="USBMIDI_Sender.hpp">
+<area shape="rect" id="Node000001" title=" " alt="" coords="91,5,248,33"/>
+<area shape="rect" id="Node000002" href="$d1/d64/USBMIDI__Interface_8hpp.html" title=" " alt="" coords="84,81,255,109"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="171,47,172,82,167,80,168,51"/>
+<area shape="rect" id="Node000003" href="$db/dbf/Control__Surface_8h.html" title="The main header file that includes all Control&#45;Surface header files." alt="" coords="5,157,142,184"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="143,118,92,158,89,154,138,119"/>
+<area shape="rect" id="Node000004" href="$df/d33/USBHostMIDI__Interface_8hpp.html" title=" " alt="" coords="166,157,368,184"/>
+<area shape="poly" id="edge3_Node000002_Node000004" title=" " alt="" coords="200,116,252,156,247,156,198,121"/>
+</map>

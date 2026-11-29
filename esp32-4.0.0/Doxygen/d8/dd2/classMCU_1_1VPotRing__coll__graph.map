@@ -1,0 +1,23 @@
+<map id="VPotRing" name="VPotRing">
+<area shape="rect" id="Node000001" title="A MIDI input element that represents a Mackie Control Universal VPot ring." alt="" coords="566,1798,724,2071"/>
+<area shape="rect" id="Node000002" href="$d5/dae/classMatchingMIDIInputElement.html" title=" " alt="" coords="307,1283,559,1725"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="549,1735,581,1798,575,1797,547,1740"/>
+<area shape="rect" id="Node000003" href="$d9/db1/classMIDIInputElement.html" title="A class for objects that listen for incoming MIDI events." alt="" coords="251,937,439,1210"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="376,1223,391,1284,385,1283,376,1228"/>
+<area shape="rect" id="Node000004" href="$d8/d1a/classAH_1_1UpdatableCRTP.html" title=" " alt="" coords="224,642,413,888"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="330,900,336,938,331,937,330,905"/>
+<area shape="rect" id="Node000005" href="$d4/d23/classDoublyLinkable.html" title=" " alt="" coords="5,209,194,365"/>
+<area shape="poly" id="edge4_Node000004_Node000005" title=" " alt="" coords="130,376,167,471,209,568,247,642,242,643,204,570,162,473,130,382"/>
+<area shape="rect" id="Node000006" href="$dd/d16/classDoublyLinkedList.html" title=" " alt="" coords="218,108,418,466"/>
+<area shape="poly" id="edge5_Node000004_Node000006" title=" " alt="" coords="319,463,321,625,316,625,318,468"/>
+<area shape="rect" id="Node000007" href="$da/dbd/structMCU_1_1VPotMatcher.html" title="MIDI Input matcher for Mackie Control Universal VPot LED rings." alt="" coords="466,1038,586,1110"/>
+<area shape="poly" id="edge6_Node000002_Node000007" title=" " alt="" coords="520,1107,487,1268,482,1266,518,1112"/>
+<area shape="rect" id="Node000008" href="$d8/d6b/structTwoByteMIDIMatcher.html" title="Matcher for MIDI messages with 2 data bytes, such as Note On/Off, Control Change, Key Pressure (but n..." alt="" coords="443,718,618,812"/>
+<area shape="poly" id="edge7_Node000007_Node000008" title=" " alt="" coords="530,825,529,1038,524,1037,529,830"/>
+<area shape="rect" id="Node000009" href="$d7/d0f/classMIDIAddress.html" title="A type&#45;safe utility class for saving a MIDI address consisting of a 7&#45;bit address,..." alt="" coords="442,5,621,569"/>
+<area shape="poly" id="edge8_Node000008_Node000009" title=" " alt="" coords="531,566,533,701,528,700,530,572"/>
+<area shape="rect" id="Node000010" href="$d2/dde/classInterfaces_1_1MCU_1_1IVPot.html" title=" " alt="" coords="583,1423,707,1585"/>
+<area shape="poly" id="edge9_Node000001_Node000010" title=" " alt="" coords="647,1598,647,1799,643,1797,643,1602"/>
+<area shape="rect" id="Node000011" href="$d4/de4/structMCU_1_1VPotState.html" title="Struct that keeps track of the value and overload indicator of a Mackie Control Universal VPot LED ri..." alt="" coords="731,1390,855,1618"/>
+<area shape="poly" id="edge10_Node000001_Node000011" title=" " alt="" coords="758,1616,722,1726,702,1784,698,1780,717,1724,754,1620"/>
+</map>

@@ -1,0 +1,21 @@
+<map id="Vector.hpp" name="Vector.hpp">
+<area shape="rect" id="Node000001" title="Definition of Vec2f and Vec3f." alt="" coords="589,5,678,33"/>
+<area shape="rect" id="Node000002" href="$d6/ddf/Arduino-Wrapper_8h.html" title=" " alt="" coords="470,81,634,109"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="621,32,579,73,576,68,617,35"/>
+<area shape="rect" id="Node000009" title=" " alt="" coords="659,81,771,109"/>
+<area shape="poly" id="edge10_Node000001_Node000009" title=" " alt="" coords="649,31,692,71,687,70,648,36"/>
+<area shape="rect" id="Node000003" href="$d7/d79/MinMaxFix_8hpp.html" title=" " alt="" coords="312,157,492,184"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="528,108,443,152,441,147,523,110"/>
+<area shape="rect" id="Node000006" title=" " alt="" coords="435,308,518,336"/>
+<area shape="poly" id="edge9_Node000002_Node000006" title=" " alt="" coords="554,107,551,176,544,219,529,261,518,281,503,299,500,294,513,278,525,259,538,218,546,175,551,111"/>
+<area shape="rect" id="Node000008" title=" " alt="" coords="590,157,731,184"/>
+<area shape="poly" id="edge8_Node000002_Node000008" title=" " alt="" coords="572,107,631,148,626,148,571,112"/>
+<area shape="rect" id="Node000004" href="$d6/d3b/FixArduinoMacros_8hpp.html" title=" " alt="" coords="289,232,514,260"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="403,183,404,218,399,215,400,187"/>
+<area shape="rect" id="Node000007" href="$d6/db0/AH_2Settings_2NamespaceSettings_8hpp.html" title=" " alt="" coords="5,232,265,260"/>
+<area shape="poly" id="edge6_Node000003_Node000007" title=" " alt="" coords="352,187,198,230,196,225,356,183"/>
+<area shape="rect" id="Node000005" href="$d1/d65/Warnings_8hpp.html" title=" " alt="" coords="168,308,358,336"/>
+<area shape="poly" id="edge4_Node000004_Node000005" title=" " alt="" coords="379,260,302,303,300,298,374,261"/>
+<area shape="poly" id="edge5_Node000004_Node000006" title=" " alt="" coords="416,258,455,298,450,296,414,263"/>
+<area shape="poly" id="edge7_Node000007_Node000005" title=" " alt="" coords="159,258,230,300,225,301,157,263"/>
+</map>

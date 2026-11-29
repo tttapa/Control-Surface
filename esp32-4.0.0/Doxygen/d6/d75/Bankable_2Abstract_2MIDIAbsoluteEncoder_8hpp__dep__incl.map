@@ -1,0 +1,16 @@
+<map id="MIDIAbsoluteEncoder.hpp" name="MIDIAbsoluteEncoder.hpp">
+<area shape="rect" id="Node000001" title=" " alt="" coords="298,5,485,33"/>
+<area shape="rect" id="Node000002" href="$de/d19/Bankable_2CCAbsoluteEncoder_8hpp.html" title=" " alt="" coords="5,81,181,109"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="322,40,148,83,146,78,324,35"/>
+<area shape="rect" id="Node000004" href="$d6/d0f/ManyAddresses_2CCAbsoluteEncoder_8hpp.html" title=" " alt="" coords="205,81,381,109"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="364,41,312,83,309,78,360,44"/>
+<area shape="rect" id="Node000005" href="$d0/d1c/Bankable_2PBAbsoluteEncoder_8hpp.html" title=" " alt="" coords="404,81,579,109"/>
+<area shape="poly" id="edge5_Node000001_Node000005" title=" " alt="" coords="422,40,477,81,471,80,421,45"/>
+<area shape="rect" id="Node000006" href="$d7/d50/ManyAddresses_2PBAbsoluteEncoder_8hpp.html" title=" " alt="" coords="603,81,778,109"/>
+<area shape="poly" id="edge7_Node000001_Node000006" title=" " alt="" coords="461,35,639,80,634,81,460,40"/>
+<area shape="rect" id="Node000003" href="$db/dbf/Control__Surface_8h.html" title="The main header file that includes all Control&#45;Surface header files." alt="" coords="324,157,460,184"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="162,110,340,154,336,158,161,116"/>
+<area shape="poly" id="edge4_Node000004_Node000003" title=" " alt="" coords="323,116,377,157,372,156,322,121"/>
+<area shape="poly" id="edge6_Node000005_Node000003" title=" " alt="" coords="464,117,410,159,408,154,459,119"/>
+<area shape="poly" id="edge8_Node000006_Node000003" title=" " alt="" coords="624,113,446,159,445,153,619,113"/>
+</map>

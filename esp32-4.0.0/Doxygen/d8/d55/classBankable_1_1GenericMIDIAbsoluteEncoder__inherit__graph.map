@@ -1,0 +1,9 @@
+<map id="GenericMIDIAbsoluteEncoder&lt; Enc, NumBanks, BankAddress, Sender &gt;" name="GenericMIDIAbsoluteEncoder&lt; Enc, NumBanks, BankAddress, Sender &gt;">
+<area shape="rect" id="Node000001" title="An abstract class for rotary encoders that send absolute MIDI events." alt="" coords="5,713,231,1199"/>
+<area shape="rect" id="Node000002" href="$d1/d55/classAH_1_1Updatable.html" title="A super class for object that have to be updated regularly." alt="" coords="49,526,188,665"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="119,677,121,713,116,713,118,682"/>
+<area shape="rect" id="Node000003" href="$d8/d1a/classAH_1_1UpdatableCRTP.html" title=" " alt="" coords="22,210,215,478"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="119,490,121,526,116,526,118,495"/>
+<area shape="rect" id="Node000004" href="$d4/d23/classDoublyLinkable.html" title=" " alt="" coords="22,5,215,162"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="118,174,121,210,116,210,118,179"/>
+</map>

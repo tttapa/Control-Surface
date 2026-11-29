@@ -1,0 +1,19 @@
+<map id="Graphical Class Hierarchy" name="Graphical Class Hierarchy">
+<area shape="rect" id="Node000000" href="$d5/d1c/structBulkRX.html" title=" " alt="" coords="10,75,198,119"/>
+<area shape="rect" id="Node000001" href="$de/d93/classTeensyHostMIDI.html" title="Teensy USB Host MIDI driver." alt="" coords="251,75,462,119"/>
+<area shape="poly" id="edge7_Node000000_Node000001" title=" " alt="" coords="213,95,252,96,248,98,215,99"/>
+<area shape="rect" id="Node000005" href="$d5/d1c/structBulkRX.html" title=" " alt="" coords="5,281,203,342"/>
+<area shape="rect" id="Node000004" href="$de/d93/classTeensyHostMIDI.html" title=" " alt="" coords="251,235,462,279"/>
+<area shape="poly" id="edge8_Node000005_Node000004" title=" " alt="" coords="218,284,253,279,248,281,219,290"/>
+<area shape="rect" id="Node000006" href="$de/d93/classTeensyHostMIDI.html" title=" " alt="" coords="266,183,446,211"/>
+<area shape="poly" id="edge9_Node000005_Node000006" title=" " alt="" coords="196,270,201,267,215,255,224,243,234,231,249,220,278,210,273,213,252,225,237,235,228,247,219,259,204,271,198,275"/>
+<area shape="rect" id="Node000002" href="$dc/d2d/structBulkTX.html" title=" " alt="" coords="10,5,198,50"/>
+<area shape="poly" id="edge10_Node000002_Node000001" title=" " alt="" coords="202,52,275,73,270,75,203,57"/>
+<area shape="rect" id="Node000007" href="$dc/d2d/structBulkTX.html" title=" " alt="" coords="5,196,203,257"/>
+<area shape="poly" id="edge11_Node000007_Node000004" title=" " alt="" coords="218,238,253,244,248,245,219,243"/>
+<area shape="poly" id="edge12_Node000007_Node000006" title=" " alt="" coords="218,210,268,206,263,208,219,216"/>
+<area shape="rect" id="Node000003" title=" " alt="" coords="60,143,148,171"/>
+<area shape="poly" id="edge15_Node000003_Node000001" title=" " alt="" coords="162,141,262,118,258,122,165,145"/>
+<area shape="poly" id="edge13_Node000003_Node000004" title=" " alt="" coords="163,166,204,181,219,191,229,201,252,220,278,234,273,234,249,225,225,205,215,195,201,186,163,171"/>
+<area shape="poly" id="edge14_Node000003_Node000006" title=" " alt="" coords="164,164,268,181,263,184,164,169"/>
+</map>

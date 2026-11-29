@@ -1,0 +1,28 @@
+<map id="NoteCCKPLEDPWM&lt; Type, BankSize &gt;" name="NoteCCKPLEDPWM&lt; Type, BankSize &gt;">
+<area shape="rect" id="Node000001" title="Generic base class for classes that listen for MIDI Note, Control Change and Key Pressure events on a..." alt="" coords="653,2596,837,2842"/>
+<area shape="rect" id="Node000002" href="$d5/dcd/classBankable_1_1NoteCCKPValue.html" title="Generic base class for classes that listen for MIDI Note, Control Change and Key Pressure events on a..." alt="" coords="569,2297,750,2521"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="696,2533,714,2598,709,2595,693,2537"/>
+<area shape="rect" id="Node000003" href="$d9/dc0/classBankableMatchingMIDIInputElement.html" title=" " alt="" coords="123,1612,356,2222"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="365,2216,370,2220,415,2265,467,2305,520,2339,572,2368,567,2369,517,2343,464,2310,412,2269,366,2223,365,2221"/>
+<area shape="rect" id="Node000004" href="$d5/dae/classMatchingMIDIInputElement.html" title=" " alt="" coords="78,1053,340,1517"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="221,1529,228,1613,222,1613,221,1535"/>
+<area shape="rect" id="Node000005" href="$d9/db1/classMIDIInputElement.html" title="A class for objects that listen for incoming MIDI events." alt="" coords="115,731,303,1004"/>
+<area shape="poly" id="edge4_Node000004_Node000005" title=" " alt="" coords="209,1016,212,1054,206,1054,209,1021"/>
+<area shape="rect" id="Node000006" href="$d8/d1a/classAH_1_1UpdatableCRTP.html" title=" " alt="" coords="115,436,303,681"/>
+<area shape="poly" id="edge5_Node000005_Node000006" title=" " alt="" coords="209,694,212,731,206,731,209,699"/>
+<area shape="rect" id="Node000007" href="$d4/d23/classDoublyLinkable.html" title=" " alt="" coords="5,106,194,262"/>
+<area shape="poly" id="edge6_Node000006_Node000007" title=" " alt="" coords="126,274,176,436,171,436,127,279"/>
+<area shape="rect" id="Node000008" href="$dd/d16/classDoublyLinkedList.html" title=" " alt="" coords="218,5,418,363"/>
+<area shape="poly" id="edge7_Node000006_Node000008" title=" " alt="" coords="266,365,252,420,247,419,267,360"/>
+<area shape="rect" id="Node000009" href="$d2/dbf/classBankSettingChangeCallback.html" title="Callback class for Bankable objects that need to be notified when the active setting of their Bank ch..." alt="" coords="364,1249,558,1321"/>
+<area shape="poly" id="edge8_Node000003_Node000009" title=" " alt="" coords="443,1338,349,1613,344,1612,444,1333"/>
+<area shape="rect" id="Node000010" href="$d4/d23/classDoublyLinkable.html" title=" " alt="" coords="380,1850,585,1984"/>
+<area shape="poly" id="edge10_Node000010_Node000009" title=" " alt="" coords="452,1319,431,1420,411,1541,410,1619,420,1697,436,1770,455,1834,449,1834,431,1771,415,1698,405,1619,406,1541,426,1419,451,1324"/>
+<area shape="poly" id="edge9_Node000009_Node000010" title=" " alt="" coords="485,1835,489,1698,486,1541,476,1420,466,1324,466,1318,481,1419,492,1541,494,1698,490,1836"/>
+<area shape="rect" id="Node000011" href="$d8/d87/classInterfaces_1_1IValue.html" title="Abstract interface for MIDI input elements that receive and store a 7&#45;bit value." alt="" coords="609,1858,710,1976"/>
+<area shape="poly" id="edge11_Node000002_Node000011" title=" " alt="" coords="661,1988,662,2298,657,2297,658,1993"/>
+<area shape="rect" id="Node000012" href="$d0/d32/structAH_1_1Array.html" title=" " alt="" coords="735,1758,923,2076"/>
+<area shape="poly" id="edge12_Node000002_Node000012" title=" " alt="" coords="776,2074,706,2283,701,2280,773,2078"/>
+<area shape="rect" id="Node000013" href="$d7/de2/structAH_1_1ExtIO_1_1pin__t.html" title="Type for storing pin numbers of Extended Input/Output elements." alt="" coords="775,2295,889,2523"/>
+<area shape="poly" id="edge13_Node000001_Node000013" title=" " alt="" coords="802,2521,786,2582,782,2578,798,2525"/>
+</map>

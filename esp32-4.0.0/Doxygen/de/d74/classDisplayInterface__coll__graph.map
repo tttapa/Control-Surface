@@ -1,0 +1,5 @@
+<map id="DisplayInterface" name="DisplayInterface">
+<area shape="rect" id="Node000001" title="An interface for displays." alt="" coords="5,126,210,600"/>
+<area shape="rect" id="Node000002" title=" " alt="" coords="88,5,128,78"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="108,90,110,126,105,125,108,95"/>
+</map>

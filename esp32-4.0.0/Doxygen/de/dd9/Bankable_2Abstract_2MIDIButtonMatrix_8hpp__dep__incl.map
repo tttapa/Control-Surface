@@ -1,0 +1,16 @@
+<map id="MIDIButtonMatrix.hpp" name="MIDIButtonMatrix.hpp">
+<area shape="rect" id="Node000001" title=" " alt="" coords="266,5,430,33"/>
+<area shape="rect" id="Node000002" href="$d9/d55/Bankable_2CCButtonMatrix_8hpp.html" title=" " alt="" coords="5,81,158,109"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="285,40,130,83,128,78,287,35"/>
+<area shape="rect" id="Node000004" href="$de/dfd/ManyAddresses_2CCButtonMatrix_8hpp.html" title=" " alt="" coords="181,81,334,109"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="322,42,275,83,272,78,318,44"/>
+<area shape="rect" id="Node000005" href="$dc/dde/Bankable_2NoteButtonMatrix_8hpp.html" title=" " alt="" coords="358,81,523,109"/>
+<area shape="poly" id="edge5_Node000001_Node000005" title=" " alt="" coords="377,40,427,81,421,80,376,45"/>
+<area shape="rect" id="Node000006" href="$d1/da1/ManyAddresses_2NoteButtonMatrix_8hpp.html" title=" " alt="" coords="547,81,712,109"/>
+<area shape="poly" id="edge7_Node000001_Node000006" title=" " alt="" coords="413,35,582,80,577,81,413,40"/>
+<area shape="rect" id="Node000003" href="$db/dbf/Control__Surface_8h.html" title="The main header file that includes all Control&#45;Surface header files." alt="" coords="280,157,416,184"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="144,110,302,154,298,158,143,116"/>
+<area shape="poly" id="edge4_Node000004_Node000003" title=" " alt="" coords="287,116,335,157,329,156,285,121"/>
+<area shape="poly" id="edge6_Node000005_Node000003" title=" " alt="" coords="415,118,366,159,363,154,410,119"/>
+<area shape="poly" id="edge8_Node000006_Node000003" title=" " alt="" coords="567,113,399,159,398,153,562,113"/>
+</map>

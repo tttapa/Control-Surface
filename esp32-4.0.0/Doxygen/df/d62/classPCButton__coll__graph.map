@@ -1,0 +1,27 @@
+<map id="PCButton" name="PCButton">
+<area shape="rect" id="Node000001" title="A class of MIDIOutputElements that read the input of a momentary push button or switch,..." alt="" coords="786,1434,884,1507"/>
+<area shape="rect" id="Node000002" href="$d6/d72/classMIDIButton.html" title=" " alt="" coords="734,983,936,1385"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="837,1398,837,1436,833,1433,833,1402"/>
+<area shape="rect" id="Node000003" href="$d1/d55/classAH_1_1Updatable.html" title="A super class for object that have to be updated regularly." alt="" coords="486,536,624,676"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="573,687,600,786,639,887,684,971,736,1052,731,1051,680,974,634,889,595,787,571,692"/>
+<area shape="rect" id="Node000004" href="$d8/d1a/classAH_1_1UpdatableCRTP.html" title=" " alt="" coords="195,5,387,251"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="397,228,437,274,469,323,496,376,517,433,545,537,540,536,512,434,491,378,465,325,433,277,398,233"/>
+<area shape="rect" id="Node000006" href="$d1/d55/classAH_1_1Updatable.html" title=" " alt="" coords="100,469,322,742"/>
+<area shape="poly" id="edge6_Node000006_Node000004" title=" " alt="" coords="269,263,236,470,231,469,268,268"/>
+<area shape="rect" id="Node000005" href="$d4/d23/classDoublyLinkable.html" title=" " alt="" coords="5,1117,198,1251"/>
+<area shape="poly" id="edge4_Node000004_Node000005" title=" " alt="" coords="77,1103,45,953,32,858,23,754,22,646,30,535,50,427,65,374,85,323,105,285,132,250,162,219,196,191,194,196,165,223,136,253,110,288,89,325,70,376,55,428,35,536,27,646,28,754,37,857,51,952,82,1102"/>
+<area shape="poly" id="edge5_Node000005_Node000006" title=" " alt="" coords="186,740,120,1101,115,1100,184,745"/>
+<area shape="rect" id="Node000007" href="$dd/d16/classDoublyLinkedList.html" title=" " alt="" coords="236,1016,440,1352"/>
+<area shape="poly" id="edge8_Node000007_Node000006" title=" " alt="" coords="242,740,300,1000,295,1000,240,745"/>
+<area shape="poly" id="edge7_Node000004_Node000007" title=" " alt="" coords="345,1016,349,869,351,695,345,509,331,324,325,270,325,265,336,324,351,509,356,695,355,869,350,1017"/>
+<area shape="rect" id="Node000008" href="$de/d0d/classAH_1_1Button.html" title="A class for reading and debouncing buttons and switches." alt="" coords="648,436,822,776"/>
+<area shape="poly" id="edge9_Node000002_Node000008" title=" " alt="" coords="766,774,800,967,795,966,763,778"/>
+<area shape="rect" id="Node000009" href="$d7/de2/structAH_1_1ExtIO_1_1pin__t.html" title="Type for storing pin numbers of Extended Input/Output elements." alt="" coords="569,14,683,242"/>
+<area shape="poly" id="edge10_Node000008_Node000009" title=" " alt="" coords="652,239,695,420,690,419,651,245"/>
+<area shape="rect" id="Node000010" href="$dc/db4/structAH_1_1Button_1_1InternalState.html" title=" " alt="" coords="706,47,844,209"/>
+<area shape="poly" id="edge11_Node000008_Node000010" title=" " alt="" coords="769,206,753,420,748,418,767,211"/>
+<area shape="rect" id="Node000011" href="$d7/d0f/classMIDIAddress.html" title="A type&#45;safe utility class for saving a MIDI address consisting of a 7&#45;bit address,..." alt="" coords="846,324,1024,888"/>
+<area shape="poly" id="edge12_Node000002_Node000011" title=" " alt="" coords="888,885,875,968,870,965,885,889"/>
+<area shape="rect" id="Node000012" href="$db/d8b/classProgramChangeSender.html" title="Class that sends MIDI program change messages." alt="" coords="1048,558,1208,653"/>
+<area shape="poly" id="edge13_Node000002_Node000012" title=" " alt="" coords="1119,651,1089,763,1066,827,1039,889,996,966,948,1039,944,1036,991,963,1034,886,1061,825,1084,761,1116,655"/>
+</map>

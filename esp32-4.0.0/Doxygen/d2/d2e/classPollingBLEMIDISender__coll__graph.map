@@ -1,0 +1,5 @@
+<map id="PollingBLEMIDISender&lt; Derived &gt;" name="PollingBLEMIDISender&lt; Derived &gt;">
+<area shape="rect" id="Node000001" title="Class that buffers MIDI BLE packets." alt="" coords="5,620,196,1044"/>
+<area shape="rect" id="Node000002" href="$d7/d8e/classBLEMIDIPacketBuilder.html" title="Class for building MIDI over Bluetooth Low Energy packets." alt="" coords="11,5,190,547"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="101,544,103,603,98,603,101,549"/>
+</map>

@@ -1,0 +1,28 @@
+<map id="BTstackBackgroundBackend" name="BTstackBackgroundBackend">
+<area shape="rect" id="Node000001" title="Raspberry Pi Pico BTstack background backend intended to be plugged into GenericBLEMIDI_Interface." alt="" coords="234,2357,426,2809"/>
+<area shape="rect" id="Node000002" href="$d9/dc8/classPollingBLEMIDISender.html" title=" " alt="" coords="5,1837,228,2284"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="214,2295,241,2357,235,2357,213,2300"/>
+<area shape="rect" id="Node000003" href="$dd/da4/classMIDIBLEInstance.html" title="Defines the interface for callback functions registered by the low&#45;level BLE code." alt="" coords="252,1969,408,2153"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="331,2165,333,2358,327,2357,329,2170"/>
+<area shape="rect" id="Node000004" href="$d9/df0/classBufferedBLEMIDIParser.html" title=" " alt="" coords="433,1996,680,2125"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="531,2123,435,2347,431,2344,528,2127"/>
+<area shape="rect" id="Node000005" href="$d4/d2d/classBLERingBuf.html" title=" " alt="" coords="257,1374,454,1636"/>
+<area shape="poly" id="edge4_Node000004_Node000005" title=" " alt="" coords="403,1633,531,1980,525,1981,402,1638"/>
+<area shape="rect" id="Node000006" href="$de/d5f/structBTstackBackgroundBackend_1_1VolatileSize.html" title=" " alt="" coords="295,955,415,1116"/>
+<area shape="poly" id="edge5_Node000005_Node000006" title=" " alt="" coords="356,1113,358,1357,353,1356,355,1119"/>
+<area shape="rect" id="Node000007" href="$d9/d19/classBLEMIDIParser.html" title="Class for parsing BLE&#45;MIDI packets." alt="" coords="478,1390,635,1619"/>
+<area shape="poly" id="edge6_Node000004_Node000007" title=" " alt="" coords="558,1617,559,1980,554,1979,556,1622"/>
+<area shape="rect" id="Node000008" href="$d0/d0d/classSerialMIDI__Parser.html" title="Parser for Serial MIDI streams (and BLE&#45;MIDI)." alt="" coords="660,1245,912,1764"/>
+<area shape="poly" id="edge7_Node000004_Node000008" title=" " alt="" coords="680,1762,592,1982,587,1980,678,1766"/>
+<area shape="rect" id="Node000009" href="$df/d0c/classMIDI__Parser.html" title="Base class for MIDI parsers." alt="" coords="595,955,793,1116"/>
+<area shape="poly" id="edge8_Node000008_Node000009" title=" " alt="" coords="713,1128,738,1246,733,1246,712,1133"/>
+<area shape="rect" id="Node000010" href="$d4/d61/structMIDIMessage.html" title=" " alt="" coords="438,352,688,826"/>
+<area shape="poly" id="edge9_Node000009_Node000010" title=" " alt="" coords="633,823,669,939,663,939,633,829"/>
+<area shape="rect" id="Node000011" href="$d2/d75/classCable.html" title="A type&#45;safe class for MIDI USB Cable numbers." alt="" coords="612,5,744,279"/>
+<area shape="poly" id="edge10_Node000010_Node000011" title=" " alt="" coords="642,281,631,336,626,335,644,276"/>
+<area shape="rect" id="Node000012" href="$d6/d99/structRealTimeMessage.html" title=" " alt="" coords="712,374,876,804"/>
+<area shape="poly" id="edge12_Node000012_Node000011" title=" " alt="" coords="713,276,737,357,731,357,713,281"/>
+<area shape="poly" id="edge11_Node000009_Node000012" title=" " alt="" coords="747,801,718,939,713,938,745,806"/>
+<area shape="rect" id="Node000013" href="$d1/db1/classSysExBuffer.html" title="Helper for storing the System Exclusive messages being received by a MIDI parser." alt="" coords="816,899,940,1172"/>
+<area shape="poly" id="edge13_Node000008_Node000013" title=" " alt="" coords="852,1169,843,1230,838,1228,850,1174"/>
+</map>

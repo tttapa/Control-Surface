@@ -1,0 +1,19 @@
+<map id="SoftwareSerialDebugMIDI_Output" name="SoftwareSerialDebugMIDI_Output">
+<area shape="rect" id="Node000001" title="A class for debug MIDI outputs sending human&#45;readable MIDI messages over a SoftwareSerial interface." alt="" coords="235,3028,428,3135"/>
+<area shape="rect" id="Node000002" href="$d6/db4/classSerialDebugMIDI__Output.html" title=" " alt="" coords="213,1333,450,2980"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="333,2993,334,3030,330,3027,330,2998"/>
+<area shape="rect" id="Node000003" href="$d5/d12/classMIDIOutputOnly.html" title=" " alt="" coords="153,1059,305,1176"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="236,1188,253,1334,248,1333,236,1193"/>
+<area shape="rect" id="Node000004" href="$d8/d1a/classAH_1_1UpdatableCRTP.html" title=" " alt="" coords="5,422,205,690"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="138,702,219,1059,214,1060,138,707"/>
+<area shape="rect" id="Node000005" href="$d4/d23/classDoublyLinkable.html" title=" " alt="" coords="5,5,205,162"/>
+<area shape="poly" id="edge4_Node000004_Node000005" title=" " alt="" coords="105,174,108,422,103,422,105,179"/>
+<area shape="rect" id="Node000006" href="$d0/d9c/classStreamDebugMIDI__Output.html" title="A class for MIDI outputs sending human&#45;readable MIDI messages over a Stream." alt="" coords="340,950,553,1285"/>
+<area shape="poly" id="edge5_Node000002_Node000006" title=" " alt="" coords="427,1297,425,1334,420,1333,426,1302"/>
+<area shape="rect" id="Node000007" href="$db/d85/classPrintDebugMIDI__Base.html" title="A class that implements MIDI debug send functions." alt="" coords="229,442,437,670"/>
+<area shape="poly" id="edge6_Node000006_Node000007" title=" " alt="" coords="359,682,415,950,410,950,359,688"/>
+<area shape="rect" id="Node000008" href="$d6/d72/classMIDI__Sender.html" title=" " alt="" coords="462,210,658,902"/>
+<area shape="poly" id="edge7_Node000006_Node000008" title=" " alt="" coords="488,914,483,951,478,950,486,919"/>
+<area shape="rect" id="Node000009" href="$d9/db6/classMIDI__Sink.html" title="Receives MIDI messages from a MIDI pipe." alt="" coords="683,296,920,815"/>
+<area shape="poly" id="edge8_Node000006_Node000009" title=" " alt="" coords="711,831,673,903,617,973,555,1034,551,1031,613,970,668,901,713,826"/>
+</map>

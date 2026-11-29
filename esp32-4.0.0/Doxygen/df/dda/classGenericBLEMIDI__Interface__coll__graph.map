@@ -1,0 +1,40 @@
+<map id="GenericBLEMIDI_Interface&lt; Backend &gt;" name="GenericBLEMIDI_Interface&lt; Backend &gt;">
+<area shape="rect" id="Node000001" title="Bluetooth Low Energy MIDI Interface." alt="" coords="900,3589,1108,4170"/>
+<area shape="rect" id="Node000002" href="$d9/d73/classMIDI__Interface.html" title="An abstract class for MIDI interfaces." alt="" coords="708,2886,916,3516"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="906,3528,925,3590,920,3589,904,3533"/>
+<area shape="poly" id="edge21_Node000002_Node000002" title=" " alt="" coords="916,3139,928,3150,936,3163,943,3201,940,3228,931,3249,926,3246,934,3227,938,3201,931,3165,924,3153,916,3145"/>
+<area shape="rect" id="Node000003" href="$d0/dc3/structTrueMIDI__SinkSource.html" title="A struct that is both a TrueMIDI_Sink and a TrueMIDI_Source." alt="" coords="532,2439,679,2511"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="618,2523,693,2812,715,2886,710,2886,688,2813,617,2528"/>
+<area shape="rect" id="Node000004" href="$d9/db6/classMIDI__Sink.html" title="Receives MIDI messages from a MIDI pipe." alt="" coords="83,1502,320,2021"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="304,2031,334,2087,397,2191,465,2290,580,2439,574,2440,461,2293,393,2194,330,2089,305,2037"/>
+<area shape="rect" id="Node000005" href="$df/d72/classMIDI__Pipe.html" title="Class that routes MIDI messages from a MIDI_Source to a MIDI_Sink." alt="" coords="388,240,625,1362"/>
+<area shape="poly" id="edge4_Node000004_Node000005" title=" " alt="" coords="388,1097,338,1240,290,1387,263,1486,258,1485,285,1385,333,1238,389,1092"/>
+<area shape="rect" id="Node000006" href="$d9/db6/classMIDI__Sink.html" title="Receives MIDI messages from a MIDI pipe." alt="" coords="344,1502,581,2021"/>
+<area shape="poly" id="edge6_Node000006_Node000005" title=" " alt="" coords="389,1218,384,1317,387,1411,398,1485,393,1486,382,1411,378,1316,388,1223"/>
+<area shape="rect" id="Node000007" href="$df/d5b/classMIDI__Source.html" title="Class that can send MIDI messages to a MIDI pipe." alt="" coords="606,1435,827,2088"/>
+<area shape="poly" id="edge8_Node000007_Node000005" title=" " alt="" coords="556,1359,577,1410,585,1422,596,1433,600,1442,595,1443,591,1437,581,1425,572,1412,556,1365"/>
+<area shape="rect" id="Node000009" href="$df/d5b/classMIDI__Source.html" title="Class that can send MIDI messages to a MIDI pipe." alt="" coords="851,1435,1072,2088"/>
+<area shape="poly" id="edge13_Node000009_Node000005" title=" " alt="" coords="625,1010,735,1214,841,1434,847,1447,842,1447,836,1436,730,1216,625,1015"/>
+<area shape="poly" id="edge5_Node000005_Node000006" title=" " alt="" coords="473,1487,481,1365,481,1359,478,1487"/>
+<area shape="poly" id="edge9_Node000005_Node000006" title=" " alt="" coords="472,1502,480,1382,481,1376,477,1502"/>
+<area shape="poly" id="edge7_Node000005_Node000007" title=" " alt="" coords="658,1421,651,1387,625,1261,625,1256,656,1385,663,1421"/>
+<area shape="poly" id="edge10_Node000005_Node000007" title=" " alt="" coords="681,1435,672,1387,630,1198,630,1193,677,1385,686,1435"/>
+<area shape="rect" id="Node000008" href="$d4/d48/structMIDIStaller.html" title="Struct that can cause a MIDI_Pipe to be stalled." alt="" coords="5,5,128,145"/>
+<area shape="poly" id="edge19_Node000002_Node000008" title=" " alt="" coords="63,163,54,443,48,800,48,2476,53,2542,68,2605,91,2664,122,2721,159,2775,202,2826,249,2873,300,2918,408,2997,518,3064,621,3117,711,3158,706,3160,619,3122,515,3068,405,3001,297,2922,246,2877,198,2829,155,2778,117,2724,86,2667,63,2606,48,2543,43,2476,43,800,49,443,63,157"/>
+<area shape="poly" id="edge11_Node000005_Node000008" title=" " alt="" coords="108,142,382,590,377,591,109,147"/>
+<area shape="poly" id="edge12_Node000003_Node000009" title=" " alt="" coords="839,2088,841,2090,821,2104,802,2111,764,2114,727,2118,710,2125,693,2139,666,2174,646,2212,631,2254,620,2296,609,2376,607,2440,601,2439,603,2375,615,2295,626,2252,641,2210,662,2171,689,2135,707,2120,726,2112,764,2109,801,2106,819,2099,837,2086,842,2084"/>
+<area shape="rect" id="Node000010" href="$d6/d72/classMIDI__Sender.html" title=" " alt="" coords="703,2137,921,2813"/>
+<area shape="poly" id="edge14_Node000002_Node000010" title=" " alt="" coords="813,2825,815,2887,810,2886,811,2830"/>
+<area shape="rect" id="Node000011" href="$d1/d55/classAH_1_1Updatable.html" title=" " alt="" coords="946,2338,1148,2612"/>
+<area shape="poly" id="edge15_Node000002_Node000011" title=" " alt="" coords="1000,2624,916,2887,912,2885,997,2628"/>
+<area shape="rect" id="Node000012" href="$d8/d1a/classAH_1_1UpdatableCRTP.html" title=" " alt="" coords="1096,1639,1288,1884"/>
+<area shape="poly" id="edge16_Node000011_Node000012" title=" " alt="" coords="1165,1897,1077,2340,1072,2338,1163,1901"/>
+<area shape="rect" id="Node000013" href="$d4/d23/classDoublyLinkable.html" title=" " alt="" coords="934,723,1127,879"/>
+<area shape="poly" id="edge17_Node000012_Node000013" title=" " alt="" coords="1047,891,1174,1639,1169,1639,1046,896"/>
+<area shape="rect" id="Node000014" href="$dd/d16/classDoublyLinkedList.html" title=" " alt="" coords="1152,622,1355,980"/>
+<area shape="poly" id="edge18_Node000012_Node000014" title=" " alt="" coords="1243,977,1204,1622,1198,1621,1241,982"/>
+<area shape="rect" id="Node000015" href="$de/d55/classMIDI__Callbacks.html" title="A class for callbacks from MIDI input." alt="" coords="1172,2394,1365,2556"/>
+<area shape="poly" id="edge20_Node000002_Node000015" title=" " alt="" coords="1254,2553,1220,2681,1195,2749,1162,2814,1124,2868,1066,2937,930,3084,926,3081,1062,2933,1120,2865,1158,2811,1190,2747,1215,2679,1251,2558"/>
+<area shape="rect" id="Node000016" href="$d2/d62/structBLESettings.html" title="Configuration options for the low&#45;level BLE code." alt="" coords="1120,3109,1275,3293"/>
+<area shape="poly" id="edge22_Node000001_Node000016" title=" " alt="" coords="1174,3291,1111,3517,1094,3575,1090,3572,1106,3516,1170,3295"/>
+</map>

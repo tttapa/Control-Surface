@@ -1,0 +1,13 @@
+<map id="BufferedBLEMIDIParser.hpp" name="BufferedBLEMIDIParser.hpp">
+<area shape="rect" id="Node000001" title=" " alt="" coords="225,5,422,33"/>
+<area shape="rect" id="Node000002" href="$d0/d3e/ArduinoBLEBackend_8hpp.html" title=" " alt="" coords="5,81,184,109"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="267,40,137,83,135,78,270,36"/>
+<area shape="rect" id="Node000003" href="$d7/d71/BTstackBackgroundBackend_8hpp.html" title=" " alt="" coords="208,81,440,109"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="325,47,326,82,322,79,322,51"/>
+<area shape="rect" id="Node000004" href="$d8/d26/ESP32Backend_8hpp.html" title=" " alt="" coords="464,81,608,109"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="376,36,501,80,495,81,376,41"/>
+<area shape="rect" id="Node000005" href="$df/daf/ESP32BluedroidBackend_8hpp.html" title=" " alt="" coords="319,157,526,184"/>
+<area shape="poly" id="edge4_Node000004_Node000005" title=" " alt="" coords="506,117,444,159,442,154,500,118"/>
+<area shape="rect" id="Node000006" href="$d7/da6/ESP32NimBLEBackend_8hpp.html" title=" " alt="" coords="550,157,746,184"/>
+<area shape="poly" id="edge5_Node000004_Node000006" title=" " alt="" coords="569,115,631,157,625,156,568,120"/>
+</map>

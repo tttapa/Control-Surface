@@ -1,0 +1,25 @@
+<map id="CCButtonMatrix&lt; NumBanks, NumRows, NumCols &gt;" name="CCButtonMatrix&lt; NumBanks, NumRows, NumCols &gt;">
+<area shape="rect" id="Node000001" title="A class of MIDIOutputElements that read the input from a matrix of momentary push buttons or switches..." alt="" coords="598,1648,801,1737"/>
+<area shape="rect" id="Node000002" href="$d3/d65/classBankable_1_1MIDIButtonMatrix.html" title=" " alt="" coords="579,917,820,1599"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="701,1612,701,1650,697,1647,698,1616"/>
+<area shape="rect" id="Node000003" href="$d1/d55/classAH_1_1Updatable.html" title="A super class for object that have to be updated regularly." alt="" coords="465,548,603,687"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="556,699,614,917,609,917,555,704"/>
+<area shape="rect" id="Node000004" href="$d8/d1a/classAH_1_1UpdatableCRTP.html" title=" " alt="" coords="256,50,449,296"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="421,306,448,363,485,459,515,548,510,548,480,461,444,365,421,311"/>
+<area shape="rect" id="Node000006" href="$d1/d55/classAH_1_1Updatable.html" title=" " alt="" coords="167,481,389,754"/>
+<area shape="poly" id="edge6_Node000006_Node000004" title=" " alt="" coords="330,308,303,482,298,481,329,313"/>
+<area shape="rect" id="Node000005" href="$d4/d23/classDoublyLinkable.html" title=" " alt="" coords="258,1191,450,1325"/>
+<area shape="poly" id="edge4_Node000004_Node000005" title=" " alt="" coords="364,1176,382,1033,400,843,407,629,405,520,398,414,382,298,382,292,403,413,411,520,413,629,405,844,388,1034,369,1177"/>
+<area shape="poly" id="edge5_Node000005_Node000006" title=" " alt="" coords="296,752,347,1174,342,1174,293,756"/>
+<area shape="rect" id="Node000007" href="$dd/d16/classDoublyLinkedList.html" title=" " alt="" coords="28,1090,232,1425"/>
+<area shape="poly" id="edge8_Node000007_Node000006" title=" " alt="" coords="247,751,175,1075,170,1073,246,757"/>
+<area shape="poly" id="edge7_Node000004_Node000007" title=" " alt="" coords="67,1091,47,1020,29,941,15,856,5,767,3,676,11,585,29,497,61,412,95,356,140,307,190,265,243,230,241,235,193,269,144,311,100,359,65,415,34,498,16,586,9,676,11,767,20,855,34,940,53,1019,73,1090"/>
+<area shape="rect" id="Node000008" href="$dd/d29/classAH_1_1ButtonMatrix.html" title=" " alt="" coords="794,413,1039,822"/>
+<area shape="poly" id="edge9_Node000002_Node000008" title=" " alt="" coords="844,833,817,919,813,916,841,838"/>
+<area shape="rect" id="Node000009" href="$d0/d32/structAH_1_1Array.html" title=" " alt="" coords="928,5,1065,340"/>
+<area shape="poly" id="edge10_Node000008_Node000009" title=" " alt="" coords="968,338,959,398,954,396,966,342"/>
+<area shape="rect" id="Node000010" href="$d0/d32/structAH_1_1Array.html" title=" " alt="" coords="767,5,904,340"/>
+<area shape="poly" id="edge11_Node000008_Node000010" title=" " alt="" coords="866,337,879,397,874,396,865,343"/>
+<area shape="rect" id="Node000011" href="$d5/db5/classDigitalCCSender.html" title="Class that sends MIDI control change messages signifying either &quot;on&quot; or &quot;off&quot;." alt="" coords="628,503,771,732"/>
+<area shape="poly" id="edge12_Node000002_Node000011" title=" " alt="" coords="700,729,702,901,697,899,698,734"/>
+</map>
